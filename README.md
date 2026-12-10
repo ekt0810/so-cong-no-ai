@@ -1,22 +1,12 @@
-# Sổ Công Nợ AI — Đồ án 24, phiên bản 4.4
+# Sổ Công Nợ AI — Đồ án 24, phiên bản 7.0
 
-## Tải app và đọc giải thích code
+**Bản mới nhất: 7.0-AI.** Bổ sung hủy ghi nhận khoản thu có lý do/nhật ký, phiếu thu PDF/CSV, đối chiếu từng khách, nhập/xuất danh mục CSV, bản lưu trước lần ghi và phục hồi sổ hỏng có xác nhận. Đọc [hướng dẫn v7](docs/NANG_CAP_V7.md) và [kết quả kiểm chứng v7](docs/KIEM_THU_V7.md). JSON schema 4 đọc dữ liệu các bản trước; giữ sao lưu trước khi nâng cấp.
 
-- **[Tải APK 4.4 trong Releases](https://github.com/ekt0810/so-cong-no-ai/releases/tag/v4.4.0)** — chọn `SoCongNo-4.4-arm64.apk` cho điện thoại Android ARM64. Cài cập nhật lên bản trước, giữ nguyên dữ liệu.
-- **[Giải thích code bằng tiếng Việt](docs/GIAI_THICH_CODE.md)** — bắt đầu từ cấu trúc dự án, rồi đọc từng luồng OCR, ghép khách, lưu đơn, thanh toán, VietQR, AI và ESP32. Có ví dụ và sơ đồ.
-- **[Hướng dẫn sử dụng 4.4](docs/HUONG_DAN_4_4.md)** · **[Kết quả kiểm thử](docs/KIEM_THU_V4_4.md)** · **[Mục lục tài liệu](docs/README.md)**.
+**Nền tảng 6.0:** Danh mục SKU/giá/đơn vị, trợ lý mặt hàng từ danh mục/lịch sử, PDF/CSV công nợ/thu tiền, tuổi nợ, bộ lọc, nhật ký, nhắc nợ nền và ESP32 LAN có ACK. [Hướng dẫn v6](docs/NANG_CAP_V6.md), [kiểm chứng v6](docs/KIEM_THU_V6.md), [firmware và đấu nối](firmware/README.md). Đã biên dịch firmware và thử giao tiếp bằng mock; chưa thử mạch vật lý.
 
-Mã nguồn và mô hình OCR nằm trong kho; APK đặt trong Releases để không làm nặng lịch sử Git. Kho này chứa thông tin tài khoản nhận tiền theo yêu cầu của chủ cửa hàng; khi dùng cho cửa hàng khác, đổi cấu hình trong app hoặc `ShopPaymentDefaults.kt`.
+**Nền tảng 5.0:** PDF theo ngày, OLED mô phỏng hiển thị việc AI, gợi ý riêng theo tài khoản, hồ sơ công ty và trợ lý thêm mặt hàng. [Đối chiếu yêu cầu v5](docs/NANG_CAP_V5.md), [kiểm chứng v5](docs/KIEM_THU_V5.md).
 
-## Bản hiện tại
-
-**4.4-OCR-VietQR** đưa chọn/chụp ảnh thật ra luồng tạo đơn, bỏ nút mẫu, giữ cột OCR theo hàng và hỗ trợ thêm kiểu bảng. Có thể thêm khách chưa tồn tại ngay từ OCR, quay lại ghép hồ sơ rồi xác nhận lưu đơn. VietQR hiện ngay trong danh sách/hồ sơ khách, hỗ trợ khách mới chưa có nợ, số tiền tùy chỉnh, chia sẻ và lưu PNG. Tài khoản MB do chủ cửa hàng cung cấp được cấu hình khi sổ chưa có tài khoản nhận; cấu hình hiện có được giữ nguyên. Xem [hướng dẫn 4.4 và phân biệt tính năng đã có](docs/HUONG_DAN_4_4.md).
-
-**4.3-SoThu** bổ sung sổ thu theo kỳ và hình thức thanh toán, xác nhận khoản thu, phiếu PDF và xuất CSV theo bộ lọc cho quản lý. Dùng biểu tượng kính lúp để tra khách, đơn hoặc mã phiếu. Dữ liệu 4.2 mở trực tiếp. Các phiếu cũ thiếu hình thức và số dư lịch sử được giữ nguyên thông tin ban đầu.
-
-**4.2-ESP32** bổ sung ghép mạch Wi-Fi, xác nhận đồng bộ, cảnh báo theo số dư thực tế và firmware cho ESP32 DevKit. Bấm các nhóm hạn trả trên Tổng quan để xem đơn tương ứng. Hồ sơ khách hiển thị năm lần thu gần nhất. Xem [hướng dẫn ghép mạch và thử thanh toán](firmware/CounterDesk/README.md).
-
-**Phiên bản trước 4.1-AI.** Sửa xung đột khách của đơn, bản nháp giữa phiên đăng nhập/khôi phục, kết quả AI cũ và phối hợp OCR. Xem [kiểm thử liên chức năng 4.1](docs/KIEM_THU_V4_1.md).
+**Nền tảng 4.1-AI:** Sửa xung đột khách của đơn, bản nháp giữa phiên đăng nhập/khôi phục, kết quả AI cũ và phối hợp OCR. Xem [kiểm thử liên chức năng 4.1](docs/KIEM_THU_V4_1.md).
 
 **Giao diện từ bản 4.0:** Thiết kế lại giao diện sáng, tổng quan tài chính, danh sách khách hàng/đơn hàng, AI hôm nay, tín nhiệm, nhắc nợ, OCR, thống kê và biểu tượng ứng dụng. Giữ nguyên phần xử lý AI, lưu dữ liệu và chống quá tải của v3. Xem [bàn giao giao diện v4](docs/GIAO_DIEN_V4.md).
 
@@ -28,13 +18,13 @@ Mã nguồn và mô hình OCR nằm trong kho; APK đặt trong Releases để k
 
 **Gói cài:** chọn ARM64 cho điện thoại ARM64, x86_64 cho Pixel 8 giả lập; chọn universal nếu chưa rõ kiến trúc. Mỗi APK là một app cài độc lập, không cần cài nhiều gói cùng lúc. Gói ARM64 khoảng 174 MB, universal khoảng 407 MB. Đây là APK debug dùng kiểm thử/đồ án, chưa phải bản phát hành lên cửa hàng.
 
-**Demo mới:** đăng nhập → thanh điều hướng → **Trợ lý AI**. AI tự phân tích khi app đang mở; không có dịch vụ nhắc nợ thường trực khi đã đóng app. Không tự gửi tin, phê duyệt hạn mức hoặc xác nhận đã nhận tiền.
+**Demo mới:** Tổng quan → **Danh mục mặt hàng**, thêm SKU `XM01`, Xi măng, bao, 90000; tạo đơn → trợ lý mặt hàng → nhập `XM01 | 2`. Báo cáo có thu tiền, tuổi nợ và công nợ PDF/CSV. Bật nhắc hằng ngày trong Cài đặt nếu cần thông báo khi app đóng. AI phân tích và LAN đồng bộ khi app mở. Không tự gửi tin, phê duyệt hạn mức hoặc xác nhận đã nhận tiền.
 
-Bản mở rộng Android từ `CodeApp24.zip`, đối chiếu ảnh đề bài và `DoAn24-V1.docx` được cung cấp. Bản này triển khai năm chức năng AI trong ứng dụng Jetpack Compose, có mã huấn luyện mô hình, OCR trên thiết bị, máy chủ OCR chữ viết tay tùy chọn và bộ kiểm thử. OCR hóa đơn và chữ viết tay tiếng Việt chạy trên thiết bị, không cần API key hoặc máy chủ. Bản 4.4 dùng chọn/chụp ảnh thật trong luồng chính; các ảnh mẫu được giữ trong mã nguồn để kiểm thử. Có sao lưu/khôi phục JSON và quy trình huấn luyện từ CSV có ngày giao dịch.
+Bản mở rộng Android từ `CodeApp24.zip`, đối chiếu ảnh đề bài và `DoAn24-V1.docx` được cung cấp. Bản này triển khai năm chức năng AI trong ứng dụng Jetpack Compose, có mã huấn luyện mô hình, OCR trên thiết bị, máy chủ OCR chữ viết tay tùy chọn và bộ kiểm thử. Bản 2.0 chạy cả OCR hóa đơn và OCR chữ viết tay tiếng Việt trên thiết bị, không cần API key hoặc máy chủ. Có nút quét mẫu ngay trong app, sao lưu/khôi phục JSON và quy trình huấn luyện từ CSV có ngày giao dịch.
 
 ## Mở và chạy
 
-1. Clone/giải nén vào đường dẫn không dấu (ví dụ `C:/Projects/so-cong-no-ai`) và mở thư mục gốc có **settings.gradle.kts** bằng Android Studio. AGP trên Windows không hỗ trợ ổn định đường dẫn có dấu. Giữ toàn bộ thư mục; không chỉ chép đè MainActivity.kt.
+1. Giải nén vào đường dẫn không dấu (ví dụ `C:/Projects/DoAn24Thu7`) và mở thư mục **DoAn24Thu7** bằng Android Studio. AGP trên Windows không hỗ trợ ổn định đường dẫn có dấu. Giữ toàn bộ thư mục; không chỉ chép đè MainActivity.kt.
 2. Dùng JDK 25, Android SDK 37 và Gradle Wrapper đi kèm. Các phiên bản này kế thừa dự án gốc; đã build với cấu hình đó. Android Studio sẽ tạo `local.properties` theo máy của bạn.
 3. Sync Gradle, chọn thiết bị Android 8.0 trở lên và Run `app`. Lần sync đầu cần mạng để tải thư viện. APK đã đóng gói ML Kit, PP-OCRv6 và VietOCR; không tải mô hình khi mở app. Vì chứa mô hình và thư viện native cho nhiều kiến trúc, APK khoảng 407 MB; nên có ít nhất 1,5 GB trống khi cài.
 4. Đăng nhập tài khoản có sẵn dưới đây. **Tổng quan → Mở Trợ lý AI** để vào phần mới.
@@ -64,7 +54,7 @@ Trong **Nhắc nợ & OCR → Cài đặt**, quản lý nhập tên cửa hàng,
 
 QR hiển thị trong app được tạo tại chỗ, chứa ngân hàng, tài khoản, số dư nợ và nội dung. Chia sẻ gồm ảnh PNG và bản nháp. Mở SMS chỉ mở ứng dụng nhắn tin, **không gửi tự động**. Bản nháp chứa thêm Quick Link HTTPS đến VietQR. Khi mở liên kết, nhà cung cấp ảnh nhận các tham số thanh toán trong URL; khi dùng chính thức, cấu hình mã mẫu riêng theo tài liệu VietQR. Nếu liên kết ảnh không hoạt động, QR PNG được tạo trên thiết bị vẫn dùng để đối chiếu/đọc.
 
-Bản 4.4 cấu hình tài khoản MB do chủ cửa hàng cung cấp nếu sổ chưa có tài khoản nhận tiền; tài khoản đã cấu hình trước đó được giữ nguyên. Xem chi tiết tại [hướng dẫn VietQR 4.4](docs/HUONG_DAN_4_4.md). Tài khoản toàn số 0 trong kiểm thử chỉ là fixture, **không dùng chuyển tiền**. Kiểm tra người nhận thực tế bằng ứng dụng ngân hàng trước khi dùng. App không tích hợp thông báo giao dịch ngân hàng: tạo/quét QR không có nghĩa đã nhận tiền. Nhân viên phải ghi nhận thanh toán tại màn Thanh toán.
+Không có tài khoản nhận tiền mặc định trong bản bàn giao. Tài khoản toàn số 0 trong kiểm thử chỉ là fixture, **không dùng chuyển tiền**. Kiểm tra người nhận thực tế bằng ứng dụng ngân hàng trước khi dùng. App không tích hợp thông báo giao dịch ngân hàng: tạo/quét QR không có nghĩa đã nhận tiền. Nhân viên phải ghi nhận thanh toán tại màn Thanh toán.
 
 ## OCR
 
@@ -74,9 +64,9 @@ Ba chế độ được đóng gói sẵn:
 - **Viết tay tiếng Việt:** PP-OCRv6 tách dòng; VietOCR Transformer tinh chỉnh cho chữ viết tay tiếng Việt đọc từng dòng. Ảnh một dòng được nhận diện trực tiếp. Cắt lề trắng trước khi đổi kích thước giúp giữ nét và dấu.
 - **Chữ in nhanh:** ML Kit Latin, phù hợp chứng từ chữ in rõ.
 
-Ở bản 4.4, bấm **Chọn ảnh** hoặc **Chụp ảnh** để đọc chứng từ thật. `DemoDocuments.kt` và ảnh chữ viết tay công khai vẫn được dùng trong bộ kiểm thử tự động, không còn nút quét mẫu trong luồng chính. Đây là dữ liệu kiểm thử, không phải giao dịch hay sổ nợ thật.
+Trong bộ demo, bấm **Quét hóa đơn mẫu** để tạo một ảnh có hai mặt hàng, hạn trả sau ngày hiện tại 10 ngày và thực sự chạy OCR trên ảnh đó. Bấm **Thử ảnh chữ viết tay** để chạy mô hình trên ảnh chữ viết tay công khai. Đây là đoạn chữ để thử nhận diện, không phải giao dịch hay sổ nợ thật.
 
-Kết quả hiện cùng ảnh gốc và các cảnh báo cần rà soát. Bấm **Xem / sửa văn bản OCR** để mở văn bản và chi tiết nhận diện. Độ tin cậy mô hình không phải xác suất đúng đã hiệu chuẩn. Một ký tự/số tiền vẫn có thể sai dù không có cờ cảnh báo. Không tự sửa số tiền bằng suy đoán. Chứng từ chữ nghiêng, ảnh tối, nét dính hoặc nhiều cột có thể cần cắt ảnh và sửa thủ công.
+Kết quả luôn hiện cùng ảnh gốc, thời gian và số vùng có độ tin cậy thấp. Độ tin cậy mô hình không phải xác suất đúng đã hiệu chuẩn. Một ký tự/số tiền vẫn có thể sai dù không có cờ cảnh báo. Không tự sửa số tiền bằng suy đoán. Chứng từ chữ nghiêng, ảnh tối, nét dính hoặc nhiều cột có thể cần cắt ảnh và sửa thủ công.
 
 Các mô hình pretrained do tác giả bên ngoài cung cấp; nguồn, giấy phép và SHA256 nằm trong `ocr-engine/` và `app/src/main/assets/models/vietocr/`. Nhóm tích hợp suy luận Android, tiền xử lý, parser, giao diện kiểm tra và kiểm thử; không nhận là đã tự huấn luyện OCR từ đầu.
 
@@ -100,7 +90,7 @@ Nếu không tách được mặt hàng nhưng đọc được tổng tiền, ap
 
 Khách, đơn, sổ thu tiền, cấu hình VietQR và nhật ký được lưu cùng một tệp riêng của ứng dụng bằng AtomicFile. Ghi lỗi thì số dư trong bộ nhớ không đổi. Dữ liệu hỏng không bị ghi đè bằng dữ liệu mẫu. ViewModel giữ trạng thái khi xoay màn hình; dữ liệu đã lưu được nạp lại khi khởi động. Bản nháp chưa lưu và token OCR không được cam kết phục hồi sau khi hệ điều hành hủy tiến trình.
 
-Nhân viên được tạo đơn, thu tiền, xem AI, OCR và soạn nhắc nợ. Chỉ quản lý được áp dụng hạn mức hoặc đổi tài khoản ngân hàng. Không xóa khách đã có giao dịch, không xóa đơn đã có thanh toán; điều này giữ căn cứ cho phân tích AI. Không sửa số đã thu bằng biểu mẫu sửa đơn. Đối với sản phẩm thực tế nên bổ sung quy trình hủy/điều chỉnh kế toán thay vì xóa lịch sử.
+Nhân viên được tạo đơn, thu tiền, xem AI, OCR và soạn nhắc nợ. Chỉ quản lý được áp dụng hạn mức, đổi tài khoản ngân hàng, nhập danh mục hoặc hủy khoản thu nhập nhầm. Không xóa khách đã có giao dịch hay đơn đã có phiếu thu (kể cả phiếu hủy). Hủy khoản thu giữ chứng từ cũ và lý do/người/thời điểm, cập nhật số dư/AI; không phải thao tác hoàn tiền ngân hàng. Không sửa số đã thu bằng biểu mẫu sửa đơn.
 
 ## Sao lưu và chuẩn bị demo
 
@@ -117,7 +107,7 @@ Từ thư mục dự án, sau khi cấu hình SDK/JDK:
 .\gradlew.bat :app:connectedDebugAndroidTest
 ```
 
-Lệnh thứ hai cần thiết bị/giả lập đang kết nối. Báo cáo HTML được tạo trong `app/build/reports/`. Chi tiết kết quả hiện tại nằm trong `docs/KIEM_THU_V3.md`; `docs/KIEM_THU.md` giữ kết quả lịch sử v2.
+Lệnh thứ hai dùng giả lập Android và cần chạy `python tools/mock_esp32.py` trong terminal riêng cho các ca LAN (giả lập gọi host `10.0.2.2:8766`). Báo cáo HTML được tạo trong `app/build/reports/`. Chi tiết kết quả hiện tại nằm trong `docs/KIEM_THU_V7.md`; các tài liệu kiểm thử v2–v6 giữ kết quả lịch sử.
 
 Huấn luyện lại mô hình minh họa:
 
@@ -151,7 +141,7 @@ các tệp nhị phân; không thể chỉ áp dụng patch rồi bỏ qua tài 
 
 Mô hình tín nhiệm là **mô hình thử nghiệm huấn luyện bằng dữ liệu tổng hợp**, không phải hệ thống phê duyệt tín dụng đã được kiểm định. Hạn mức là gợi ý để quản lý đánh giá. Các chỉ số ML đi kèm không được diễn giải thành độ chính xác trên khách hàng thật.
 
-Phần IoT từ bản 4.2 hỗ trợ ghép ESP32 trong mạng nội bộ theo hướng dẫn firmware. Phần xuất JSON dự báo AI vẫn dành cho mô phỏng. Không có thông tin dự án Firebase, tài khoản Google Cloud hoặc tài khoản ngân hàng thực trong đầu vào. Không tự deploy, publish hay push mã nguồn. Các file ZIP/Word gốc không bị thay đổi.
+Phần IoT gồm mô phỏng trong app và kết nối ESP32 LAN với firmware đi kèm; chưa chạy trên mạch vật lý. Không có Firebase/cloud đồng bộ đa máy trong bản này. Không có thông tin dự án Firebase, tài khoản Google Cloud hoặc tài khoản ngân hàng thực trong đầu vào. Không tự deploy, publish hay push mã nguồn. Các file gốc không bị thay đổi.
 
 ## Tài liệu kỹ thuật tham khảo
 

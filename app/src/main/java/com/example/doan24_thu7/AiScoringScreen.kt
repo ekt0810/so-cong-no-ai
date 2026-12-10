@@ -48,7 +48,7 @@ fun AiScoringScreen(vm: DebtViewModel) {
             val color=when(a.level) { RiskLevel.LOW->Teal;RiskLevel.HIGH->Rose;else->Amber }
             AppCard {
                 Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(16.dp),verticalAlignment=Alignment.CenterVertically) {
-                    if (a.level != RiskLevel.UNKNOWN) ScoreRing(a.score,color)
+                    ScoreRing(a.score,color)
                     Column(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(8.dp)) {
                         Text(c.name,fontSize=18.sp,fontWeight=FontWeight.Bold)
                         StatusPill(a.level.label,color)
@@ -56,7 +56,7 @@ fun AiScoringScreen(vm: DebtViewModel) {
                     }
                 }
                 HorizontalDivider(color=Line)
-                Text(if (a.level == RiskLevel.UNKNOWN) "Cần ít nhất 3 đơn đã tất toán có ngày trả để hiển thị dự báo." else "Ước lượng trễ hạn đơn tiếp theo: ${(a.lateProbability*100).roundToInt()}%",color=TextMain)
+                Text("Ước lượng trễ hạn đơn tiếp theo: ${(a.lateProbability*100).roundToInt()}%",color=TextMain)
                 Text("${a.evidenceCount} đơn có lịch sử đầy đủ · ${a.unknownCount} đơn thiếu ngày trả",color=TextMuted,fontSize=13.sp)
             }
             SectionTitle("Cơ sở đánh giá")
@@ -83,7 +83,7 @@ fun AiScoringScreen(vm: DebtViewModel) {
         }
         SectionTitle("Kết nối với phần IoT")
         AppCard {
-            Text("Cảnh báo AI minh họa · xuất danh sách theo dõi",color=Amber,fontSize=13.sp)
+            Text("Hàng đợi mô phỏng · chưa kết nối ESP32 thật",color=Amber,fontSize=13.sp)
             OutlinedButton(onClick={vm.sendEarlyWarning()},modifier=Modifier.fillMaxWidth()) { Text("Tạo cảnh báo sớm") }
             OutlinedButton(onClick={clipboard.setText(AnnotatedString(vm.earlyWarningPayload()));vm.toast("Đã sao chép JSON cho nhóm IoT")},modifier=Modifier.fillMaxWidth()) { Text("Sao chép dữ liệu cho IoT") }
             TextButton(onClick={exportText=vm.earlyWarningPayload();export.launch("ai-warning.json")}) { Text("Xuất tệp JSON") }

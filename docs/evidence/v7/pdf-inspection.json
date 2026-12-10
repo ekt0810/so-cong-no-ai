@@ -1,0 +1,17 @@
+[
+  {
+    "file": "v7-cancelled-receipt.pdf",
+    "pages": 1,
+    "text": "PHIẾU THU ĐÃ HỦY\nCửa hàng Ánh Dương\nThông tin Nội dung\nMã phiếu PAY-DH-DEMO-1\nNgày ghi nhận 20/11/2026\nKhách hàng Nguyễn Văn Hùng\nCông ty / MST Công ty demo 1 / \nMã đơn DH-DEMO-1\nSố tiền ghi nhận (VND) 1500000\nNgười ghi nhận demo\nNội dung Trả trước minh họa\nThời điểm hủy (UTC) 2026-12-05T08:00:00Z\nNgười hủy admin1@gmail.com\nLý do hủy Nhập trùng chứng từ thu tiền\nTrạng thái hiện tại Đã hủy ghi nhận; không tính vào tiền đã thu\nPhiếu nội bộ theo dữ liệu sổ; không phải hóa đơn thuế hay xác nhận từ ngân hàng.\nTrang 1"
+  },
+  {
+    "file": "v7-receipt.pdf",
+    "pages": 1,
+    "text": "PHIẾU GHI NHẬN THU TIỀN\nCửa hàng\nThông tin Nội dung\nMã phiếu PAY-DEMO-KH-014-0\nNgày ghi nhận 20/09/2026\nKhách hàng Nguyễn Văn Hùng\nCông ty / MST Công ty demo 1 / \nMã đơn DEMO-KH-014-0\nSố tiền ghi nhận (VND) 2000000\nNgười ghi nhận demo\nNội dung Dữ liệu minh họa\nTrạng thái hiện tại Đang được tính vào sổ thu\nPhiếu nội bộ theo dữ liệu sổ; không phải hóa đơn thuế hay xác nhận từ ngân hàng.\nTrang 1"
+  },
+  {
+    "file": "v7-statement.pdf",
+    "pages": 1,
+    "text": "ĐỐI CHIẾU CÔNG NỢ KHÁCH HÀNG\nNguyễn Văn Hùng · 0908412889 · 05/12/2026\nMã đơn Ngày tạo Hạn trả Tổng VND Đã thu VND Còn nợ VND\nDEMO-KH-014-0 19/08/2026 08/09/2026 2000000 2000000 0\nDEMO-KH-014-1 27/08/2026 16/09/2026 2000000 2000000 0\nDEMO-KH-014-2 04/09/2026 24/09/2026 2000000 2000000 0\nDEMO-KH-014-3 12/09/2026 02/10/2026 2000000 2000000 0\nDEMO-KH-014-4 20/09/2026 10/10/2026 2000000 2000000 0\nDEMO-KH-014-5 28/09/2026 18/10/2026 2000000 2000000 0\nDH-DEMO-1 03/11/2026 23/11/2026 10000000 1500000 8500000\nSố dư hiện tại: tổng 22000000; thu 13500000; nợ 8500000 VND.\nTrang 1"
+  }
+]

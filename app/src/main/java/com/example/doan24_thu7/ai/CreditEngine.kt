@@ -17,7 +17,7 @@ object CreditEngine {
         val maxDays = overdue.maxOfOrNull { DebtDates.overdue(it.dueDate, today) } ?: 0
         val delays = mutableListOf<Int>()
         var unknown = 0
-        val paymentsByOrder = payments.groupBy { it.orderId }
+        val paymentsByOrder = payments.filterNot { it.isVoided }.groupBy { it.orderId }
         orders.filter { it.remaining == 0L && it.total > 0 }.forEach { order ->
             val ledger = paymentsByOrder[order.id].orEmpty()
             val due = DebtDates.parse(order.dueDate)
@@ -47,7 +47,7 @@ object CreditEngine {
         val ids = orders.map { it.id }.toSet()
         val paid90 = payments.filter {
             val date = it.paidOn?.let(DebtDates::parse)
-            it.orderId in ids && date != null && date > today.minusDays(90) && date <= today
+            !it.isVoided && it.orderId in ids && date != null && date > today.minusDays(90) && date <= today
         }.sumOf { it.amount }
         val factor = when (level) { RiskLevel.LOW -> 1.5; RiskLevel.MEDIUM -> 1.0; RiskLevel.HIGH -> .5; RiskLevel.UNKNOWN -> .5 }
         val base = (paid90 / 3.0 * factor).toLong().coerceIn(0, 50_000_000)

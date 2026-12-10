@@ -63,13 +63,7 @@ object AndroidAiServices {
         // Cleanup on task completion, including cancellation, avoids recycling an image still in native OCR.
         withContext(NonCancellable) { suspendCancellableCoroutine { continuation ->
             recognizer.process(InputImage.fromBitmap(bitmap,0))
-                .addOnSuccessListener { result -> if(continuation.isActive) {
-                    // ML Kit can return table columns as separate text blocks. Rejoin by baseline.
-                    val cells=result.textBlocks.flatMap { it.lines }.mapNotNull { line ->
-                        line.boundingBox?.let { box -> OcrCell(line.text,box.left.toFloat(),box.exactCenterY(),box.height().toFloat()) }
-                    }
-                    continuation.resume(OcrLayout.text(cells).ifBlank { result.text })
-                } }
+                .addOnSuccessListener { result -> if(continuation.isActive) continuation.resume(result.text) }
                 .addOnFailureListener { error -> if(continuation.isActive) continuation.resumeWithException(error) }
                 .addOnCompleteListener { recognizer.close();bitmap.recycle() }
         }

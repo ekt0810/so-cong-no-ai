@@ -21,9 +21,11 @@ fun BackupPanel(vm: DebtViewModel) {
     var description by remember { mutableStateOf("") }
     var reset by remember { mutableStateOf(false) }
     var busy by remember { mutableStateOf(false) }
+    var exportSnapshot by remember { mutableStateOf<String?>(null) }
+    var fileSession by remember { mutableLongStateOf(0L) }
     val export=rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
-        if(uri!=null) {
-            val snapshot=vm.exportBackup()
+        val snapshot=exportSnapshot;exportSnapshot=null
+        if(uri!=null && snapshot!=null && vm.sessionId==fileSession && vm.isAdmin) {
             scope.launch {
                 busy=true
                 try {
@@ -35,9 +37,10 @@ fun BackupPanel(vm: DebtViewModel) {
         }
     }
     val restore=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
-        if(uri!=null) scope.launch {
+        if(uri!=null && vm.sessionId==fileSession && vm.isAdmin) scope.launch {
             busy=true
             val revision=vm.dataRevision
+            val session=vm.sessionId
             try {
                 val text=withContext(Dispatchers.IO) {
                     requireNotNull(context.contentResolver.openInputStream(uri)).use { input ->
@@ -53,6 +56,7 @@ fun BackupPanel(vm: DebtViewModel) {
                     }
                 }
                 val data=withContext(Dispatchers.Default) { SnapshotCodec.decode(text) }
+                if(session!=vm.sessionId || !vm.isAdmin) return@launch
                 description="Tệp gồm "+data.customers.size+" khách hàng, "+data.orders.size+" đơn, "+data.payments.size+" lần thu tiền."
                 pending=text
                 pendingRevision=revision
@@ -61,14 +65,33 @@ fun BackupPanel(vm: DebtViewModel) {
         }
     }
     SectionTitle("Dữ liệu và buổi demo")
-    Text("Xuất bản sao lưu trước khi khôi phục hoặc đặt lại demo. Tệp JSON chứa khách hàng, đơn, lịch sử thu tiền và cấu hình nhận tiền.",fontSize=13.sp,color=TextMuted)
-    OutlinedButton(onClick={export.launch("doan24-backup.json")},enabled=!busy) { Text("Xuất bản sao lưu") }
-    OutlinedButton(onClick={restore.launch(arrayOf("application/json","text/plain"))},enabled=!busy) { Text("Chọn bản sao lưu để khôi phục") }
+    Text("Trước mỗi lần ghi, app giữ một bản sổ hợp lệ trước đó trong máy. Đây không thay thế sao lưu ra ngoài: gỡ app sẽ mất cả hai bản. JSON gồm khách, đơn, thu/hủy thu, danh mục và cấu hình nhận tiền.",fontSize=13.sp,color=TextMuted)
+    OutlinedButton(onClick={exportSnapshot=vm.exportBackup();fileSession=vm.sessionId;export.launch("doan24-backup.json")},enabled=!busy && exportSnapshot==null && vm.storageError==null) { Text("Xuất bản sao lưu") }
+    OutlinedButton(onClick={
+        val session=vm.sessionId;val revision=vm.dataRevision
+        scope.launch {
+            busy=true
+            try {
+                val text=vm.previousBackup()
+                if(vm.sessionId!=session || !vm.isAdmin) return@launch
+                if(text==null) vm.toast("Chưa có bản lưu trước đó; chọn bản JSON đã xuất nếu cần")
+                else {
+                    val data=withContext(Dispatchers.Default) { SnapshotCodec.decode(text) }
+                    if(vm.sessionId!=session || !vm.isAdmin) return@launch
+                    description="Bản trước lần ghi gần nhất: ${data.customers.size} khách, ${data.orders.size} đơn, ${data.products.size} mặt hàng. Dư nợ ${vnd(data.orders.sumOf { it.remaining })}."
+                    pending=text;pendingRevision=revision
+                }
+            } catch(e:kotlinx.coroutines.CancellationException) { throw e }
+              catch(e:Exception) { vm.toast("Bản lưu trước chưa đọc được; chọn tệp JSON bên ngoài để phục hồi") }
+            finally { busy=false }
+        }
+    },enabled=!busy) { Text("Xem bản lưu trước lần ghi gần nhất") }
+    OutlinedButton(onClick={fileSession=vm.sessionId;restore.launch(arrayOf("application/json","text/plain"))},enabled=!busy) { Text("Chọn bản sao lưu để khôi phục") }
     if(vm.demoData) OutlinedButton(onClick={reset=true},enabled=!busy) { Text("Đặt lại dữ liệu demo") }
     if(busy) LinearProgressIndicator()
     if(pending!=null) AlertDialog(onDismissRequest={pending=null},
         title={Text("Xác nhận khôi phục dữ liệu")},
-        text={Text(description+"\nThao tác này thay thế toàn bộ dữ liệu hiện tại. Hãy xuất bản sao lưu trước nếu cần giữ lại.")},
+        text={Text(description+"\nThao tác này thay thế toàn bộ dữ liệu hiện tại. "+if(vm.storageError!=null) "App giữ riêng tệp sổ lỗi trước khi phục hồi; nếu không giữ được sẽ dừng thao tác." else "Hãy xuất bản sao lưu trước nếu cần giữ lại.")},
         confirmButton={TextButton(onClick={pending?.let { backup -> val revision=pendingRevision;vm.submit { vm.restoreBackup(backup,revision) } };pending=null}) { Text("Thay thế bằng bản sao lưu") }},
         dismissButton={TextButton(onClick={pending=null}) { Text("Hủy") }})
     if(reset) AlertDialog(onDismissRequest={reset=false},

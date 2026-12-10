@@ -14,7 +14,7 @@ android {
         minSdk = 26
         targetSdk = 37
         versionCode = 8
-        versionName = "4.4-OCR-VietQR"
+        versionName = "7.0-AI"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

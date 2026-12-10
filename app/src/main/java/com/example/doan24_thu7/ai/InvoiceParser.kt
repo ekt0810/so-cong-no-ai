@@ -34,20 +34,11 @@ object InvoiceParser {
         val total = moneyLine("tong tien", "tong cong", "thanh tien", "tong:")
         val prepaid = moneyLine("da tra", "tra truoc", "da thanh toan")
         val items = lines.mapNotNull { line ->
-            if(Regex("^(tong|thanh tien|da tra|tra truoc|da thanh toan|con no|khach|ten khach|ho ten|sdt|dien thoai|han |ngay |hen tra)").containsMatchIn(normalizeText(line))) return@mapNotNull null
-            var parts = line.split(Regex("\\s*[|;]\\s*|\\t+|\\s{2,}")).map(String::trim).filter(String::isNotBlank)
-            if(parts.size>=4 && parts.first().matches(Regex("\\d+[.)]?"))) parts=parts.drop(1)
-            val units=setOf("bao","kg","tan","cai","vien","thung","hop","chai","m","m2","m3","lit","bo","cuon")
-            if(parts.size>=4 && normalizeText(parts[1]) in units) parts=listOf(parts[0])+parts.drop(2)
-            if(parts.size==1) {
-                val plain=Regex("^(.+?)\\s+(\\d{1,6})\\s+(\\d[\\d.,]*)(?:\\s+(\\d[\\d.,]*))?(?:\\s*(?:đ|d|VND))?$",RegexOption.IGNORE_CASE).matchEntire(line)
-                    ?: return@mapNotNull null
-                parts=plain.groupValues.drop(1).filter(String::isNotBlank)
-            }
+            val parts = line.split(Regex("\\s*[|;]\\s*|\\t+|\\s{2,}")).map(String::trim)
             if (parts.size !in 3..4) return@mapNotNull null
             val quantity = parts[1].toIntOrNull() ?: return@mapNotNull null
             val price = MoneyInput.parse(parts[2]) ?: return@mapNotNull null
-            if (quantity !in 1..100000 || parts[0].none(Char::isLetter) || price <= 0 || price>MoneyInput.MAX/quantity) return@mapNotNull null
+            if (quantity !in 1..100000 || parts[0].isBlank() || price <= 0) return@mapNotNull null
             if (parts.size == 4 && MoneyInput.parse(parts[3]) != quantity * price) warnings += "Thành tiền dòng '${parts[0]}' không khớp số lượng × đơn giá."
             DraftLine(parts[0], quantity.toString(), price.toString())
         }.toMutableList()

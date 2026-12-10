@@ -4,6 +4,7 @@ import android.os.Bundle
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -85,15 +86,11 @@ fun statusColor(o: Order): Color = when {
 }
 
 fun titleOf(s: Screen): String = when (s) {
-    Screen.CASHBOOK -> "Sổ thu tiền"
-    Screen.RECEIPT -> "Phiếu thu"
-    Screen.SEARCH -> "Tìm trong sổ"
     Screen.LOGIN -> "Đăng nhập"
     Screen.HOME -> "Tổng quan"
     Screen.CUSTOMERS -> "Khách hàng"
     Screen.CUSTOMER_FORM -> "Hồ sơ khách hàng"
     Screen.CUSTOMER_DEBT -> "Chi tiết khách hàng"
-    Screen.CUSTOMER_QR -> "VietQR của khách hàng"
     Screen.ORDERS -> "Đơn hàng"
     Screen.ORDER_FORM -> "Đơn hàng mới"
     Screen.PAYMENT -> "Thanh toán"
@@ -103,6 +100,8 @@ fun titleOf(s: Screen): String = when (s) {
     Screen.DEVICE -> "Thiết bị ESP32"
     Screen.DEVICE_OFFLINE -> "Hàng đợi đồng bộ"
     Screen.STATS -> "Thống kê công nợ"
+    Screen.CATALOG -> "Danh mục mặt hàng"
+    Screen.AUDIT -> "Nhật ký hoạt động"
     Screen.AI_TODAY -> "AI hôm nay"
     Screen.AI_SCORING -> "Trợ lý AI"
     Screen.AI_REMINDER -> "Nhắc nợ & OCR"
@@ -117,7 +116,7 @@ class MainActivity : ComponentActivity() {
             navigationBarStyle = SystemBarStyle.light(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT))
         setContent {
             LedgerTheme {
-                DebtApp(this@MainActivity.lifecycle)
+                DebtApp()
             }
         }
     }
@@ -125,7 +124,7 @@ class MainActivity : ComponentActivity() {
 
 // ============ KHUNG ỨNG DỤNG ============
 @Composable
-fun DebtApp(lifecycle: Lifecycle) {
+fun DebtApp() {
     val appContext = LocalContext.current.applicationContext
     val vm: DebtViewModel = viewModel(factory = remember(appContext) {
         object : ViewModelProvider.Factory {
@@ -133,18 +132,19 @@ fun DebtApp(lifecycle: Lifecycle) {
             override fun <T : ViewModel> create(modelClass: Class<T>): T = DebtViewModel(LocalDebtRepository(appContext)) as T
         }
     })
+    val lifecycle=(LocalContext.current as? LifecycleOwner)?.lifecycle
     LaunchedEffect(vm,lifecycle) {
-        lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
+        lifecycle?.repeatOnLifecycle(Lifecycle.State.STARTED) {
             while(true) { vm.refreshDate();delay(30_000) }
         }
     }
-    LaunchedEffect(vm.dataRevision,vm.isLoggedIn) {
+    LaunchedEffect(vm.dataRevision,vm.currentUser?.email,vm.aiAllCustomers) {
         if(vm.isLoggedIn) { delay(250);vm.refreshIntelligence() }
     }
-    val counter = remember(appContext) { CounterSession(appContext) }
-    CounterSync(vm, counter, lifecycle)
-    val ledgerPages = key(vm.currentUser?.email) { androidx.compose.runtime.saveable.rememberSaveableStateHolder() }
     val snackbar = remember { SnackbarHostState() }
+    DeleteConfirmation(vm)
+    NotificationSessionEffect(vm)
+    LanSyncEffect(vm)
 
     BackHandler(enabled = vm.canGoBack && !vm.saving) { vm.back() }
 
@@ -157,7 +157,6 @@ fun DebtApp(lifecycle: Lifecycle) {
 
     if(vm.saving) AlertDialog(onDismissRequest={},confirmButton={},title={Text("Đang lưu an toàn")},
         text={Column { LinearProgressIndicator(Modifier.fillMaxWidth());Text("Đợi ghi dữ liệu hoàn tất…") }})
-    CompositionLocalProvider(LocalCounter provides counter) {
     Scaffold(
         modifier = Modifier.imePadding(),
         containerColor = CanvasBg,
@@ -170,31 +169,28 @@ fun DebtApp(lifecycle: Lifecycle) {
             if(vm.storageLoading) Column(Modifier.fillMaxSize(),verticalArrangement=Arrangement.Center,horizontalAlignment=Alignment.CenterHorizontally) {
                 CircularProgressIndicator();Text("Đang mở sổ công nợ…")
             } else when (vm.screen) {
-                Screen.CASHBOOK -> ledgerPages.SaveableStateProvider("cashbook") { CashbookScreen(vm) }
-                Screen.RECEIPT -> ReceiptScreen(vm)
-                Screen.SEARCH -> ledgerPages.SaveableStateProvider("search") { LedgerSearchScreen(vm) }
                 Screen.LOGIN -> LoginScreen(vm)
                 Screen.HOME -> HomeScreen(vm)
                 Screen.CUSTOMERS -> CustomersScreen(vm)
                 Screen.CUSTOMER_FORM -> CustomerFormScreen(vm)
                 Screen.CUSTOMER_DEBT -> CustomerDebtScreen(vm)
-                Screen.CUSTOMER_QR -> CustomerQrScreen(vm)
                 Screen.ORDERS -> OrdersScreen(vm)
                 Screen.ORDER_FORM -> OrderFormScreen(vm)
                 Screen.PAYMENT -> PaymentScreen(vm)
                 Screen.PAYMENT_DONE -> PaymentDoneScreen(vm)
                 Screen.ALERTS -> AlertsScreen(vm)
                 Screen.ALERT_DETAIL -> AlertDetailScreen(vm)
-                Screen.DEVICE -> CounterPanel(vm)
+                Screen.DEVICE -> DeviceScreen(vm)
                 Screen.DEVICE_OFFLINE -> DeviceOfflineScreen(vm)
                 Screen.STATS -> StatsScreen(vm)
+                Screen.CATALOG -> CatalogScreen(vm)
+                Screen.AUDIT -> AuditScreen(vm)
                 Screen.AI_TODAY -> AiTodayScreen(vm)
                 Screen.AI_SCORING -> AiScoringScreen(vm)
                 Screen.AI_REMINDER -> AiReminderScreen(vm)
             }
           }
         }
-    }
     }
 }
 
@@ -206,8 +202,8 @@ fun CustomerFormScreen(vm: DebtViewModel) {
         AppField("Họ và tên", vm.custName) { vm.custName = it }
         AppField("Số điện thoại", vm.custPhone, keyboard = KeyboardType.Phone) { vm.custPhone = it }
         AppField("Địa chỉ", vm.custAddress) { vm.custAddress = it }
+        CustomerBusinessFields(vm)
         AppField("Hạn mức nợ (đ)", vm.custLimit, keyboard = KeyboardType.Number) { vm.custLimit = it }
-        InfoBanner("VietQR có sẵn ngay sau khi lưu hồ sơ. Mã dùng tài khoản nhận tiền của cửa hàng và nội dung riêng cho khách hàng.")
 
         AppCard {
             Row(
@@ -215,7 +211,7 @@ fun CustomerFormScreen(vm: DebtViewModel) {
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
-                Text("Bật cảnh báo thiết bị từ ngày đến hạn", color = TextMain, fontSize = 14.sp, modifier = Modifier.weight(1f))
+                Text("Bật cảnh báo thiết bị khi quá hạn", color = TextMain, fontSize = 14.sp, modifier = Modifier.weight(1f))
                 Switch(checked = vm.custIot, onCheckedChange = { vm.custIot = it })
             }
         }
@@ -245,6 +241,7 @@ fun CustomerDebtScreen(vm: DebtViewModel) {
             }
             HorizontalDivider(color=Line)
             Text(c.address, color = TextMuted, fontSize = 14.sp)
+            CustomerBusinessDetails(c,vm)
         }
 
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -253,37 +250,12 @@ fun CustomerDebtScreen(vm: DebtViewModel) {
         }
 
         AppCard {
-            Text("VietQR thanh toán",fontWeight=FontWeight.Bold,color=Teal)
-            Text(if(remaining>0) "Quét để thanh toán ${vnd(remaining)} cho khách hàng này." else "QR đã sẵn sàng. Người trả nhập số tiền trong ứng dụng ngân hàng.",color=TextMuted)
-            Button(onClick={vm.openCustomerQr(c.id)},modifier=Modifier.fillMaxWidth()) { Text("Mở VietQR của khách hàng") }
-        }
-
-        AppCard {
             val assessment = vm.assess(c)
-            Text(if (assessment.level == RiskLevel.UNKNOWN) "Tín nhiệm · cần thêm lịch sử trả nợ" else "AI: ${assessment.score}/100 · ${assessment.level.label}", color = Teal)
+            Text("AI: ${assessment.score}/100 · ${assessment.level.label}", color = Teal)
             Text("Hạn mức áp dụng: ${vnd(c.creditLimit)}", color = TextMuted)
             OutlinedButton(onClick = { vm.open(Screen.AI_SCORING) }) { Text("Xem phân tích và gợi ý hạn mức") }
         }
-        val recent = remember(c.id, vm.dataRevision) {
-            val ids = list.map { it.id }.toSet()
-            vm.payments.asReversed().filter { it.orderId in ids }
-                .sortedByDescending { it.paidOn?.let(DebtDates::parse) }.take(5)
-        }
-        if (recent.isNotEmpty()) {
-            SectionTitle("Lần thu gần đây")
-            AppCard {
-                recent.forEachIndexed { index, payment ->
-                    if (index > 0) HorizontalDivider(color=Line)
-                    Row(Modifier.fillMaxWidth().clickable { vm.openReceipt(payment.id) }, horizontalArrangement=Arrangement.spacedBy(8.dp)) {
-                        Column(Modifier.weight(1f)) {
-                            Text(payment.paidOn ?: "Chưa rõ ngày", fontWeight=FontWeight.Medium)
-                            Text(payment.orderId, color=TextMuted, fontSize=12.sp)
-                        }
-                        Text("+ ${vnd(payment.amount)}", color=Teal, fontWeight=FontWeight.Bold)
-                    }
-                }
-            }
-        }
+        CustomerStatementPanel(vm,c)
         SectionTitle("Đơn hàng")
         if (list.isEmpty()) EmptyText("Khách hàng chưa có đơn nào")
         list.forEach { o -> OrderRow(o) { vm.openPayment(o) } }
@@ -294,7 +266,7 @@ fun CustomerDebtScreen(vm: DebtViewModel) {
 
         if (vm.isAdmin) {
             OutlinedButton(onClick = { vm.openEditCustomer(c) }, modifier = Modifier.fillMaxWidth()) { Text("Sửa thông tin") }
-            OutlinedButton(onClick = { vm.submit { vm.deleteCustomer(c.id) } }, modifier = Modifier.fillMaxWidth()) {
+            OutlinedButton(onClick = { vm.pendingDeleteCustomer=c.id }, modifier = Modifier.fillMaxWidth()) {
                 Text("Xóa khách hàng", color = Rose)
             }
         }
@@ -327,24 +299,20 @@ fun PaymentScreen(vm: DebtViewModel) {
             }
         }
 
-        if (o.remaining > 0L) {
-            CollectPayment(vm,o)
-            OutlinedButton(onClick={vm.selectedCustomerId=o.customerId;vm.reminderTab=0;vm.open(Screen.AI_REMINDER)},modifier=Modifier.fillMaxWidth()) {
-                Text("Soạn nhắc nợ & VietQR")
-            }
-        }
         SectionTitle("Lịch sử thu tiền")
-        val history = remember(o.id,vm.dataRevision) { vm.payments.asReversed().filter { it.orderId==o.id } }
-        if (history.isEmpty()) EmptyText("Đơn này chưa có lần thu tiền nào.")
-        history.forEach { p -> AppCard(onClick={ vm.openReceipt(p.id) }) {
-            Text(vnd(p.amount),fontWeight=FontWeight.Bold,color=Teal)
-            Text("${p.paidOn ?: "Chưa rõ ngày"} · ${p.method.label}",color=TextMuted)
-            Text("Xem phiếu thu",fontSize=12.sp,color=Teal)
-        } }
+        PaymentHistoryPanel(vm,o)
+        if (o.remaining > 0L) {
+            OutlinedButton(onClick = { vm.selectedCustomerId = o.customerId; vm.reminderTab = 0; vm.open(Screen.AI_REMINDER) }, modifier = Modifier.fillMaxWidth()) { Text("Soạn nhắc nợ & VietQR") }
+            SectionTitle("Ghi nhận thanh toán")
+            AppField("Số tiền khách trả (đ)", vm.paymentText, keyboard = KeyboardType.Number) {
+                vm.paymentText = it.filter { c -> c.isDigit() }
+            }
+            PaymentConfirmation(vm,o)
+        }
 
         if (vm.isAdmin) {
             OutlinedButton(onClick = { vm.openEditOrder(o) }, modifier = Modifier.fillMaxWidth()) { Text("Sửa đơn") }
-            OutlinedButton(onClick = { vm.submit { vm.deleteOrder(o.id) } }, modifier = Modifier.fillMaxWidth()) {
+            OutlinedButton(onClick = { vm.pendingDeleteOrder=o.id }, modifier = Modifier.fillMaxWidth()) {
                 Text("Xóa đơn", color = Rose)
             }
         }
@@ -384,24 +352,72 @@ fun AlertDetailScreen(vm: DebtViewModel) {
     val o = vm.selectedOrder() ?: return
     Page {
         AppCard {
-            Text(dueText(o), color = statusColor(o), fontWeight = FontWeight.Bold, fontSize = 14.sp)
+            Text("Quá hạn", color = Rose, fontWeight = FontWeight.Bold, fontSize = 14.sp)
             Text(o.customerName, color = TextMain, fontWeight = FontWeight.Bold, fontSize = 18.sp)
             Text("${o.id} · ${dueText(o)}", color = TextMuted, fontSize = 14.sp)
             Text("Còn nợ: ${vnd(o.remaining)}", color = Rose, fontWeight = FontWeight.ExtraBold, fontSize = 16.sp)
         }
 
-        AppCard(onClick = { vm.open(Screen.DEVICE) }) {
-            val enabled = vm.customers.any { it.id == o.customerId && it.iotAlert }
-            Text("Cảnh báo tại quầy", fontWeight = FontWeight.Bold)
-            Text(if (enabled && o.remaining > 0 && o.daysOverdue >= 0) "Đơn đang trong danh sách cảnh báo"
-                else "Đơn ngoài danh sách cảnh báo", color = TextMuted)
-            Text("Xem thiết bị ESP32 →", color = Teal)
+        AppCard {
+            Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                Text("Chuông", color = TextMuted, fontSize = 14.sp)
+                Text(if (vm.buzzerOn()) "Đang kêu" else "Đang tắt", color = TextMain, fontSize = 14.sp)
+            }
+            Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                Text("Đèn đỏ", color = TextMuted, fontSize = 14.sp)
+                Text(if (vm.deviceOutput().ledOn) "Bật" else "Tắt", color = TextMain, fontSize = 14.sp)
+            }
         }
 
         Button(onClick = { vm.openPayment(o) }, modifier = Modifier.fillMaxWidth().height(50.dp), shape = RoundedCornerShape(12.dp)) {
             Text("Thu nợ", fontWeight = FontWeight.Bold, fontSize = 15.sp)
         }
+        OutlinedButton(onClick = { vm.toggleSnooze() }, modifier = Modifier.fillMaxWidth()) {
+            Text(if (vm.device.buzzerSnoozed) "Bật lại chuông" else "Tạm tắt chuông")
+        }
         OutlinedButton(onClick = { vm.back() }, modifier = Modifier.fillMaxWidth()) { Text("Quay lại") }
+    }
+}
+
+@Composable
+fun DeviceScreen(vm: DebtViewModel) {
+    val d = vm.device
+    Page {
+        AppCard {
+            Text(d.name, color = TextMain, fontWeight = FontWeight.Bold, fontSize = 18.sp)
+            Text("Trạng thái mô phỏng trong ứng dụng",color=TextMuted,fontSize=12.sp)
+            Text(
+                if (d.online) "Đang kết nối" else "Mất kết nối",
+                color = if (d.online) Teal else Rose,
+                fontWeight = FontWeight.SemiBold,
+                fontSize = 15.sp
+            )
+            Text("Wi-Fi: ${d.ssid}", color = TextMuted, fontSize = 14.sp)
+            Text("IP: ${d.ip}", color = TextMuted, fontSize = 14.sp)
+            Text("Đồng bộ lần cuối: ${d.lastSync}", color = TextMuted, fontSize = 14.sp)
+        }
+
+        LanDevicePanel(vm)
+        DeviceDisplayPanel(vm)
+        if (vm.isAdmin) {
+            SectionTitle("Cấu hình")
+            AppField("Tên Wi-Fi", vm.devSsid) { vm.devSsid = it }
+            AppField("Địa chỉ IP", vm.devIp) { vm.devIp = it }
+            AppField("Giờ yên lặng", vm.devQuiet) { vm.devQuiet = it }
+            Button(onClick = { vm.submit { vm.saveDevice() } }, modifier = Modifier.fillMaxWidth()) {
+                Text("Lưu cấu hình")
+            }
+        }
+
+        Button(
+            onClick = {
+                if (d.online) vm.toggleWifi()
+                vm.open(Screen.DEVICE_OFFLINE)
+            },
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(if (d.online) "Mô phỏng mất Wi-Fi" else "Xem hàng đợi & kết nối lại")
+        }
     }
 }
 
@@ -416,18 +432,9 @@ fun DeviceOfflineScreen(vm: DebtViewModel) {
                 fontWeight = FontWeight.Bold,
                 fontSize = 17.sp
             )
-            Text("Các lệnh sẽ được xếp hàng đợi và gửi khi có mạng trở lại.", color = TextMuted, fontSize = 14.sp)
+            Text("Mô phỏng: trạng thái mới nhất được đồng bộ khi kết nối lại. Chưa gửi tới phần cứng thật.", color = TextMuted, fontSize = 14.sp)
         }
 
-        if (vm.isAdmin) {
-            AppCard {
-                Text("Cấu hình mô phỏng", fontWeight=FontWeight.Bold)
-                AppField("Tên Wi-Fi minh họa", vm.devSsid) { vm.devSsid = it }
-                AppField("Địa chỉ IP minh họa", vm.devIp) { vm.devIp = it }
-                AppField("Giờ yên lặng minh họa", vm.devQuiet) { vm.devQuiet = it }
-                OutlinedButton(onClick={vm.saveDevice()}) { Text("Lưu cấu hình") }
-            }
-        }
         SectionTitle("Hàng đợi (${d.pending.size})")
         if (d.pending.isEmpty()) EmptyText("Không có lệnh chờ")
         d.pending.forEach { cmd ->
@@ -448,6 +455,9 @@ fun StatsScreen(vm: DebtViewModel) {
     val totalRemaining = vm.orders.sumOf { it.remaining }
     Page {
         ScreenIntro("Bức tranh công nợ","Tổng hợp từ các đơn hàng đang có trong sổ.",Icons.Default.DateRange)
+        DebtReportPanel(vm)
+        CashFlowPanel(vm)
+        DebtAgingPanel(vm)
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             KpiCard("Doanh số", vnd(totalSales), "${vm.orders.size} đơn", TextMain, Modifier.weight(1f))
             KpiCard("Đã thu", vnd(totalPaid), "", Teal, Modifier.weight(1f))

@@ -1,0 +1,9 @@
+12-05 14:45:14.258  9119  9176 I TestRunner: started: privateRepositorySurvivesReloadWithPaymentLedger(com.example.doan24_thu7.AiDeviceTest)
+12-05 14:45:14.268  1706  7701 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.apps.wallpaper
+12-05 14:45:14.291  1706  7701 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.android.systemui
+12-05 14:45:14.309   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:45:14.319   322  9249 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:45:14.326  9217  9234 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.nfc.INfc/default (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+12-05 14:45:14.334   322  9250 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:45:14.343  1706  5894 I GetConfigSnapshotOp: (REDACTED) Succeeded but not registered: %s
+12-05 14:45:14.452  9119  9176 I TestRunner: finished: privateRepositorySurvivesReloadWithPaymentLedger(com.example.doan24_thu7.AiDeviceTest)

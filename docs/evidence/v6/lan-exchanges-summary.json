@@ -1,0 +1,164 @@
+[
+  {
+    "requestId": "REQ-ACTIVE",
+    "led": true,
+    "buzzer": true,
+    "debts": 1,
+    "tasks": 0,
+    "ackMatches": true,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "REQ-CLEAR",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": true,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "58cf3c89-f602-43ec-af02-005989a16efe",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": false,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "58cf3c89-f602-43ec-af02-005989a16efe",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": false,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "58cf3c89-f602-43ec-af02-005989a16efe",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": true,
+    "oversizedResponseFixture": true
+  },
+  {
+    "requestId": "0aadbec3-1672-4977-957d-627e9d158eef",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": true,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "REQ-ACTIVE",
+    "led": true,
+    "buzzer": true,
+    "debts": 1,
+    "tasks": 0,
+    "ackMatches": true,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "REQ-CLEAR",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": true,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "321426cb-0f77-4df8-a96a-e7d7191c1946",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": false,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "321426cb-0f77-4df8-a96a-e7d7191c1946",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": false,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "321426cb-0f77-4df8-a96a-e7d7191c1946",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": true,
+    "oversizedResponseFixture": true
+  },
+  {
+    "requestId": "fc103350-a9e5-4b67-80e2-eab27b5a8c74",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": true,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "REQ-ACTIVE",
+    "led": true,
+    "buzzer": true,
+    "debts": 1,
+    "tasks": 0,
+    "ackMatches": true,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "REQ-CLEAR",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": true,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "bc7c0528-759a-4080-8d41-bbd7c0499f63",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": false,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "bc7c0528-759a-4080-8d41-bbd7c0499f63",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": false,
+    "oversizedResponseFixture": false
+  },
+  {
+    "requestId": "bc7c0528-759a-4080-8d41-bbd7c0499f63",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": true,
+    "oversizedResponseFixture": true
+  },
+  {
+    "requestId": "40d76ea9-da29-433e-a2eb-8f339094dd2f",
+    "led": false,
+    "buzzer": false,
+    "debts": 0,
+    "tasks": 0,
+    "ackMatches": true,
+    "oversizedResponseFixture": false
+  }
+]

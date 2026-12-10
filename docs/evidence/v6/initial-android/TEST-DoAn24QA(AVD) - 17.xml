@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="45" failures="1" errors="0" skipped="0" time="0.000" timestamp="2026-12-05T08:11:56" hostname="localhost">
+  <testsuite name="com.example.doan24_thu7.AiDeviceTest" tests="3" failures="0" errors="0" skipped="0" time="1.266" timestamp="2026-12-05T08:11:56" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="generatedQrCanBeDecodedByIndependentReader" classname="com.example.doan24_thu7.AiDeviceTest" time="0.240" />
+    <testcase name="privateRepositorySurvivesReloadWithPaymentLedger" classname="com.example.doan24_thu7.AiDeviceTest" time="0.123" />
+    <testcase name="realMlKitReadsImageAndExtractsDebt" classname="com.example.doan24_thu7.AiDeviceTest" time="0.903" />
+  </testsuite>
+  <testsuite name="com.example.doan24_thu7.AiUiTest" tests="7" failures="0" errors="0" skipped="0" time="20.244" timestamp="2026-12-05T08:11:56" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="reminderDisplaysActualQrAndEditableDraft" classname="com.example.doan24_thu7.AiUiTest" time="4.050" />
+    <testcase name="galleryResultRunsRealOcrIntoReviewScreen" classname="com.example.doan24_thu7.AiUiTest" time="3.258" />
+    <testcase name="scoringShowsRealAssessmentAndRequiresLimitConfirmation" classname="com.example.doan24_thu7.AiUiTest" time="1.937" />
+    <testcase name="ocrReviewPrefillsButOnlyConfirmationWritesOrder" classname="com.example.doan24_thu7.AiUiTest" time="2.779" />
+    <testcase name="handwritingDemoRunsBundledVietnameseModel" classname="com.example.doan24_thu7.AiUiTest" time="3.375" />
+    <testcase name="bundledDemoInvoiceRunsOfflineThroughReviewAndSave" classname="com.example.doan24_thu7.AiUiTest" time="3.498" />
+    <testcase name="photoPreviewSurvivesReplacingImage" classname="com.example.doan24_thu7.AiUiTest" time="1.347" />
+  </testsuite>
+  <testsuite name="com.example.doan24_thu7.AutomaticAiDeviceTest" tests="4" failures="0" errors="0" skipped="0" time="4.601" timestamp="2026-12-05T08:11:56" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="sameImageUsesCacheAndStillRequiresReview" classname="com.example.doan24_thu7.AutomaticAiDeviceTest" time="1.547" />
+    <testcase name="cancelledOcrDoesNotInstallStaleResultAfterLogout" classname="com.example.doan24_thu7.AutomaticAiDeviceTest" time="0.821" />
+    <testcase name="automaticQueueReactsToAcknowledgementAndHasReviewableDraft" classname="com.example.doan24_thu7.AutomaticAiDeviceTest" time="1.215" />
+    <testcase name="slowStorageKeepsUiResponsiveAndRejectsDoubleSubmission" classname="com.example.doan24_thu7.AutomaticAiDeviceTest" time="1.018" />
+  </testsuite>
+  <testsuite name="com.example.doan24_thu7.ComprehensiveDeviceTest" tests="10" failures="1" errors="0" skipped="0" time="18.955" timestamp="2026-12-05T08:11:56" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="notificationPostsFromPersistedLedgerAndCancelsAfterSettlement" classname="com.example.doan24_thu7.ComprehensiveDeviceTest" time="0.703" />
+    <testcase name="aiUsesCatalogPriceWithVisibleSourceAndReview" classname="com.example.doan24_thu7.ComprehensiveDeviceTest" time="2.221" />
+    <testcase name="paymentRequiresConfirmationAndCancelLeavesLedgerUntouched" classname="com.example.doan24_thu7.ComprehensiveDeviceTest" time="0.923">
+      <failure>java.lang.AssertionError: Failed to capture a node to bitmap.
+Reason: Expected exactly '1' node but found '2' nodes that satisfy: (isRoot)
+Nodes found:
+1) Node #1765 at (l=0.0, t=0.0, r=1080.0, b=2400.0)px
+Has 1 child
+2) Node #1817 at (l=0.0, t=0.0, r=836.0, b=721.0)px
+Has 1 child
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.AndroidImageHelpers_androidKt.captureToImage(AndroidImageHelpers.android.kt:51)
+	at com.example.doan24_thu7.ComprehensiveDeviceTest.shot(ComprehensiveDeviceTest.kt:44)
+	at com.example.doan24_thu7.ComprehensiveDeviceTest.paymentRequiresConfirmationAndCancelLeavesLedgerUntouched(ComprehensiveDeviceTest.kt:79)
+</failure>
+    </testcase>
+    <testcase name="lanSocketAckMatchesStateAndSettlementClearsOutputs" classname="com.example.doan24_thu7.ComprehensiveDeviceTest" time="2.441" />
+    <testcase name="nativeCashflowPdfWrapsLongVietnameseRowsAcrossPages" classname="com.example.doan24_thu7.ComprehensiveDeviceTest" time="1.639" />
+    <testcase name="dailyCashCsvButtonWritesRealUtf8File" classname="com.example.doan24_thu7.ComprehensiveDeviceTest" time="1.185" />
+    <testcase name="lanRejectsWrongCredentialsMismatchedAckAndOversizedResponse" classname="com.example.doan24_thu7.ComprehensiveDeviceTest" time="3.926" />
+    <testcase name="lanKeyIsEncryptedAndBridgeCanReloadThenSync" classname="com.example.doan24_thu7.ComprehensiveDeviceTest" time="0.774" />
+    <testcase name="auditRendersActorAndActionAndSupportsSearch" classname="com.example.doan24_thu7.ComprehensiveDeviceTest" time="1.414" />
+    <testcase name="catalogCreatesSearchableProductAndOrderPickerUsesIt" classname="com.example.doan24_thu7.ComprehensiveDeviceTest" time="3.729" />
+  </testsuite>
+  <testsuite name="com.example.doan24_thu7.CrossFeatureDeviceTest" tests="5" failures="0" errors="0" skipped="0" time="8.078" timestamp="2026-12-05T08:11:56" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="paymentRegeneratesQrAndDraftAndSettlementDisablesSharing" classname="com.example.doan24_thu7.CrossFeatureDeviceTest" time="1.311" />
+    <testcase name="restoringLedgerCancelsQueuedOcrAndDiscardsPreviousDraft" classname="com.example.doan24_thu7.CrossFeatureDeviceTest" time="1.216" />
+    <testcase name="switchingCustomerThroughSettingsDoesNotChangeTheOrderBeingEdited" classname="com.example.doan24_thu7.CrossFeatureDeviceTest" time="1.719" />
+    <testcase name="staffNavigationNeverExposesAdministrativeActions" classname="com.example.doan24_thu7.CrossFeatureDeviceTest" time="1.212" />
+    <testcase name="queuedOcrKeepsCustomerIdentityWhileOtherScreensRemainUsable" classname="com.example.doan24_thu7.CrossFeatureDeviceTest" time="2.620" />
+  </testsuite>
+  <testsuite name="com.example.doan24_thu7.DesignLayoutTest" tests="1" failures="0" errors="0" skipped="0" time="1.309" timestamp="2026-12-05T08:11:56" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="enlargedTextAndNarrowScreenKeepPrimaryActionsReachable" classname="com.example.doan24_thu7.DesignLayoutTest" time="1.309" />
+  </testsuite>
+  <testsuite name="com.example.doan24_thu7.DesignNavigationTest" tests="2" failures="0" errors="0" skipped="0" time="9.613" timestamp="2026-12-05T08:11:56" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="profileMenuAndBackNavigationRemainAvailable" classname="com.example.doan24_thu7.DesignNavigationTest" time="3.080" />
+    <testcase name="redesignedNavigationKeepsLedgerAndAllAiEntryPoints" classname="com.example.doan24_thu7.DesignNavigationTest" time="6.533" />
+  </testsuite>
+  <testsuite name="com.example.doan24_thu7.ExampleInstrumentedTest" tests="1" failures="0" errors="0" skipped="0" time="0.005" timestamp="2026-12-05T08:11:56" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="useAppContext" classname="com.example.doan24_thu7.ExampleInstrumentedTest" time="0.005" />
+  </testsuite>
+  <testsuite name="com.example.doan24_thu7.MainFlowTest" tests="1" failures="0" errors="0" skipped="0" time="2.841" timestamp="2026-12-05T08:11:56" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="loginNavigatesThroughAiAndKeepsScreenOnRotation" classname="com.example.doan24_thu7.MainFlowTest" time="2.841" />
+  </testsuite>
+  <testsuite name="com.example.doan24_thu7.OfflineOcrTest" tests="4" failures="0" errors="0" skipped="0" time="16.018" timestamp="2026-12-05T08:11:56" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="blankLineDoesNotInventDebtText" classname="com.example.doan24_thu7.OfflineOcrTest" time="2.162" />
+    <testcase name="detectsTwoHandwrittenLinesInPage" classname="com.example.doan24_thu7.OfflineOcrTest" time="4.209" />
+    <testcase name="realHandwritingSamplesProduceMeasuredText" classname="com.example.doan24_thu7.OfflineOcrTest" time="8.169" />
+    <testcase name="bundledModelReadsInvoicePixelsAndExtractsMoney" classname="com.example.doan24_thu7.OfflineOcrTest" time="1.478" />
+  </testsuite>
+  <testsuite name="com.example.doan24_thu7.UpgradeDeviceTest" tests="7" failures="0" errors="0" skipped="0" time="13.500" timestamp="2026-12-05T08:11:56" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="nativePdfExportsVietnameseMultiPageAndEmptyReports" classname="com.example.doan24_thu7.UpgradeDeviceTest" time="0.874" />
+    <testcase name="profileFieldsAndAssignmentAreEditableAndPersisted" classname="com.example.doan24_thu7.UpgradeDeviceTest" time="3.299" />
+    <testcase name="assistantRequiresReviewThenAddsCorrectItemsAndSavesOrder" classname="com.example.doan24_thu7.UpgradeDeviceTest" time="3.402" />
+    <testcase name="oledDisplaysDebtAndAiAndClearsLedWhenAllDueOrdersArePaid" classname="com.example.doan24_thu7.UpgradeDeviceTest" time="1.256" />
+    <testcase name="reportPanelValidatesDatesAndShowsCorrectScope" classname="com.example.doan24_thu7.UpgradeDeviceTest" time="1.822" />
+    <testcase name="personalScopeSwitchAndUserChangeRefreshRenderedAdvice" classname="com.example.doan24_thu7.UpgradeDeviceTest" time="1.539" />
+    <testcase name="savePdfButtonWritesToDestinationReturnedByAndroidDocumentPicker" classname="com.example.doan24_thu7.UpgradeDeviceTest" time="1.308" />
+  </testsuite>
+</testsuites>

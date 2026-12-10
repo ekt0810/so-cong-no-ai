@@ -9,7 +9,7 @@ import kotlinx.coroutines.ensureActive
 /** Immutable indexes shared by screens and automatic analysis; never scan the whole ledger per customer. */
 class LedgerIndex(orders: List<Order>, payments: List<PaymentRecord>) {
     val ordersByCustomer = orders.groupBy { it.customerId }
-    val paymentsByOrder = payments.groupBy { it.orderId }
+    val paymentsByOrder = payments.filterNot { it.isVoided }.groupBy { it.orderId }
     val debtByCustomer = ordersByCustomer.mapValues { (_, rows) -> rows.sumOf { it.remaining } }
     fun orders(id: String) = ordersByCustomer[id].orEmpty()
     fun payments(id: String) = orders(id).flatMap { paymentsByOrder[it.id].orEmpty() }
@@ -34,7 +34,7 @@ object IntelligenceEngine {
     /** Policy recommendations accompany the trained logistic model; they are not new ML predictions. */
     suspend fun analyze(customers: List<Customer>, index: LedgerIndex, bank: BankSettings,
                         today: LocalDate, assessments: Map<String, CreditAssessment>,
-                        acknowledged: Set<String>): IntelligenceReport {
+                        acknowledged: Set<String>, canConfigureBank: Boolean = true): IntelligenceReport {
         val started = System.nanoTime()
         val actions = mutableListOf<AiAction>()
         var overdue = 0L; var due7 = 0L; var thin = 0
@@ -64,7 +64,7 @@ object IntelligenceEngine {
             val key = "${today};${c.id};${a.outstanding};${kind.name};${a.maxOverdueDays}"
             if(key !in acknowledged) actions += AiAction(key,c.id,c.name,reason,kind,priority,a.outstanding,tone(a))
         }
-        if (bank.validationError()!=null && actions.any { it.kind != AiActionKind.CHECK_HISTORY }) {
+        if (canConfigureBank && bank.validationError()!=null && actions.any { it.kind != AiActionKind.CHECK_HISTORY }) {
             val key="$today;BANK_SETUP"
             if(key !in acknowledged) actions += AiAction(key,"","Hoàn tất tài khoản VietQR",
                 "Có khoản cần theo dõi nhưng chưa đủ thông tin nhận tiền. Quản lý cấu hình để bản nháp có mã QR.",

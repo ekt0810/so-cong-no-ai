@@ -1,0 +1,89 @@
+12-05 14:45:13.337  9119  9176 I TestRunner: started: generatedQrCanBeDecodedByIndependentReader(com.example.doan24_thu7.AiDeviceTest)
+12-05 14:45:13.347  1706  8781 I GetConfigSnapshotOp: (REDACTED) Succeeded but not registered: %s
+12-05 14:45:13.361  9182  9219 D ContactsDatabaseHelper: WAL enabled for profile.db: false
+12-05 14:45:13.426  9182  9219 V ContactsProvider: 0 Dangling Contacts have been cleaned up.
+12-05 14:45:13.436  1706  8781 I GetConfigSnapshotOp: (REDACTED) Succeeded but not registered: %s
+12-05 14:45:13.477  8915  8937 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-05 14:45:13.617  1706  8781 I GetConfigSnapshotOp: (REDACTED) Succeeded but not registered: %s
+12-05 14:45:13.624  1706  8781 I GetConfigSnapshotOp: (REDACTED) Succeeded but not registered: %s
+12-05 14:45:13.628  8189  8337 I Finsky  : [88] Finished cleaning the verify apps datastore
+12-05 14:45:13.649  8189  8272 E AbstractLogEventBuilder: The provided ProductIdOrigin 3 is not one of the process-level expected values: 1 or 2
+12-05 14:45:13.654  8189  8189 I Finsky  : [2] VerifyApps: Notify enable GPP task disabled by feature flag.
+12-05 14:45:13.654  8189  8189 I Finsky  : [2] VerifyApps: Done verifying installed packages (AutoScan)
+12-05 14:45:13.671  1706  8781 I GetConfigSnapshotOp: (REDACTED) Succeeded but not registered: %s
+12-05 14:45:13.673  8189  8637 I Finsky  : [107] SCH: jobFinished: 10-8. TimeElapsed: 12046ms.
+12-05 14:45:13.673  8189  8637 I Finsky  : [107] WM::SCH: Logging work end for 10-8
+12-05 14:45:13.737   321   321 I lowmemorykiller: Kill 'com.google.android.packageinstaller' (9023), uid 10118, oom_score_adj 925 to free 109260kB rss, 55044kB anon rss, 0kB swap, 0kB dmabuf_pss, 0kB dmabuf_rss; reason: min watermark is breached
+12-05 14:45:13.747   686  1821 V SafetySourceDataValidat: Package: com.android.vending has expected signature
+12-05 14:45:13.766   488   488 I Zygote  : Process 9023 exited due to signal 9 (Killed)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: (REDACTED) Phenotype API error (expected). Event: %s, EventCode: %s
+12-05 14:45:13.771  1706  5894 I PhBaseOp: fmad: 29514: Storage info not created for Play Store.
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at fmev.a(:com.google.android.gms@263234038@26.32.34 (260800-968093310):1065)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at fmdk.i(:com.google.android.gms@263234038@26.32.34 (260800-968093310):13)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at fmcc.h(:com.google.android.gms@263234038@26.32.34 (260800-968093310):34)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at fmcc.f(:com.google.android.gms@263234038@26.32.34 (260800-968093310):16)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at dgbj.fw(:com.google.android.gms@263234038@26.32.34 (260800-968093310):1)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at dgbv.run(:com.google.android.gms@263234038@26.32.34 (260800-968093310):122)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at hnzc.run(:com.google.android.gms@263234038@26.32.34 (260800-968093310):23)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at bnlm.d(:com.google.android.gms@263234038@26.32.34 (260800-968093310):50)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at bnlm.c(:com.google.android.gms@263234038@26.32.34 (260800-968093310):6)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at bnlm.run(:com.google.android.gms@263234038@26.32.34 (260800-968093310):108)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at bnrm.run(:com.google.android.gms@263234038@26.32.34 (260800-968093310):8)
+12-05 14:45:13.771  1706  5894 I PhBaseOp: 	at java.lang.Thread.run(Thread.java:1571)
+12-05 14:45:13.779   686   719 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10118/pid_9023
+12-05 14:45:13.785  1706  5894 W AsyncOperation: operation=GetStorageInfoGmsOperation, opStatusCode=29514 [CONTEXT service_id=51 ]
+12-05 14:45:13.785  1706  5894 W AsyncOperation: OperationException[Status{statusCode=Storage info not created for Play Store., resolution=null}]
+12-05 14:45:13.785  1706  5894 W AsyncOperation: 	at fmcc.h(:com.google.android.gms@263234038@26.32.34 (260800-968093310):74)
+12-05 14:45:13.785  1706  5894 W AsyncOperation: 	at fmcc.f(:com.google.android.gms@263234038@26.32.34 (260800-968093310):16)
+12-05 14:45:13.785  1706  5894 W AsyncOperation: 	at dgbj.fw(:com.google.android.gms@263234038@26.32.34 (260800-968093310):1)
+12-05 14:45:13.785  1706  5894 W AsyncOperation: 	at dgbv.run(:com.google.android.gms@263234038@26.32.34 (260800-968093310):122)
+12-05 14:45:13.785  1706  5894 W AsyncOperation: 	at hnzc.run(:com.google.android.gms@263234038@26.32.34 (260800-968093310):23)
+12-05 14:45:13.785  1706  5894 W AsyncOperation: 	at bnlm.d(:com.google.android.gms@263234038@26.32.34 (260800-968093310):50)
+12-05 14:45:13.785  1706  5894 W AsyncOperation: 	at bnlm.c(:com.google.android.gms@263234038@26.32.34 (260800-968093310):6)
+12-05 14:45:13.785  1706  5894 W AsyncOperation: 	at bnlm.run(:com.google.android.gms@263234038@26.32.34 (260800-968093310):108)
+12-05 14:45:13.785  1706  5894 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-05 14:45:13.785  1706  5894 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-05 14:45:13.785  1706  5894 W AsyncOperation: 	at bnrm.run(:com.google.android.gms@263234038@26.32.34 (260800-968093310):8)
+12-05 14:45:13.785  1706  5894 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1571)
+12-05 14:45:13.798  8301  8475 I Finsky:background: [95] DSC::L: Update all listeners for download <9:RUNNING:72%[72%]> in group com.google.android.gms:fOD6PqhXRH6RkMpkd3ZH6w
+12-05 14:45:13.799  8301  8475 I Finsky:background: [95] DSC::L: Updating listener xur@29a85a3 for download
+12-05 14:45:13.799  8301  8475 I Finsky:background: [95] DSC::L: Updating listener DownloadServiceManagerListener::atpj@ee97d15 for download
+12-05 14:45:13.799  8301  8475 I Finsky:background: [95] DS: Received onProgress request_id=9
+12-05 14:45:13.799  8301  8475 I Finsky:background: [95] RM: receive resource status onProgress download_request_id=9, pkg_id=com.google.android.gms artifact_id=com.google.android.gms.apk reason=auto_update isid=fOD6PqhXRH6RkMpkd3ZH6w, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 57665195/79667130
+12-05 14:45:13.799  8301  8475 I Finsky:background: [95] DSC::L: Updating listener DownloadServiceManagerListener::vbz@8e600d2 for download
+12-05 14:45:13.799  8301  8475 I Finsky:background: [95] DS::IDC: updateWith: <9:RUNNING:72%[72%]>
+12-05 14:45:13.800  1706  1706 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:45:13.805  8301  8385 I Finsky:background: [61] RM: getStatus resource_request=efe29540-a8a0-4d31-82ad-966a886adf45 request_id=9 pkg_id=com.google.android.gms artifact_id=com.google.android.gms.apk isid=fOD6PqhXRH6RkMpkd3ZH6w
+12-05 14:45:13.805  8301  8385 I Finsky:background: [61] DSC: reviveDownload(9)
+12-05 14:45:13.808  8301  8385 I Finsky:background: [61] DS: reviveDownload(request_id=9)
+12-05 14:45:13.809  8301  8475 I Finsky:background: [95] DS: DS: onReviveDownload(request_id=9, files_to_download=[com.google.android.gms.apk(size:79667130)], context[group_id=com.google.android.gms:fOD6PqhXRH6RkMpkd3ZH6w], display_data[invisible=true, title=Play support libraries update], network_restrictions=ANY_NETWORK status=running, bytes_downloaded=57665195, total_bytes=79667130, retry[count=0, next_retry=n/a])
+12-05 14:45:13.812  8301  8301 I Finsky:background: [2] RF: onProgress request_id=9, pkg_id=com.google.android.gms artifact_id=com.google.android.gms.apk isid=fOD6PqhXRH6RkMpkd3ZH6w artifact_bytes=57665195/79667130 pkg_bytes=111376466/138604967
+12-05 14:45:13.813  8301  8301 I Finsky:background: [2] RF: Preventing total bytes update to listeners
+12-05 14:45:13.850  1706  7701 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.android.settings
+12-05 14:45:13.857  1706  8781 I GetConfigSnapshotOp: (REDACTED) Succeeded but not registered: %s
+12-05 14:45:13.864   321   321 I lowmemorykiller: Kill 'com.google.android.partnersetup' (8751), uid 10145, oom_score_adj 905 to free 119992kB rss, 56904kB anon rss, 0kB swap, 0kB dmabuf_pss, 0kB dmabuf_rss; reason: min watermark is breached
+12-05 14:45:13.884  1706  5894 I GetConfigSnapshotOp: (REDACTED) Succeeded but not registered: %s
+12-05 14:45:13.892   488   488 I Zygote  : Process 8751 exited due to signal 9 (Killed)
+12-05 14:45:13.907   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:45:13.907   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:45:13.907   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={10145} in 0ms
+12-05 14:45:13.907   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:45:13.908   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:45:13.908   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={20145} in 1ms
+12-05 14:45:13.914   686   719 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10145/pid_8751
+12-05 14:45:13.994   321   321 I lowmemorykiller: Kill 'com.google.android.settings.intelligence' (8972), uid 10148, oom_score_adj 905 to free 142764kB rss, 60460kB anon rss, 0kB swap, 0kB dmabuf_pss, 0kB dmabuf_rss; reason: min watermark is breached
+12-05 14:45:14.012   488   488 I Zygote  : Process 8972 exited due to signal 9 (Killed)
+12-05 14:45:14.034   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:45:14.037  8189  8276 I Finsky  : [60] App not installed com.android.hardware.gatekeeper
+12-05 14:45:14.037  8189  8276 W Finsky  : [60] Frosting: Failed to get Frosting Creation Time for com.android.hardware.gatekeeper. Error: com.android.hardware.gatekeeper
+12-05 14:45:14.047   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:45:14.047   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={10148} in 13ms
+12-05 14:45:14.047   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:45:14.047   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:45:14.048   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={20148} in 1ms
+12-05 14:45:14.049   686   719 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10148/pid_8972
+12-05 14:45:14.086  9182  9211 I PeopleDirectoryManager: Discovered 0 People Directories: []
+12-05 14:45:14.169  8153  8161 W libbinder.Binder: Binder transaction to android.content.IContentProvider, function: UNKNOWN_FUNCTION_NAME, code: 21, took 2550ms. Data bytes: 500 Reply bytes: 456 Flags: 18
+12-05 14:45:14.253  9119  9176 I TestRunner: finished: generatedQrCanBeDecodedByIndependentReader(com.example.doan24_thu7.AiDeviceTest)

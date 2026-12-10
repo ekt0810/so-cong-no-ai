@@ -1,0 +1,28 @@
+{
+  "version": "6.0-AI",
+  "versionCode": 7,
+  "verifiedOn": "2026-12-05",
+  "unitTests": 102,
+  "androidDistinctTests": 45,
+  "skippedTests": 0,
+  "lintErrors": 0,
+  "lintWarnings": 49,
+  "lintHints": 1,
+  "device": "Android 17 / API 37.2 x86_64, 16KB emulator",
+  "hardware": "ESP32 firmware compiled; Android LAN tested against localhost HTTP mock; no physical board tested",
+  "firmware": {
+    "ramBytes": 45592,
+    "flashBytes": 788945
+  },
+  "cashPdf": {
+    "pages": 3,
+    "uniqueRows": 30,
+    "totalVnd": 4500000
+  },
+  "cashCsv": {
+    "rows": 1,
+    "totalVnd": 1000
+  },
+  "signing": "debug APK; apksigner verify passed for ARM64 and universal",
+  "postSuiteChange": "backup/transfer exclusions XML only; assemble and lint rerun; final APK installed and launched"
+}

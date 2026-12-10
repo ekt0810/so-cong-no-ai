@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.UpgradeTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-05T07:47:58.346Z" hostname="EKT" time="0.073">
+  <properties/>
+  <testcase name="quietHoursAndSnoozeOnlyDisableBuzzerNotLed" classname="com.example.doan24_thu7.UpgradeTest" time="0.003"/>
+  <testcase name="businessFieldsAndAssignmentSurviveSaveExportAndReload" classname="com.example.doan24_thu7.UpgradeTest" time="0.011"/>
+  <testcase name="savedOrderHasCreatedDateAndEditingDoesNotChangeIt" classname="com.example.doan24_thu7.UpgradeTest" time="0.006"/>
+  <testcase name="twoStaffAccountsReceiveDifferentAssignedCustomersAndNoAdminSetupAction" classname="com.example.doan24_thu7.UpgradeTest" time="0.005"/>
+  <testcase name="disabledCustomerNeverTriggersDeviceAndSettingsPersist" classname="com.example.doan24_thu7.UpgradeTest" time="0.005"/>
+  <testcase name="pdfDateRangeIsInclusiveAndTotalsMatchFilteredLedger" classname="com.example.doan24_thu7.UpgradeTest" time="0.005"/>
+  <testcase name="legacyVersionOneReadsWithoutInventingCompanyAssignmentOrCreatedDate" classname="com.example.doan24_thu7.UpgradeTest" time="0.002"/>
+  <testcase name="invalidBusinessFieldsDoNotCommit" classname="com.example.doan24_thu7.UpgradeTest" time="0.005"/>
+  <testcase name="reviewingAnActionDoesNotHideItForAnotherAccount" classname="com.example.doan24_thu7.UpgradeTest" time="0.007"/>
+  <testcase name="reversedReportDatesRejected" classname="com.example.doan24_thu7.UpgradeTest" time="0.001"/>
+  <testcase name="itemRecommendationsUseOnlySelectedCustomersHistoryAndRevealPriceVariation" classname="com.example.doan24_thu7.UpgradeTest" time="0.006"/>
+  <testcase name="itemAssistantExtractsExplicitPricesAndRejectsAmbiguousOrMissingAmounts" classname="com.example.doan24_thu7.UpgradeTest" time="0.003"/>
+  <testcase name="reportExcludesSettledByDefaultAndCanIncludeThem" classname="com.example.doan24_thu7.UpgradeTest" time="0.001"/>
+  <testcase name="oledShowsDueTodayAndOverdueAndClearsAfterSettlement" classname="com.example.doan24_thu7.UpgradeTest" time="0.001"/>
+  <testcase name="pdfCreatedDateDoesNotUseDueDateForLegacyOrders" classname="com.example.doan24_thu7.UpgradeTest" time="0.0"/>
+  <testcase name="offlineDisplayFreezesThenReconnectsToPaidBalance" classname="com.example.doan24_thu7.UpgradeTest" time="0.005"/>
+  <testcase name="changingScopeInvalidatesInFlightAnalysis" classname="com.example.doan24_thu7.UpgradeTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

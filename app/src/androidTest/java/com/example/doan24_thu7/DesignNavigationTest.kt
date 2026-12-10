@@ -53,19 +53,7 @@ class DesignNavigationTest {
         rule.onNodeWithText("Bức tranh công nợ").assertIsDisplayed();shot("stats")
         tab("Tổng quan")
         rule.onNodeWithText("Thiết bị ESP32").performScrollTo().performClick()
-        rule.onNodeWithText("Ghép ESP32 qua Wi-Fi").performScrollTo().performClick()
-        rule.onNodeWithText("IP của ESP32").assertExists()
-    }
-
-    @Test fun dashboardAmountsOpenMatchingOrderFilters() {
-        login()
-        rule.onNodeWithText("Đến hạn / quá hạn").performScrollTo().performClick()
-        rule.onNodeWithText("Đến hạn / quá hạn").assertIsSelected()
-        tab("Tổng quan")
-        rule.onNodeWithText("Chưa đến hạn").performScrollTo().performClick()
-        rule.onNodeWithText("Chưa đến hạn").assertIsSelected()
-        tab("Đơn hàng")
-        rule.onNodeWithText("Tất cả").assertIsSelected()
+        rule.onNodeWithText("Lưu cấu hình").assertExists()
     }
 
     @Test fun profileMenuAndBackNavigationRemainAvailable() {

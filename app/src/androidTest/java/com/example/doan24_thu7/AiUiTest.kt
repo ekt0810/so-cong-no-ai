@@ -128,10 +128,10 @@ class AiUiTest {
         val vm=signedVm();vm.reminderTab=1;vm.open(Screen.AI_REMINDER)
         val before=vm.orders.size
         rule.setContent { TestFrame { if(vm.screen==Screen.ORDER_FORM) OrderFormScreen(vm) else AiReminderScreen(vm) } }
-        rule.runOnIdle { vm.scanOcr(InstrumentationRegistry.getInstrumentation().targetContext,DemoDocuments.invoice(InstrumentationRegistry.getInstrumentation().targetContext,vm.customers.first(),vm.today)) }
+        rule.onNodeWithText("Quét hóa đơn mẫu").performScrollTo().performClick()
         rule.waitUntil(60_000) { !vm.ocrBusy && vm.ocrDraft!=null }
         rule.runOnIdle { assertEquals(2,vm.ocrDraft!!.items.size);assertEquals(3_850_000L,vm.ocrDraft!!.total) }
-        rule.onNodeWithText("Bước 2 · Rà soát kết quả OCR").performScrollTo()
+        rule.onNodeWithText("Kết quả cần đối chiếu").performScrollTo()
         screenshot("ai-offline-invoice.png")
         rule.onAllNodes(isToggleable()).onLast().performScrollTo().performClick()
         rule.onNodeWithText("Điền vào đơn để kiểm tra").performScrollTo().performClick()
@@ -144,10 +144,9 @@ class AiUiTest {
     @Test fun handwritingDemoRunsBundledVietnameseModel() {
         val vm=signedVm();vm.reminderTab=1
         rule.setContent { TestFrame { AiReminderScreen(vm) } }
-        rule.runOnIdle { vm.useVietnameseHandwriting=true;vm.scanOcr(InstrumentationRegistry.getInstrumentation().targetContext,DemoDocuments.handwriting(InstrumentationRegistry.getInstrumentation().targetContext)) }
+        rule.onNodeWithText("Thử ảnh chữ viết tay").performScrollTo().performClick()
         rule.waitUntil(60_000) { !vm.ocrBusy && vm.ocrDraft!=null }
         rule.runOnIdle { assertTrue(normalizeText(vm.ocrRaw).contains("ban chat cua thanh cong")) }
-        rule.onNodeWithText("Xem / sửa văn bản OCR").performScrollTo().performClick()
         rule.onNodeWithText("Văn bản nhận diện / nhập để kiểm tra").performScrollTo()
         screenshot("ai-handwriting-vietnamese.png")
     }

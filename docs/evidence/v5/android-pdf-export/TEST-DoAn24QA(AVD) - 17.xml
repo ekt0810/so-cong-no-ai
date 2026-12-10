@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="1" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-05T07:48:20" hostname="localhost">
+  <testsuite name="com.example.doan24_thu7.UpgradeDeviceTest" tests="1" failures="0" errors="0" skipped="0" time="5.854" timestamp="2026-12-05T07:48:20" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="savePdfButtonWritesToDestinationReturnedByAndroidDocumentPicker" classname="com.example.doan24_thu7.UpgradeDeviceTest" time="5.854" />
+  </testsuite>
+</testsuites>

@@ -36,6 +36,17 @@ fun AiTodayScreen(vm:DebtViewModel) {
     val report=vm.intelligence
     LazyColumn(Modifier.fillMaxSize(),verticalArrangement=Arrangement.spacedBy(16.dp),contentPadding=PaddingValues(top=20.dp,bottom=28.dp)) {
         item("intro") { ScreenIntro("Hôm nay nên xử lý gì?","Trợ lý tự cập nhật sau giao dịch và khi sang ngày mới trong lúc mở app.",Icons.Default.Star) }
+        item("personal") {
+            AppCard {
+                Text("Gợi ý cho ${vm.currentUser?.name.orEmpty()}",fontWeight=FontWeight.Bold)
+                Text("Theo khách được phân công; trạng thái đã xem được lưu riêng từng tài khoản.",color=TextMuted,fontSize=12.sp)
+                if(vm.isAdmin) Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
+                    FilterChip(!vm.aiAllCustomers,{vm.setAiScope(false)},label={Text("Việc của tôi")})
+                    FilterChip(vm.aiAllCustomers,{vm.setAiScope(true)},label={Text("Toàn cửa hàng")})
+                }
+                if(vm.isAdmin && !vm.aiAllCustomers) Text("Bao gồm khách chưa phân công để quản lý tiếp nhận.",fontSize=12.sp,color=TextMuted)
+            }
+        }
         item("tools") {
             Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
                 FilledTonalButton(onClick={vm.open(Screen.AI_SCORING)},modifier=Modifier.weight(1f),contentPadding=PaddingValues(horizontal=8.dp,vertical=12.dp)) { Text("Tín nhiệm",fontSize=12.sp) }

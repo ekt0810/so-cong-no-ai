@@ -1,0 +1,58 @@
+ĐỒ ÁN 24 — SỔ CÔNG NỢ AI 7.0
+Ngày bàn giao: 05/12/2026
+
+Bản mới nhất là v7. Gói v5/v6 và bản gốc trong Downloads được giữ nguyên.
+
+1. CÀI APP
+- DoAn24-AI-v7.0-arm64.apk: dành cho điện thoại ARM64.
+- DoAn24-AI-v7.0-universal.apk: chọn khi chưa rõ kiến trúc hoặc dùng giả lập.
+- Chỉ cài một APK. Android 8.0 trở lên; APK debug dùng cho đồ án. Dung lượng lớn do kèm toàn bộ OCR offline.
+- Trước khi nâng cấp app có dữ liệu, xuất JSON từ Cài đặt. V7 đọc schema 1/2/3/4, bản cũ không đọc schema 4 của v7.
+- Nếu chữ ký không tương thích, xuất sao lưu từ app cũ trước khi cân nhắc gỡ/cài lại. Gỡ app làm mất cả sổ và bản lưu trước trong máy.
+
+2. ĐĂNG NHẬP DEMO
+- admin1@gmail.com hoặc admin2@gmail.com: quản lý.
+- nv1@gmail.com hoặc nv2@gmail.com: nhân viên.
+- Mật khẩu chung: 190305.
+
+3. PHẦN NÂNG CẤP MỚI
+- Hủy ghi nhận khoản thu nhập nhầm: mở đơn → mở một dòng lịch sử thu → Hủy ghi nhận khoản thu → nhập lý do → xác nhận.
+  Chỉ quản lý thực hiện được. Phiếu cũ vẫn còn, có người/thời điểm/lý do hủy; dư nợ tăng lại và AI/cảnh báo cập nhật. Đây không phải thao tác hoàn/chuyển tiền ngân hàng.
+- Phiếu thu: ở dòng lịch sử thu đã mở → Xuất PDF hoặc CSV. Phiếu bị hủy có tiêu đề ĐÃ HỦY.
+- Đối chiếu khách: mở hồ sơ công nợ → Đối chiếu công nợ của khách → xuất bảng đơn hoặc lịch sử thu/hủy.
+- Danh mục hàng loạt: Danh mục mặt hàng → Nhập / xuất danh mục CSV → chọn tệp hoặc Điền mẫu CSV → Xem trước CSV → kiểm tra, tích xác nhận → Nhập.
+  Mẫu đi kèm: Danh-muc-mau-v7.csv. Có 6 cột sku,name,unit,unitPrice,aliases,active. Giá là VND. Tối đa 1 MB / 5.000 hàng.
+  Khi SKU đã có, cần chọn cập nhật nếu muốn thay thông tin/giá. Không thay giá của đơn đã lưu, không xóa mặt hàng ngoài tệp. Tệp lỗi không được nhập một phần.
+- Phục hồi: Cài đặt → Dữ liệu và buổi demo → Xem bản lưu trước lần ghi gần nhất → xem trước → xác nhận hoặc hủy.
+  App giữ đúng một bản sổ hợp lệ trước mỗi lần ghi. Bản này không thay thế sao lưu ra ngoài.
+  Khi sổ hỏng, quản lý có thể phục hồi ngay trên màn Tổng quan từ bản trước hoặc JSON đã xuất. App giữ riêng tệp lỗi trước khi thay thế và dừng nếu không giữ được.
+
+4. CÁC CHỨC NĂNG VẪN GIỮ
+- AI tín nhiệm, gợi ý hạn mức, AI theo tài khoản, soạn nhắc nợ và VietQR.
+- OCR hóa đơn/chữ viết tay trên máy và điền đơn có bước kiểm tra.
+- AI mặt hàng dùng mô tả, danh mục và lịch sử. Ví dụ sau khi nhập mẫu CSV: tạo đơn → trợ lý mặt hàng → XM01 | 2 → 180.000 đ → xác nhận.
+- Báo cáo công nợ/thu tiền PDF/CSV, tuổi nợ, bộ lọc, hồ sơ công ty, nhật ký, nhắc nền điện thoại.
+- OLED/LED/còi mô phỏng và ESP32 LAN có ACK, firmware trong mã nguồn.
+
+5. KIỂM CHỨNG
+- 119 unit test + 52 Android test đạt: 171 bài khác nhau.
+- Lint: 0 lỗi, 49 cảnh báo, 1 gợi ý.
+- APK đã kiểm chữ ký. Kiểm thử thực hiện trên giả lập Android 17 x86_64, chưa trên điện thoại ARM64 thật.
+- PDF đối chiếu mẫu: 7 đơn, tổng 22.000.000 đ; thu 13.500.000 đ; nợ 8.500.000 đ.
+- Đã kiểm tra luồng CSV, hủy thu, chứng từ PDF và phục hồi tệp bị làm hỏng trong thư mục kiểm thử riêng.
+- Firmware không đổi so với v6 đã biên dịch; giao thức LAN được thử bằng mock. Chưa chạy mạch ESP32 thật.
+
+6. MỞ MÃ NGUỒN
+- Giải nén DoAn24-AI-v7.0-source.zip vào đường dẫn không dấu.
+- Android Studio → Open → thư mục DoAn24Thu7. Dùng JDK 25, SDK 37 và Gradle Wrapper đi kèm.
+- Android Studio tạo local.properties theo máy; lần đầu sync cần mạng. Mô hình OCR đã kèm trong assets.
+- Đọc docs/NANG_CAP_V7.md, docs/KIEM_THU_V7.md và firmware/README.md.
+- Khi chạy toàn bộ kiểm thử Android, bật python tools/mock_esp32.py để giả lập gọi server 10.0.2.2:8766.
+
+7. PHẠM VI
+- Đây vẫn là app đồ án dùng tài khoản demo cố định, dữ liệu riêng trên từng máy; chưa có đăng nhập máy chủ/đồng bộ nhiều điện thoại.
+- Báo cáo công nợ là số dư hiện tại. Báo cáo thu theo ngày loại phiếu đã hủy theo trạng thái hiện tại, không phải báo cáo kế toán đóng kỳ.
+- Phiếu thu là chứng từ nội bộ; không chứng minh giao dịch ngân hàng. OCR cần đối chiếu; mô hình tín nhiệm dùng dữ liệu tổng hợp minh họa.
+- Không tự gửi tin nhắn cho khách, publish/deploy/push hoặc cấu hình dịch vụ trả phí.
+
+File SHA256SUMS-v7.txt chứa mã kiểm tra toàn vẹn. Minh-chung-v7 chứa ảnh giao diện/PDF thực tế; các PDF mẫu ở ngay thư mục bàn giao.

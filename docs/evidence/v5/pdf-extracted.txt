@@ -1,0 +1,84 @@
+BÁO CÁO CÔNG NỢ
+Cửa hàng Ánh Dương
+Hạn thanh toán: 05/12/2026 - 05/12/2026
+Dữ liệu kiểm thử · Chỉ đơn còn nợ
+Số dư tại lúc xuất 05/12/2026 14:00:00; không phải số dư lịch sử tại ngày lọc.
+19 đơn  |  Tổng: 3.800.000  |  Đã thu: 950.000  |  Còn nợ: 2.850.000 VND
+KHÁCH HÀNG / CÔNG TY MÃ ĐƠN NGÀY LỌC TỔNG TIỀN ĐÃ THU CÒN NỢ
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-1 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-10 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-11 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-12 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-13 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-14 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-15 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-16 05/12/2026 200.000 50.000 150.000
+Đơn vị: VND. Các cột đã thu và còn nợ lấy từ sổ tại thời điểm xuất.
+Người xuất: admin1@gmail.com Trang 1/3
+BÁO CÁO CÔNG NỢ
+Cửa hàng Ánh Dương
+Hạn thanh toán: 05/12/2026 - 05/12/2026
+Dữ liệu kiểm thử · Chỉ đơn còn nợ
+Số dư tại lúc xuất 05/12/2026 14:00:00; không phải số dư lịch sử tại ngày lọc.
+19 đơn  |  Tổng: 3.800.000  |  Đã thu: 950.000  |  Còn nợ: 2.850.000 VND
+KHÁCH HÀNG / CÔNG TY MÃ ĐƠN NGÀY LỌC TỔNG TIỀN ĐÃ THU CÒN NỢ
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-17 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-18 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-19 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-2 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-3 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-4 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-5 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-6 05/12/2026 200.000 50.000 150.000
+Đơn vị: VND. Các cột đã thu và còn nợ lấy từ sổ tại thời điểm xuất.
+Người xuất: admin1@gmail.com Trang 2/3
+BÁO CÁO CÔNG NỢ
+Cửa hàng Ánh Dương
+Hạn thanh toán: 05/12/2026 - 05/12/2026
+Dữ liệu kiểm thử · Chỉ đơn còn nợ
+Số dư tại lúc xuất 05/12/2026 14:00:00; không phải số dư lịch sử tại ngày lọc.
+19 đơn  |  Tổng: 3.800.000  |  Đã thu: 950.000  |  Còn nợ: 2.850.000 VND
+KHÁCH HÀNG / CÔNG TY MÃ ĐƠN NGÀY LỌC TỔNG TIỀN ĐÃ THU CÒN NỢ
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-7 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-8 05/12/2026 200.000 50.000 150.000
+Lê Hoàng Nam
+Công ty demo 4
+DH-TEST-9 05/12/2026 200.000 50.000 150.000
+Đơn vị: VND. Các cột đã thu và còn nợ lấy từ sổ tại thời điểm xuất.
+Người xuất: admin1@gmail.com Trang 3/3

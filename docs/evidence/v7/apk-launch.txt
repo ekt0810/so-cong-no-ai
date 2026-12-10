@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.example.doan24_thu7/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.example.doan24_thu7/.MainActivity
+TotalTime: 1888
+WaitTime: 1890
+Complete

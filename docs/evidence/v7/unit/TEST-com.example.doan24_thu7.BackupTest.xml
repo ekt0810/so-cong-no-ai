@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.BackupTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-05T12:42:00.115Z" hostname="EKT" time="0.063">
+  <properties/>
+  <testcase name="resetDemoKeepsBankAndClearsOcr" classname="com.example.doan24_thu7.BackupTest" time="0.013"/>
+  <testcase name="invalidBackupCannotReplaceCurrentData" classname="com.example.doan24_thu7.BackupTest" time="0.013"/>
+  <testcase name="backupRestoresBalancesAndLedgerTogether" classname="com.example.doan24_thu7.BackupTest" time="0.025"/>
+  <testcase name="labelWithoutColonAndDecomposedVietnameseIsExtracted" classname="com.example.doan24_thu7.BackupTest" time="0.002"/>
+  <testcase name="staffCannotRestoreOrResetDemo" classname="com.example.doan24_thu7.BackupTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

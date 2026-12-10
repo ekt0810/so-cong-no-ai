@@ -1,0 +1,18 @@
+{
+  "version": "5.0-AI",
+  "versionCode": 6,
+  "testedOn": "2026-12-05",
+  "unitTests": 83,
+  "androidDistinctTests": 35,
+  "lintErrors": 0,
+  "lintWarnings": 45,
+  "device": "Android 17 / API 37.2 x86_64 16KB emulator",
+  "iot": "in-app simulation; physical hardware not tested",
+  "pdf": {
+    "pages": 3,
+    "orders": 19,
+    "total": 3800000,
+    "paid": 950000,
+    "remaining": 2850000
+  }
+}

@@ -1,0 +1,997 @@
+12-05 14:46:44.510  9119  9176 I TestRunner: started: bundledModelReadsInvoicePixelsAndExtractsMoney(com.example.doan24_thu7.OfflineOcrTest)
+12-05 14:46:44.511 10106 10106 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.scheduling' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 14:46:44.518 10106 10106 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.gatekeeper' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-05 14:46:44.578 11845 11877 I FontLog : (REDACTED) Received query %s, URI %s
+12-05 14:46:44.579 11845 11877 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-05 14:46:44.584 11845 11877 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-05 14:46:44.585 11845 11877 I FontLog : (REDACTED) Fetch %s end status %s
+12-05 14:46:44.587 11845 11879 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-05 14:46:44.655 10106 10106 E Finsky  : [2] [Counters] attempted to use a non-positive increment for: 9200
+12-05 14:46:44.655 10106 10106 I Finsky  : [2] App states replicator found 6 unowned apps
+12-05 14:46:44.673 11845 11899 I FontLog : (REDACTED) Updating from directory version %d to %d from disk
+12-05 14:46:44.675 11845 11902 I FontLog : (REDACTED) Using directory in FlatBuffer format
+12-05 14:46:44.711 10106 10142 I Finsky  : [60] Completed 0 account content syncs with 0 successful.
+12-05 14:46:44.711 10106 10106 I Finsky  : [2] [ContentSync] Installation state replication succeeded.
+12-05 14:46:44.711 10106 10106 I Finsky  : [2] SCH: jobFinished: 12-1. TimeElapsed: 2158ms.
+12-05 14:46:44.711 11845 11879 I FontLog : (REDACTED) Received query %s, URI %s
+12-05 14:46:44.712 10106 10106 I Finsky  : [2] WM::SCH: Logging work end for 12-1
+12-05 14:46:44.712 11845 11879 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-05 14:46:44.717 11845 11879 I FontLog : (REDACTED) Font PFD returned from cache for %s
+12-05 14:46:44.722 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:44.724 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:44.726 11845 11879 I FontLog : (REDACTED) Fetch %s end status %s
+12-05 14:46:44.730 10106 10142 I Finsky  : [60] SCH: Scheduling phonesky job Id: 1-1337, CT: 1796456701568, Constraints: [{ L: 14399992, D: 43624483, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 14:46:44.732 10106 10142 I Finsky  : [60] SCH: Scheduling phonesky job Id: 10-4, CT: 1796456700895, Constraints: [{ L: 1200000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 14:46:44.732 10106 10142 I Finsky  : [60] SCH: Scheduling phonesky job Id: 10-11, CT: 1796456700895, Constraints: [{ L: 600000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 14:46:44.732 10106 10142 I Finsky  : [60] SCH: Scheduling phonesky job Id: 10-26, CT: 1796456700896, Constraints: [{ L: 600000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 14:46:44.732 10106 10142 I Finsky  : [60] SCH: Scheduling phonesky job Id: 10-123, CT: 1796456700897, Constraints: [{ L: 600000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 14:46:44.734 11845 11879 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-05 14:46:44.734 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:44.735 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:44.737 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.phenotype.service.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:44.737 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.phenotype.service.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:44.738 10106 10143 I Finsky  : [61] SCH: Scheduling 1 system job(s)
+12-05 14:46:44.738 10106 10143 I Finsky  : [61] SCH: Scheduling system job Id: 9282, L: 496157, D: 43521313, C: false, I: false, N: 1
+12-05 14:46:44.747 10106 11816 I Finsky  : [125] SCH: job service finished with id 9275.
+12-05 14:46:44.763 10227 10231 W d.process.acore: Cleared Reference was only reachable from finalizer (only reported once)
+12-05 14:46:44.764 10106 10106 I Finsky  : [2] Memory trim requested to level 40
+12-05 14:46:44.764 10106 10106 I Finsky  : [2] Flushing in-memory image cache
+12-05 14:46:44.765 10473 10473 I Finsky:background: [2] Memory trim requested to level 40
+12-05 14:46:44.778 11845 11845 I SystemMemoryMap: [activityrecognition] starting initialization [CONTEXT service_id=6 ]
+12-05 14:46:44.779 11845 11845 I SystemMemoryMap: [activityrecognition] no pending intent found [CONTEXT service_id=6 ]
+12-05 14:46:44.780 11845 11888 I AlarmManager: set [name: SystemMemoryCache type: 2 triggerAtMillis: 315360399462 windowMillis: -1 intervalMillis: 0]
+12-05 14:46:44.780 11845 11845 I SystemMemoryMap: (REDACTED) [activityrecognition] recovering %d entries
+12-05 14:46:44.780 11845 11845 I SystemMemoryMap: [activityrecognition] initialization complete [CONTEXT service_id=6 ]
+12-05 14:46:44.780 11845 11845 I SystemMemoryMap: [activitytransition] starting initialization [CONTEXT service_id=6 ]
+12-05 14:46:44.781 11845 11845 I SystemMemoryMap: [activitytransition] no pending intent found [CONTEXT service_id=6 ]
+12-05 14:46:44.782 11845 11845 I SystemMemoryMap: (REDACTED) [activitytransition] recovering %d entries
+12-05 14:46:44.783 11845 11845 I SystemMemoryMap: [activitytransition] initialization complete [CONTEXT service_id=6 ]
+12-05 14:46:44.783 11845 11845 I SystemMemoryMap: [sleepsegment] starting initialization [CONTEXT service_id=6 ]
+12-05 14:46:44.784 11797 11822 I cr_LibraryLoader: Successfully loaded native library
+12-05 14:46:44.786 11845 11845 I SystemMemoryMap: [sleepsegment] no pending intent found [CONTEXT service_id=6 ]
+12-05 14:46:44.786 11845 11845 I SystemMemoryMap: (REDACTED) [sleepsegment] recovering %d entries
+12-05 14:46:44.786 11845 11845 I SystemMemoryMap: [sleepsegment] initialization complete [CONTEXT service_id=6 ]
+12-05 14:46:44.787 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.android.trust.provider.SignificantPlaceProvider.BIND xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-05 14:46:44.787 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.android.trust.provider.SignificantPlaceProvider.BIND xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-05 14:46:44.790   686   708 I ServiceWatcher: [TrustManagerService] connected to {com.google.android.gms/com.google.android.gms.chimera.PersistentInternalBoundBrokerService}
+12-05 14:46:44.793 11845 11904 I TracingHelper: (REDACTED) Mismatched RequestContext found for module %s. Module id from RequestContext is %s
+12-05 14:46:44.795 11797 11822 I cr_CachingUmaRecorder: Flushed 10 samples from 9 histograms, 0 samples were dropped.
+12-05 14:46:44.809 11845 11887 I LocationSettings: (REDACTED) Read NLP consent from settings: %b
+12-05 14:46:44.836 11845 11903 W ChimeraUtils: Module com.google.android.gms.crisisalerts missing resource crisisalerts_module_name(0)
+12-05 14:46:44.840 11845 11845 W ChimeraUtils: Module com.google.android.gms.nearby missing resource null(0)
+12-05 14:46:44.841 11845 11902 I NearbySharing: Create pesudo logger.
+12-05 14:46:44.841 11845 11845 W ChimeraUtils: Module com.google.android.gms.nearby missing resource null(0)
+12-05 14:46:44.847 11845 11888 I SignificantPlaces: (REDACTED) significant places migrated to: %s
+12-05 14:46:44.858 11845 11903 W ChimeraUtils: Module com.google.android.gms.crisisalerts missing resource crisisalerts_module_name(0)
+12-05 14:46:44.864 11845 11845 I NearbySharing: ReceiveSurfaceService created with vendorMetadata null
+12-05 14:46:44.865 11845 11845 I NearbySharing: ReceiveSurfaceService started
+12-05 14:46:44.868 11845 11893 I SystemMemoryMap: (REDACTED) [sleepsegment] serialization complete (extras/values=%.2f/%.2fkb)
+12-05 14:46:44.869 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.nearby.fastpair.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-05 14:46:44.869 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.nearby.fastpair.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-05 14:46:44.876 11845 11870 I SystemMemoryMap: (REDACTED) [activityrecognition] serialization complete (extras/values=%.2f/%.2fkb)
+12-05 14:46:44.883 11845 11904 I SystemMemoryMap: (REDACTED) [activitytransition] serialization complete (extras/values=%.2f/%.2fkb)
+12-05 14:46:44.884 11845 11845 I GeoTZService: (REDACTED) Removing geofences. Reason: %s
+12-05 14:46:44.885   686   708 I ServiceWatcher: [RealLocationTimeZoneProviderProxy] connected to {com.google.android.gms/com.google.android.gms.geotimezone.GeoTimeZoneService}
+12-05 14:46:44.888 11845 11845 I RemoteGesturesChimeraService: onStartCommand, flags=0, startId=2
+12-05 14:46:44.891 11845 11871 I GeoTZService: (REDACTED) Removing geofences. Reason: %s
+12-05 14:46:44.892 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.checkin.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:44.892 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.checkin.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:44.900 11845 11845 E NetworkScheduler: Compat called without init
+12-05 14:46:44.905   686   708 I ServiceWatcher: [GeocoderProxy] connected to {com.google.android.gms/com.google.android.gms.location.geocode.GeocodeService}
+12-05 14:46:44.917 11845 11904 I NetworkScheduler: Using standalone scheduling engine [CONTEXT service_id=218 ]
+12-05 14:46:44.926 11845 11904 D nativeloader: Load /data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk!/lib/x86_64/libleveldbjni.so using class loader ns clns-9 (caller=/data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk): ok
+12-05 14:46:44.932 11845 11845 I ChimeraSrvcProxy: com.google.android.gms.location.gnssassistance.GnssAssistanceService returning NullBinder for action android.location.provider.action.GNSS_ASSISTANCE_PROVIDER
+12-05 14:46:44.934   686  2252 W SensorService: Listener already registered (pid=11845, uid=10228). Ignoring duplicate registration.
+12-05 14:46:44.934   686   708 I ServiceWatcher: [GnssAssistanceProxy] connected to {com.google.android.gms/com.google.android.gms.location.gnssassistance.GnssAssistanceService}
+12-05 14:46:44.939 11845 11845 I PersonalSafety: Re-initializing the UTA componentson null intent [CONTEXT service_id=310 ]
+12-05 14:46:44.939 11845 11845 I PersonalSafety: Init [CONTEXT service_id=310 ]
+12-05 14:46:44.940 11845 11845 I PersonalSafety: enabling createOptionalComponents [CONTEXT service_id=310 ]
+12-05 14:46:44.942   686  2252 D ContextHubService: Added callback, total callbacks 3
+12-05 14:46:44.944 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.safetynet.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-05 14:46:44.944 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.safetynet.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-05 14:46:44.944 11845 11893 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-05 14:46:44.946 11845 11893 I PersonalSafety: (REDACTED) Create createOptionalComponents: %b %b %b %b
+12-05 14:46:44.947 11845 11888 D BluetoothAdapter: isLeEnabled(): ON
+12-05 14:46:44.956 11845 11905 I AirplaneHeartbeatServic: Stopping airplane heartbeat service [CONTEXT service_id=6 ]
+12-05 14:46:44.971 11845 11845 W AllowlistProviderService: No listener registered for allowlist changes, cannot notify
+12-05 14:46:44.973 11845 11845 I AclCacheManager: (REDACTED) registerNotifier(): Allowlist change notifier registered.
+12-05 14:46:44.973 11845 11845 I AclProviderService: (REDACTED) onCreate(): Service created.
+12-05 14:46:44.975   686   716 I AppServiceConnection: Connected: com.google.android.gms/.systemserviceacl.service.AclProviderService u0
+12-05 14:46:44.978 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-05 14:46:44.978 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-05 14:46:44.982 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.clearcut.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-05 14:46:44.982 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.clearcut.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-05 14:46:44.986 11845 11905 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-05 14:46:44.989 11845 11905 W SystemServiceRegistry: No service published for: wifirtt
+12-05 14:46:44.990 11845 11854 W AclCacheManager: processRequestWithAclValues: ACL ID 6 not found [CONTEXT service_id=476 ]
+12-05 14:46:44.990 11845 11854 W AclCacheManager: java.lang.IllegalArgumentException: ACL not found for ID: 6
+12-05 14:46:44.990 11845 11854 W AclCacheManager: 	at gmsl.get(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):21)
+12-05 14:46:44.990 11845 11854 W AclCacheManager: 	at j$.util.Optional.orElseThrow(r8-map-id-08c809ad2c99b0558e1136d351ebade447bf372b8c7ae4d311a1e5b435854ed7:15)
+12-05 14:46:44.990 11845 11854 W AclCacheManager: 	at gmsn.b(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):32)
+12-05 14:46:44.990 11845 11854 W AclCacheManager: 	at gmso.onQueryAllowlist(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):42)
+12-05 14:46:44.990 11845 11854 W AclCacheManager: 	at android.os.allowlist.AllowlistProviderService$Stub.queryAllowlist(AllowlistProviderService.java:188)
+12-05 14:46:44.990 11845 11854 W AclCacheManager: 	at android.os.allowlist.IAllowlistProviderService$Stub.onTransact(IAllowlistProviderService.java:125)
+12-05 14:46:44.990 11845 11854 W AclCacheManager: 	at android.os.Binder.transact(Binder.java:1209)
+12-05 14:46:44.990 11845 11854 W AclCacheManager: 	at dgxo.onTransact(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):8)
+12-05 14:46:44.990 11845 11854 W AclCacheManager: 	at android.os.Binder.transact(Binder.java:1209)
+12-05 14:46:44.990 11845 11854 W AclCacheManager: 	at cpmc.onTransact(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):168)
+12-05 14:46:44.990 11845 11854 W AclCacheManager: 	at android.os.Binder.execTransactInternal(Binder.java:1347)
+12-05 14:46:44.990 11845 11854 W AclCacheManager: 	at android.os.Binder.execTransact(Binder.java:1301)
+12-05 14:46:44.995 11845 11893 I PersonalSafety: InfL empty for accounts on device [CONTEXT service_id=310 ]
+12-05 14:46:44.995 11845 11854 W AclCacheManager: processRequestWithAclValues: ACL ID 2 not found [CONTEXT service_id=476 ]
+12-05 14:46:44.995 11845 11854 W AclCacheManager: java.lang.IllegalArgumentException: ACL not found for ID: 2
+12-05 14:46:44.995 11845 11854 W AclCacheManager: 	at gmsl.get(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):21)
+12-05 14:46:44.995 11845 11854 W AclCacheManager: 	at j$.util.Optional.orElseThrow(r8-map-id-08c809ad2c99b0558e1136d351ebade447bf372b8c7ae4d311a1e5b435854ed7:15)
+12-05 14:46:44.995 11845 11854 W AclCacheManager: 	at gmsn.b(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):32)
+12-05 14:46:44.995 11845 11854 W AclCacheManager: 	at gmso.onQueryAllowlist(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):42)
+12-05 14:46:44.995 11845 11854 W AclCacheManager: 	at android.os.allowlist.AllowlistProviderService$Stub.queryAllowlist(AllowlistProviderService.java:188)
+12-05 14:46:44.995 11845 11854 W AclCacheManager: 	at android.os.allowlist.IAllowlistProviderService$Stub.onTransact(IAllowlistProviderService.java:125)
+12-05 14:46:44.995 11845 11854 W AclCacheManager: 	at android.os.Binder.transact(Binder.java:1209)
+12-05 14:46:44.995 11845 11854 W AclCacheManager: 	at dgxo.onTransact(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):8)
+12-05 14:46:44.995 11845 11854 W AclCacheManager: 	at android.os.Binder.transact(Binder.java:1209)
+12-05 14:46:44.995 11845 11854 W AclCacheManager: 	at cpmc.onTransact(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):168)
+12-05 14:46:44.995 11845 11854 W AclCacheManager: 	at android.os.Binder.execTransactInternal(Binder.java:1347)
+12-05 14:46:44.995 11845 11854 W AclCacheManager: 	at android.os.Binder.execTransact(Binder.java:1301)
+12-05 14:46:45.000 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-05 14:46:45.000 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-05 14:46:45.001   686  2080 D ConnectivityService: requestNetwork for uid/pid:10228/11845 activeRequest: null callbackRequest: 370 [NetworkRequest [ LISTEN_FOR_BEST id=370, [ Transports: CELLULAR|WIFI|BLUETOOTH|ETHERNET|SATELLITE Capabilities: INTERNET&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms MatchNonThreadLocalNetworks UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOSING|LOST|UNAVAIL|NC|LP|BLK
+12-05 14:46:45.003   686  1213 D ConnectivityService: NetReassign [370 : null → 101] [c 0] [a 1] [i 0]
+12-05 14:46:45.009 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.usagereporting.service.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:45.009 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.usagereporting.service.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:45.020 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.clearcut.service.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:45.020 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.clearcut.service.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:45.047 11845 11888 I MagicTether: [TetherService] starting runnable [CONTEXT service_id=276 ]
+12-05 14:46:45.059 11845 11888 I MagicTether: [TetherService] Registering Bluetooth state change receiver [CONTEXT service_id=276 ]
+12-05 14:46:45.060 11845 11888 I MagicTether: [TetherService] Starting Instant Hotspot feature. [CONTEXT service_id=276 ]
+12-05 14:46:45.060 11845 11908 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-05 14:46:45.060 11845 11908 I PersonalSafety: start auto-detection [CONTEXT service_id=310 ]
+12-05 14:46:45.060 11845 11908 I PersonalSafety: (REDACTED) AutoD Start settings: %b %b %b %b
+12-05 14:46:45.060 11845 11908 I PersonalSafety: inferredL registered to listen to locs [CONTEXT service_id=310 ]
+12-05 14:46:45.081 11845 11888 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:45.083 11845 11888 I MagicTether: [WifiConnectionHandler] WifiConnectionHandler created [CONTEXT service_id=276 ]
+12-05 14:46:45.087 11845 11888 I MagicTether: [ClientNearbyCoordinator] ClientNearbyCoordinator.initialize [CONTEXT service_id=276 ]
+12-05 14:46:45.089 11845 11845 I Fido    : [AuthenticatorChimeraService] Unregistered the broadcast receiver [CONTEXT service_id=287 ]
+12-05 14:46:45.093 11845 11888 I MagicTether: [ClientOrchestrator] ClientOrchestrator.initialize [CONTEXT service_id=276 ]
+12-05 14:46:45.094 11845 11888 I MagicTether: [ClientNearbyManager] ClientNearbyManager.initialize [CONTEXT service_id=276 ]
+12-05 14:46:45.095 11845 11888 I MagicTether: [ClientNearbyCoordinator] registerDiscoveryCallback [CONTEXT service_id=276 ]
+12-05 14:46:45.096 11845 11886 I MagicTether: [ClientOrchestrator] No previously connected network. [CONTEXT service_id=276 ]
+12-05 14:46:45.097 11845 11888 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:45.102 11845 11888 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:45.102 11845 11888 I MagicTether: (REDACTED) [NotificationPresenter] cancelNotification: %d
+12-05 14:46:45.105 11845 11888 I MagicTether: (REDACTED) [NotificationPresenter] cancelNotification: %d
+12-05 14:46:45.109 11845 11888 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:45.111 11845 11848 I gle.android.gms: Compiler allocated 4547KB to compile void gdzb.run()
+12-05 14:46:45.114   686  2254 W SensorService: Listener already registered (pid=11845, uid=10228). Ignoring duplicate registration.
+12-05 14:46:45.120   686  2254 D ConnectivityService: requestNetwork for uid/pid:10228/11845 activeRequest: null callbackRequest: 371 [NetworkRequest [ TRACK_DEFAULT id=372, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ], NetworkRequest [ REQUEST id=373, [ Transports: SATELLITE Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOSING|LOST|UNAVAIL|NC|LP|BLK
+12-05 14:46:45.122   686  1213 D ConnectivityService: NetReassign [372 : null → 101] [c 0] [a 1] [i 0]
+12-05 14:46:45.127 11845 11888 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:45.129 11845 11888 I TetheringManager: registerTetheringEventCallback:com.google.android.gms
+12-05 14:46:45.144   686  1550 W SensorService: Listener already registered (pid=11845, uid=10228). Ignoring duplicate registration.
+12-05 14:46:45.155 11845 11845 I SystemMemoryMap: [geofence] starting initialization [CONTEXT service_id=6 ]
+12-05 14:46:45.155 11845 11888 I MagicTether: (REDACTED) [NotificationPresenter] cancelNotification: %d
+12-05 14:46:45.157 11845 11845 I SystemMemoryMap: [geofence] no pending intent found [CONTEXT service_id=6 ]
+12-05 14:46:45.158 11845 11845 I SystemMemoryMap: (REDACTED) [geofence] recovering %d entries
+12-05 14:46:45.158 11845 11845 I SystemMemoryMap: [geofence] initialization complete [CONTEXT service_id=6 ]
+12-05 14:46:45.158 11845 11845 I ChimeraSrvcProxy: com.google.android.location.internal.GoogleLocationManagerService returning NullBinder for action com.android.location.service.GeofenceProvider
+12-05 14:46:45.159   686   708 I ServiceWatcher: [GeofenceProxy] connected to {com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService}
+12-05 14:46:45.167 11845 11888 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-05 14:46:45.170 11845 11845 I NearbySharing: SendSurfaceService started
+12-05 14:46:45.171 11845 11854 I NullBinder: NullBinder for com.android.location.service.GeofenceProvider triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-05 14:46:45.171 11845 11854 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+12-05 14:46:45.174 11845 11926 I BluePixel: (REDACTED) Created Null for %s
+12-05 14:46:45.177 11845 11888 I MagicTether: (REDACTED) [HostTetherRole] enableProximityAuth: %s
+12-05 14:46:45.183 11845 11908 I SystemMemoryMap: (REDACTED) [geofence] serialization complete (extras/values=%.2f/%.2fkb)
+12-05 14:46:45.188 11845 11886 I SystemMemoryMap: [flp] starting initialization [CONTEXT service_id=6 ]
+12-05 14:46:45.189 11845 11886 I SystemMemoryMap: [flp] no pending intent found [CONTEXT service_id=6 ]
+12-05 14:46:45.191 11845 11845 I Thunderbird: starting outgoing sms listener [CONTEXT service_id=226 ]
+12-05 14:46:45.192 11845 11886 I SystemMemoryMap: (REDACTED) [flp] recovering %d entries
+12-05 14:46:45.193 11845 11886 I SystemMemoryMap: [flp] initialization complete [CONTEXT service_id=6 ]
+12-05 14:46:45.197   686   708 I ServiceWatcher: [fused] connected to {com.google.android.gms/com.google.android.location.fused.FusedLocationService}
+12-05 14:46:45.199   686  2254 I LocationManagerService: fused provider loaded extra attribution tags: [activity_recognition_provider, awareness_provider, current_semantic_location, fused_location_provider, geofencer_provider, gnss_location_provider, network_location_calibration, network_location_provider, wearable_flp_shim]
+12-05 14:46:45.201 11845 11909 I SystemMemoryMap: (REDACTED) [flp] serialization complete (extras/values=%.2f/%.2fkb)
+12-05 14:46:45.202   686   708 D LocationManagerService: allowedPackages=null
+12-05 14:46:45.203   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:46:45.205   686  2254 D ConnectivityService: requestNetwork for uid/pid:10228/11845 activeRequest: null callbackRequest: 374 [NetworkRequest [ TRACK_DEFAULT id=375, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ], NetworkRequest [ REQUEST id=376, [ Transports: SATELLITE Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOSING|LOST|UNAVAIL|NC|LP|BLK
+12-05 14:46:45.207   686  1213 D ConnectivityService: NetReassign [375 : null → 101] [c 1] [a 0] [i 0]
+12-05 14:46:45.209   322 11927 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:45.212 11845 11845 I ctxmgr  : (REDACTED) %s
+12-05 14:46:45.212  1514  1953 D PhoneInterfaceManager: getAllCellInfo: package=com.google.android.gms, uid=10228
+12-05 14:46:45.212   686   708 I ServiceWatcher: [network] connected to {com.google.android.gms/com.google.android.location.network.NetworkLocationService}
+12-05 14:46:45.213 11845 11845 I motion_sickness_module: [PersistentService] onCreate [CONTEXT service_id=398 ]
+12-05 14:46:45.215   686  1393 I LocationManagerService: network provider loaded extra attribution tags: [activity_recognition_provider, awareness_provider, current_semantic_location, fused_location_provider, geofencer_provider, gnss_location_provider, network_location_calibration, network_location_provider, wearable_flp_shim]
+12-05 14:46:45.218  1514  1514 D SatelliteAccessController: mLocationModeChangedBroadcastReceiver: PROVIDERS_CHANGED_ACTION
+12-05 14:46:45.218  1514  1891 D SatelliteAccessController: handleEventLocationProvidersChanged: mIsLocationSettingsEnabled=true, mIsLocationProviderEnabled=true
+12-05 14:46:45.220   686   708 D LocationManagerService: allowedPackages=null
+12-05 14:46:45.223 11845 11845 I motion_sickness_module: [PersistentService] onStartCommand [CONTEXT service_id=398 ]
+12-05 14:46:45.226 11845 11845 D BoundBrokerSvc: onBind: Intent { act=android.net.action.RECOMMEND_NETWORKS xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-05 14:46:45.228 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=android.net.action.RECOMMEND_NETWORKS xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-05 14:46:45.229 11845 11845 I BndSvcConfigHelper: No bound-service is registered for action: android.net.action.RECOMMEND_NETWORKS
+12-05 14:46:45.230 11845 11845 I BoundBrokerSvc: Bound service not available for: Intent { act=android.net.action.RECOMMEND_NETWORKS xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-05 14:46:45.230 11845 11909 I motion_sickness_module: [DataStore] Initializing default settings. [CONTEXT service_id=398 ]
+12-05 14:46:45.231 11845 11845 I ChimeraSrvcProxy: com.google.android.gms.chimera.PersistentBoundBrokerService returning NullBinder for action android.net.action.RECOMMEND_NETWORKS
+12-05 14:46:45.231 11855 11891 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.nfc.INfc/default (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+12-05 14:46:45.235   322 11929 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:45.241 11845 11845 E gle.android.gms: hiddenapi: Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkTypeMobile(I)Z (runtime_flags=0, domain=platform, api=max-target-p) from Lcqeq; (domain=app, TargetSdkVersion=37) using reflection: denied
+12-05 14:46:45.241  1514  1514 D SatelliteAccessController: mLocationModeChangedBroadcastReceiver: PROVIDERS_CHANGED_ACTION
+12-05 14:46:45.242 11845 11845 E gle.android.gms: hiddenapi: Accessing hidden method Landroid/os/PowerManager;->isLightDeviceIdleMode()Z (runtime_flags=0, domain=platform, api=max-target-s) from Lcqeq; (domain=app, TargetSdkVersion=37) using reflection: denied
+12-05 14:46:45.243  1514  1891 D SatelliteAccessController: handleEventLocationProvidersChanged: mIsLocationSettingsEnabled=true, mIsLocationProviderEnabled=true
+12-05 14:46:45.243 11845 11870 I motion_sickness_module: [DataStore] Default settings initialized successfully. [CONTEXT service_id=398 ]
+12-05 14:46:45.246 11845 11874 I GoogleSignatureVerifier: package info is not set correctly
+12-05 14:46:45.247 11845 11874 I GoogleSignatureVerifier: package info is not set correctly
+12-05 14:46:45.250 11845 11886 I BluePixel: (REDACTED) Created Null for %s
+12-05 14:46:45.252 11845 11909 I motion_sickness_module: (REDACTED) [Initializer] initialize, isFeatureAvailable=%s, isDrivingDetectionEnabled=%s isFeatureSettingEnabled=%s
+12-05 14:46:45.254 11845 11903 I GeoTZService: (REDACTED) Geofences removed successfully. Reason: %s
+12-05 14:46:45.258 11845 11903 I GeoTZService: (REDACTED) Geofences removed successfully. Reason: %s
+12-05 14:46:45.259 11845 11888 W MagicTether: [HostEnablementUtils] Invalid account list. [CONTEXT service_id=276 ]
+12-05 14:46:45.259 11845 11909 I motion_sickness_module: [Initializer] Requested listening state for QuickSettings tile. [CONTEXT service_id=398 ]
+12-05 14:46:45.261 11845 11904 I motion_sickness_module: [QuickSettingsUtil] requesting listening state [CONTEXT service_id=398 ]
+12-05 14:46:45.263  1335  1335 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.gms/com.google.android.gms.motionsicknessassist.settings.MotionSicknessAssistTileService}(0)
+12-05 14:46:45.273 11845 11888 I MagicTether: (REDACTED) [HostTetherRole] Nearby host is active: isNearbyActive: %s | isProxAuthActive: %s
+12-05 14:46:45.273 11845 11888 I MagicTether: [TetherService] Registering Tidepool update listener [CONTEXT service_id=276 ]
+12-05 14:46:45.273 11845 11888 I MagicTether: (REDACTED) [TidepoolFeatureStatusManager] registerUpdateListener: listener=%s
+12-05 14:46:45.278 11845 11888 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:45.278   686  2254 D ConnectivityService: requestNetwork for uid/pid:10228/11845 activeRequest: null callbackRequest: 378 [NetworkRequest [ TRACK_DEFAULT id=379, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ], NetworkRequest [ REQUEST id=380, [ Transports: SATELLITE Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOSING|LOST|UNAVAIL|NC|LP|BLK
+12-05 14:46:45.278 11845 11888 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:45.279 11845 11888 I MagicTether: (REDACTED) [TidepoolFeatureStatusManager] init: register TidepoolListener, features=%s
+12-05 14:46:45.279   686  1213 D ConnectivityService: NetReassign [no changes] [c 0] [a 1] [i 0]
+12-05 14:46:45.280   686  1213 D ConnectivityService: NetReassign [379 : null → 101] [c 0] [a 1] [i 0]
+12-05 14:46:45.288 11845 11845 I GmsCoreXrpcWrapper: (REDACTED) Creating a custom channel provider with trafficStatsTag=%d trafficStatsUid=%d
+12-05 14:46:45.329 11845 11909 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-05 14:46:45.329 11845 11909 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-05 14:46:45.329 11845 11909 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+12-05 14:46:45.333 11845 11845 I MDM     : [BaseAuthenticationPolicyManager] Secure lock listener registered successfully [CONTEXT service_id=247 ]
+12-05 14:46:45.334 11845 11887 I MDM     : [61] dzqv.d: Secure lock availability changed to: 4
+12-05 14:46:45.338 11845 11909 D nativeloader: Load /data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk!/lib/x86_64/libconscrypt_gmscore_jni.so using class loader ns clns-9 (caller=/data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk!1): ok
+12-05 14:46:45.339 11845 11909 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 336 native methods...
+12-05 14:46:45.342 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.pseudonymous.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:45.342 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.pseudonymous.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:45.343 11845 11900 I Dtdi    : [LifecycleService] Initializing lifecycle service [CONTEXT service_id=312 ]
+12-05 14:46:45.347 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.usagereporting.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-05 14:46:45.347 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.usagereporting.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-05 14:46:45.349 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.nearby.presence.service.START xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-05 14:46:45.349 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.nearby.presence.service.START xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-05 14:46:45.360 11845 11900 I Dtdi    : [CallTransferLifecycleDelegate] Starting the call transfer state monitor in the background [CONTEXT service_id=312 ]
+12-05 14:46:45.362 11845 11845 I ctxmgr  : (REDACTED) %s
+12-05 14:46:45.367 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.significantplaces.api.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:45.367 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.significantplaces.api.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:45.370 11845 11909 I TrafficStats: tagSocketFd(-1, 1031, -1) failed with errno-9
+12-05 14:46:45.371 11845 11902 I Dtdi    : [TidepoolSettingsSubDelegate] registering tidepool listeners [CONTEXT service_id=312 ]
+12-05 14:46:45.373 11845 11887 E MDM     : [BaseSitrepChimeraService] No Google accounts; deferring server state update. [CONTEXT service_id=247 ]
+12-05 14:46:45.373 11845 11887 I MDM     : [61] dzqv.d: Secure locked changed to: false
+12-05 14:46:45.375 11845 11900 I Dtdi    : [NearbyShareSettingsSubDelegate] Registering NS state observer [CONTEXT service_id=312 ]
+12-05 14:46:45.380 11845 11900 I Dtdi    : [AdvertisingSettings] DTDI Persistent service started! [CONTEXT service_id=312 ]
+12-05 14:46:45.383 11845 11900 I Dtdi    : [LifecycleService] Finished delegate init [CONTEXT service_id=312 ]
+12-05 14:46:45.389 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.nearby.sharing.START_SERVICE dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-05 14:46:45.391 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.nearby.sharing.START_SERVICE dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-05 14:46:45.397 11845 11937 I Dtdi    : (REDACTED) [AdvertisingSettings] handleMultideviceSyncStateChange: multideviceSyncEnabled=%s, networkAvailable=%s, isAllowedFormFactorToAdvertiseForMultidevice=%s
+12-05 14:46:45.401 11845 11886 I NearbyPresence: (REDACTED) the count of deprecated key alias %s is %s
+12-05 14:46:45.403 11845 11845 I NearbySharing: NearbySharingService onCreate
+12-05 14:46:45.408 11845 11887 I GmsCoreXrpcWrapper: (REDACTED) Creating a custom channel provider with trafficStatsTag=%d trafficStatsUid=%d
+12-05 14:46:45.415 11845 11886 I NearbyPresence: (REDACTED) the count of deprecated key alias %s is %s
+12-05 14:46:45.421 11845 11886 I NearbyPresence: (REDACTED) the count of deprecated key alias %s is %s
+12-05 14:46:45.426 11845 11887 W NearbySharing: No supported accounts found.
+12-05 14:46:45.428 11845 11845 I NearbySharing: NearbySharingService created
+12-05 14:46:45.429 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.433 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.439   686  1213 D ConnectivityService: NetReassign [no changes] [c 1] [a 0] [i 1]
+12-05 14:46:45.442 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.443 11845 11887 W NearbySharing: Cannot call setVisibility() on DisabledNearbySharingProviderV2
+12-05 14:46:45.445 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.time.trustedtime.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.SingletonDirectBootAwareApiService }
+12-05 14:46:45.446 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.time.trustedtime.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.SingletonDirectBootAwareApiService }
+12-05 14:46:45.453 11845 11887 I NearbySharing: Not qualified for default opt-in. Multiple accounts are found.
+12-05 14:46:45.459 11845 11886 I NearbyPresence: (REDACTED) %s: Start BleAdvertiseBluetoothProvider.
+12-05 14:46:45.466 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-05 14:46:45.466   686  1213 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 0]
+12-05 14:46:45.469 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-05 14:46:45.478 11845 11887 I NearbySharing: Broadcasting NearbySharing state change.
+12-05 14:46:45.479 11845 11887 I NearbySharing: Broadcasting transfer status: false
+12-05 14:46:45.486 11845 11903 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only global URI.
+12-05 14:46:45.489 11845 11903 W Settings: Setting device_provisioned has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only global URI.
+12-05 14:46:45.493 11845 11845 I NearbySharing: SharingTileService created.
+12-05 14:46:45.502 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.findmydevice.spot.service.locationreport.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:45.503 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.findmydevice.spot.service.locationreport.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:45.511 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.nearby.connection.service.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:45.511 11845 11870 I MagicTether: [TetherService] starting runnable [CONTEXT service_id=276 ]
+12-05 14:46:45.511 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.nearby.connection.service.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:45.511 11845 11870 I MagicTether: [TetherService] Starting Instant Hotspot feature. [CONTEXT service_id=276 ]
+12-05 14:46:45.512 11845 11870 I MagicTether: (REDACTED) [HostTetherRole] enableProximityAuth: %s
+12-05 14:46:45.515 11845 11874 I NearbySharing: A new client has bound to the NearbySharingService ClientBridge for calling package com.google.android.gms and PID 11845
+12-05 14:46:45.515 11845 11886 I NearbyPresence: (REDACTED) %s verified [!=] new request %s does not equal to the old request %s
+12-05 14:46:45.515 11845 11886 I NearbyPresence: (REDACTED) %s verified [!=] new request %s does not equal to the old request %s
+12-05 14:46:45.518 11845 11887 I NearbySharing: Screen is unlocked
+12-05 14:46:45.518 11845 11887 I NearbySharing: Location is enabled
+12-05 14:46:45.518 11845 11874 I NearbySharing: A new client has bound to the NearbySharingService ClientBridge for calling package com.google.android.gms and PID 11845
+12-05 14:46:45.518 11845 11887 I NearbySharing: Uwb feature is off.
+12-05 14:46:45.518 11845 11887 I NearbySharing: Stopping scanning because Bluetooth is disabled.
+12-05 14:46:45.523 11845 11886 I NearbyPresence: (REDACTED) %s verified [!=] new request %s does not equal to the old request %s
+12-05 14:46:45.524 11845 11886 E AbstractGmsTracer: Traced class shouldn't be obfuscated: emqo [CONTEXT service_id=259 ]
+12-05 14:46:45.524 11845 11886 I NearbyPresence: (REDACTED) %s verified [!=] new request %s does not equal to the old request %s
+12-05 14:46:45.525 11845 11845 I NearbyMediums: WifiNetwork initialized with useWifiNetworkV2:true (provider non-null)
+12-05 14:46:45.529 11845 11845 I TetheringManager: registerTetheringEventCallback:com.google.android.gms
+12-05 14:46:45.530 11845 11887 I NearbySharing: Stopping Fast Init advertisement because Bluetooth is off.
+12-05 14:46:45.530 11845 11887 I NearbySharing: Stopping advertising because Bluetooth is disabled.
+12-05 14:46:45.533 11845 11874 I NearbySharing: Package com.google.android.gms has requested to register a receive surface of type BACKGROUND
+12-05 14:46:45.534 11845 11874 I NearbySharing: Package com.google.android.gms has requested to register a send surface of type BACKGROUND
+12-05 14:46:45.537 11845 11870 W MagicTether: [HostEnablementUtils] Invalid account list. [CONTEXT service_id=276 ]
+12-05 14:46:45.539 11845 11870 I MagicTether: (REDACTED) [HostTetherRole] Nearby host is active: isNearbyActive: %s | isProxAuthActive: %s
+12-05 14:46:45.540 11845 11870 I MagicTether: (REDACTED) [TidepoolFeatureStatusManager] isInstantHotspotEnabled=%s
+12-05 14:46:45.542 11845 11874 I NearbySharing: Package com.google.android.gms has requested to register a state observer
+12-05 14:46:45.542 11845 11870 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:45.542 11845 11870 I MagicTether: [TetherService] Stopping Nearby component. [CONTEXT service_id=276 ]
+12-05 14:46:45.547 11845 11845 D BluetoothAdapter: isLeEnabled(): ON
+12-05 14:46:45.551 11845 11886 I NearbyPresence: MdnsServerProviderController is not enabled or requested [CONTEXT service_id=317 ]
+12-05 14:46:45.552 11845 11886 I NearbyPresence: (REDACTED) BleAdvertiseProviderController: request.isRequested() %s
+12-05 14:46:45.552 11845 11886 I NearbyPresence: (REDACTED) %s: Overriding the broadcastV1 request to : %s
+12-05 14:46:45.552 11845 11886 I NearbyPresence: (REDACTED) %s: Enabling engine.
+12-05 14:46:45.553 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.553 11845 11870 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:45.554 11845 11870 I MagicTether: [HostTetherRole] Nearby host role already stopped [CONTEXT service_id=276 ]
+12-05 14:46:45.559 11845 11887 I NearbySharing: Fast Initiation Scanning has stopped
+12-05 14:46:45.559 11845 11887 I NearbySharing: Stopping FastInitiation scanning because Bluetooth is disabled.
+12-05 14:46:45.560 11845 11886 I NearbyPresence: (REDACTED) %s: Charging state changed: %b
+12-05 14:46:45.560 11845 11887 I NearbySharing: Dismissing HUN as there's no device nearby.
+12-05 14:46:45.563 11845 11886 I NearbyPresence: (REDACTED) %s verified [!=] new request %s does not equal to the old request %s
+12-05 14:46:45.563 11845 11886 I NearbyPresence: (REDACTED) %s verified [==] new request %s equals to the old request
+12-05 14:46:45.565 11845 11886 W NearbyPresence: TidepoolIdentityProvider: Main Tidepool status toggle not enabled! Returned empty broadcast credentials. [CONTEXT service_id=317 ]
+12-05 14:46:45.565 11845 11886 W NearbyPresence: TidepoolIdentityProvider: Main Tidepool status toggle not enabled! Returned empty shared credentials. [CONTEXT service_id=317 ]
+12-05 14:46:45.565 11845 11886 I NearbyPresence: (REDACTED) %s: register with identity provider name %s broadcast size %s discover size %s
+12-05 14:46:45.566 11845 11845 W NearbyMediums: Failed to retrieve default NfcAdapter, NFC is unsupported.
+12-05 14:46:45.571 11845 11887 I NearbySharing: Bluetooth is enabled
+12-05 14:46:45.571 11845 11887 I NearbySharing: Uwb feature is off.
+12-05 14:46:45.573   686  1213 D ConnectivityService: NetReassign [no changes] [c 1] [a 1] [i 0]
+12-05 14:46:45.574 11845 11886 I NearbyPresence: NetworkMonitorImpl started. [CONTEXT service_id=317 ]
+12-05 14:46:45.575 11845 11887 I NearbySharing: Stopping scanning because Nearby Sharing is disabled.
+12-05 14:46:45.575 11845 11886 I NearbyPresence: (REDACTED) Scheduled Presence server sync periodic task with period %s seconds.
+12-05 14:46:45.576 11845 11925 I NearbyPresence: (REDACTED) NetworkMonitorImpl onAvailable %s
+12-05 14:46:45.576 11845 11886 I NearbyPresence: (REDACTED) %s verified [==] new request %s equals to the old request
+12-05 14:46:45.577 11845 11925 I NearbyPresence: (REDACTED) NetworkMonitorImpl onLinkPropertiesChanged %s
+12-05 14:46:45.577 11845 11886 I NearbyPresence: (REDACTED) %s verified [==] new request %s equals to the old request
+12-05 14:46:45.577 11845 11886 I NearbyPresence: (REDACTED) %s verified [==] new request %s equals to the old request
+12-05 14:46:45.577 11845 11886 I NearbyPresence: (REDACTED) %s verified [==] new request %s equals to the old request
+12-05 14:46:45.578 11845 11887 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground.
+12-05 14:46:45.584 11845 11887 I NearbySharing: Stopping advertising because Nearby Sharing is disabled.
+12-05 14:46:45.588 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.590 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.590 11845 11887 I NearbySharing: Stopping FastInitiation scanning because visibility is hidden.
+12-05 14:46:45.592 11845 11887 I NearbySharing: Fast Initiation Scanning has stopped
+12-05 14:46:45.593 11845 11887 I NearbySharing: Dismissing HUN as there's no device nearby.
+12-05 14:46:45.597 11845 11937 I NativeHotLoader: Loading HotLoader! [CONTEXT service_id=447 ]
+12-05 14:46:45.598 11845 11845 W SystemServiceRegistry: No service published for: wifiaware
+12-05 14:46:45.599 11845 11845 W SystemServiceRegistry: No service published for: wifiaware
+12-05 14:46:45.599 11845 11870 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:45.600 11845 11870 I MagicTether: [TetherService] Stopping Nearby client role [CONTEXT service_id=276 ]
+12-05 14:46:45.600 11845 11870 I MagicTether: [ClientTetherRole] Client role already stopped [CONTEXT service_id=276 ]
+12-05 14:46:45.608 11845 11937 D nativeloader: Load /data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk!/lib/x86_64/libisolation_mgr_jni.so using class loader ns clns-9 (caller=/data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk): ok
+12-05 14:46:45.616 11845 11887 I NearbySharing: onBindSlice failed since shareTargets is empty
+12-05 14:46:45.619 11845 11887 I NearbySharing: Granted slice and uri permissions to android
+12-05 14:46:45.621 11845 11887 I NearbySharing: Granted slice and uri permissions to com.google.android.apps.nbu.files
+12-05 14:46:45.623 11845 11887 I NearbySharing: com.google.android.gms.nearby.sharing.receive.SamsungQrCodeActivity enable=false
+12-05 14:46:45.627 11845 11845 I TetheringManager: registerTetheringEventCallback:com.google.android.gms
+12-05 14:46:45.633   686  1393 W SensorService: Listener already registered (pid=11845, uid=10228). Ignoring duplicate registration.
+12-05 14:46:45.640 11845 11887 I NearbySharing: Uwb feature is off.
+12-05 14:46:45.640 11845 11887 I NearbySharing: Uwb feature is off.
+12-05 14:46:45.640 11845 11937 E DynamicModuleDownloader: download status failed for MlkitBarcodeUi.optional
+12-05 14:46:45.640 11845 11937 E DynamicModuleDownloader: download status failed for MapsCoreDynamite.integ
+12-05 14:46:45.640 11845 11937 E DynamicModuleDownloader: download status failed for VisionBarcode.optional
+12-05 14:46:45.640 11845 11937 E DynamicModuleDownloader: download status failed for MlkitOcrCommon.optional
+12-05 14:46:45.640 11845 11937 E DynamicModuleDownloader: download status failed for PlayCloudSearch.optional
+12-05 14:46:45.640 11845 11937 E DynamicModuleDownloader: download status failed for MlkitBarcodeUi.optional
+12-05 14:46:45.640 11845 11887 I NearbySharing: Stopping scanning because Nearby Sharing is disabled.
+12-05 14:46:45.640 11845 11937 E DynamicModuleDownloader: download status failed for MapsCoreDynamite.integ
+12-05 14:46:45.640 11845 11937 E DynamicModuleDownloader: download status failed for VisionBarcode.optional
+12-05 14:46:45.640 11845 11937 E DynamicModuleDownloader: download status failed for MlkitOcrCommon.optional
+12-05 14:46:45.640 11845 11937 E DynamicModuleDownloader: download status failed for PlayCloudSearch.optional
+12-05 14:46:45.641 11845 11937 E DynamicModuleDownloader: download status failed for MlkitBarcodeUi.optional
+12-05 14:46:45.641 11845 11937 E DynamicModuleDownloader: download status failed for MapsCoreDynamite.integ
+12-05 14:46:45.641 11845 11887 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground.
+12-05 14:46:45.641 11845 11937 E DynamicModuleDownloader: download status failed for VisionBarcode.optional
+12-05 14:46:45.641 11845 11937 E DynamicModuleDownloader: download status failed for MlkitOcrCommon.optional
+12-05 14:46:45.641 11845 11937 E DynamicModuleDownloader: download status failed for PlayCloudSearch.optional
+12-05 14:46:45.642 11845 11937 E DynamicModuleDownloader: download status failed for MlkitBarcodeUi.optional
+12-05 14:46:45.642 11845 11937 E DynamicModuleDownloader: download status failed for MapsCoreDynamite.integ
+12-05 14:46:45.642 11845 11937 E DynamicModuleDownloader: download status failed for VisionBarcode.optional
+12-05 14:46:45.642 11845 11937 E DynamicModuleDownloader: download status failed for MlkitOcrCommon.optional
+12-05 14:46:45.642 11845 11937 E DynamicModuleDownloader: download status failed for PlayCloudSearch.optional
+12-05 14:46:45.642 11845 11937 E DynamicModuleDownloader: download status failed for MlkitBarcodeUi.optional
+12-05 14:46:45.642 11845 11937 E DynamicModuleDownloader: download status failed for MapsCoreDynamite.integ
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for VisionBarcode.optional
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for MlkitOcrCommon.optional
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for PlayCloudSearch.optional
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for MlkitBarcodeUi.optional
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for MapsCoreDynamite.integ
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for VisionBarcode.optional
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for MlkitOcrCommon.optional
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for PlayCloudSearch.optional
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for MlkitBarcodeUi.optional
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for MapsCoreDynamite.integ
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for VisionBarcode.optional
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for MlkitOcrCommon.optional
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for PlayCloudSearch.optional
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for MlkitBarcodeUi.optional
+12-05 14:46:45.643 11845 11937 E DynamicModuleDownloader: download status failed for MapsCoreDynamite.integ
+12-05 14:46:45.644 11845 11937 E DynamicModuleDownloader: download status failed for VisionBarcode.optional
+12-05 14:46:45.644 11845 11937 E DynamicModuleDownloader: download status failed for MlkitOcrCommon.optional
+12-05 14:46:45.644 11845 11937 E DynamicModuleDownloader: download status failed for PlayCloudSearch.optional
+12-05 14:46:45.646 11845 11887 I NearbySharing: Stopping advertising because Nearby Sharing is disabled.
+12-05 14:46:45.649 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.652 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.654 11845 11887 I NearbySharing: Stopping FastInitiation scanning because visibility is hidden.
+12-05 14:46:45.658 11845 11887 I NearbySharing: Fast Initiation Scanning has stopped
+12-05 14:46:45.659 11845 11845 I TetheringManager: registerTetheringEventCallback caller:com.google.android.gms
+12-05 14:46:45.661   686  1213 D ConnectivityService: NetReassign [no changes] [c 1] [a 2] [i 0]
+12-05 14:46:45.663 11845 11887 I NearbySharing: Dismissing HUN as there's no device nearby.
+12-05 14:46:45.664   686   703 D ConnectivityService: requestNetwork for uid/pid:10228/11845 activeRequest: null callbackRequest: 385 [NetworkRequest [ TRACK_DEFAULT id=386, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ], NetworkRequest [ REQUEST id=387, [ Transports: SATELLITE Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOSING|LOST|UNAVAIL|NC|LP|BLK
+12-05 14:46:45.668   686  1213 D ConnectivityService: NetReassign [386 : null → 101] [c 0] [a 2] [i 0]
+12-05 14:46:45.670 11845 11925 I NearbyMediums: WifiNetwork defaultNetworkCallback onAvailable netId:101
+12-05 14:46:45.673 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.673 11845 11887 I NearbySharing: Not allowed to auto turn on device settings.
+12-05 14:46:45.673 11845 11887 I NearbySharing: A ReceiveSurface(BACKGROUND)[id=22743] has been registered
+12-05 14:46:45.675 11845 11887 I NearbySharing: Stopping advertising because Nearby Sharing is disabled.
+12-05 14:46:45.677 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.679 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.679 11845 11887 I NearbySharing: Stopping FastInitiation scanning because visibility is hidden.
+12-05 14:46:45.682 11845 11887 I NearbySharing: Fast Initiation Scanning has stopped
+12-05 14:46:45.684 11845 11845 I NearbyConnections: GestureExchangeRegistrar is not enabled.
+12-05 14:46:45.684 11845 11887 I NearbySharing: Dismissing HUN as there's no device nearby.
+12-05 14:46:45.690 11845 11887 I NearbySharing: Broadcasting NearbySharing state change.
+12-05 14:46:45.691 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.nearby.presence.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-05 14:46:45.692 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.692 11845 11887 I NearbySharing: Not allowed to auto turn on device settings.
+12-05 14:46:45.692 11845 11887 I NearbySharing: A SendSurface(BACKGROUND)[id=3640] has been registered
+12-05 14:46:45.692 11845 11887 I NearbySharing: Uwb feature is off.
+12-05 14:46:45.692 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.nearby.presence.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-05 14:46:45.695   686  1213 D ConnectivityService: NetReassign [no changes] [c 1] [a 5] [i 1]
+12-05 14:46:45.695   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[172.217.194.188]:5228 latencyMs=309 err=0
+12-05 14:46:45.699 11845 11887 I NearbySharing: Stopping scanning because Nearby Sharing is disabled.
+12-05 14:46:45.701 11845 11887 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground.
+12-05 14:46:45.707 11845 11845 D WearableService: Creating wearable service asynchronously.
+12-05 14:46:45.707 11845 11937 I NearbyMediums: Wifi changed new SSID: "AndroidWifi"
+12-05 14:46:45.707 11845 11937 I NearbyMediums: WifiLanConnectivityInfo is changed, should notify.
+12-05 14:46:45.707 11845 11937 I NearbyMediums: [WifiNetworkV2] networkCallback doAvailable netId:101 wifiStatusChangedCallbacks.size:0 freq:2447
+12-05 14:46:45.709 11845 11887 I NearbySharing: Stopping advertising because Nearby Sharing is disabled.
+12-05 14:46:45.712   686  1213 D ConnectivityService: NetReassign [no changes] [c 0] [a 2] [i 0]
+12-05 14:46:45.713 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.715 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.715 11845 11887 I NearbySharing: Stopping FastInitiation scanning because visibility is hidden.
+12-05 14:46:45.721 11845 11937 I NearbyMediums: Wifi changed new SSID: "AndroidWifi"
+12-05 14:46:45.721 11845 11937 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-05 14:46:45.723 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-05 14:46:45.725 11845 11887 I NearbySharing: Fast Initiation Scanning has stopped
+12-05 14:46:45.725 11845 11887 I NearbySharing: Dismissing HUN as there's no device nearby.
+12-05 14:46:45.727 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-05 14:46:45.728 11845 11937 I NearbyMediums: WifiNetwork setTelephonyIsDataConnected:true
+12-05 14:46:45.734 11845 11887 I NearbySharing: Broadcasting NearbySharing state change.
+12-05 14:46:45.735   686  1207 E WifiChipAidlImpl: getUsableChannels failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-05 14:46:45.737 11845 11887 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:45.739 11845 11886 I NearbyMediums: (REDACTED) Querying wifi usable channels failed with exception
+12-05 14:46:45.739 11845 11886 I NearbyMediums: java.lang.UnsupportedOperationException
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3388)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at android.os.Parcel.createException(Parcel.java:3360)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at android.os.Parcel.readException(Parcel.java:3343)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at android.os.Parcel.readException(Parcel.java:3287)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at android.net.wifi.IWifiManager$Stub$Proxy.getUsableChannels(IWifiManager.java:6821)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at android.net.wifi.WifiManager.getUsableChannels(WifiManager.java:12164)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at ekhn.B(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):21)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at ekhn.x(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):20)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at ekhn.s(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):147)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at elbv.run(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):9)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at buba.d(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):50)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at buba.c(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):5)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at buba.run(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):81)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at buhe.run(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):8)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at java.lang.Thread.run(Thread.java:1571)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: Caused by: android.os.RemoteException: Remote stack trace:
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at com.android.server.wifi.WifiServiceImpl$$ExternalSyntheticBUOutline5.m(R8$$SyntheticClass:0)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at com.android.server.wifi.WifiServiceImpl.getUsableChannels(WifiServiceImpl.java:8988)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at android.net.wifi.IWifiManager$Stub.onTransact(IWifiManager.java:3387)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at android.os.Binder.execTransactInternal(Binder.java:1347)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 	at android.os.Binder.execTransact(Binder.java:1301)
+12-05 14:46:45.739 11845 11886 I NearbyMediums: 
+12-05 14:46:45.739 11845 11886 I NearbyMediums: [DeviceCapabilities] Skip refreshing cached wifi channels because it is not supported (refreshCacheWifiChannelsRightAfterNetworkCallbackInvoked:true isWifiGetUsableChannelsSupported:false)
+12-05 14:46:45.747 11845 11887 I NearbySharing: Broadcasting NearbySharing state change.
+12-05 14:46:45.749 11845 11886 I Dtdi    : (REDACTED) [AdvertisingSettings] handleMultideviceSyncStateChange: multideviceSyncEnabled=%s, networkAvailable=%s, isAllowedFormFactorToAdvertiseForMultidevice=%s
+12-05 14:46:45.751   686  1207 E WifiDataStall: Ignore this poll. newStats: null txLinkSpeedMbps: 1 rxLinkSpeedMbps: 2 rssi: -50 connectionCapabilities: com.android.server.wifi.WifiNative$ConnectionCapabilities@74292f0
+12-05 14:46:45.754 11845 11887 I NearbySharing: Broadcasting NearbySharing state change.
+12-05 14:46:45.755   686  1207 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-05 14:46:45.755 11845 11883 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-05 14:46:45.755 11845 11883 I WearableService: Wearable Services not starting. Wear is not available on this device: MISSING_COMPANION_APP
+12-05 14:46:45.757   686  1207 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-05 14:46:45.757   686  1207 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-05 14:46:45.769 11845 11874 I NearbyConnections: Client 197960955 requested setting downloads directory to null.
+12-05 14:46:45.771 11845 11874 I NearbyConnections: Client 197960955 with package name 0p:com.google.android.gms.nearby.presence and sdk version 264633000 has connected, downloads dir is set to null.
+12-05 14:46:45.774 11845 11874 I NearbyConnections: Client 143745030 requested setting downloads directory to null.
+12-05 14:46:45.775 11845 11874 I NearbyConnections: Client 143745030 with package name 0p:com.google.android.gms.magictether.nearby and sdk version 264633000 has connected, downloads dir is set to null.
+12-05 14:46:45.783 11845 11911 I SystemMemoryMap: (REDACTED) [activityrecognition] serialization complete (extras/values=%.2f/%.2fkb)
+12-05 14:46:45.786 11845 11874 I NearbyConnections: Add DeviceProvider of type 2.
+12-05 14:46:45.789 11845 11874 I NearbyConnections: Successfully register device provider for endpointType 2 by client 197960955
+12-05 14:46:45.793 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.multidevice.apis.featuresettingsapi.FeatureSettingsApiService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:45.793 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.multidevice.apis.featuresettingsapi.FeatureSettingsApiService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:45.802 11845 11874 W WearableService: onGetService: Wear is not available on this device. Calling package: com.google.android.gms
+12-05 14:46:45.806 11845 11845 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:45.810 11845 11874 W WearableService: onGetService: Wear is not available on this device. Calling package: com.google.android.gms
+12-05 14:46:45.811 11845 11905 I ActivityScheduler: nextTriggerTime: 635797, in 235300ms, detectorType: 39, FULL_TYPE alarmWindowMillis: 30000
+12-05 14:46:45.816 11845 11905 W AlarmManager: alarm window unlikely to be respected [CONTEXT service_id=231 ]
+12-05 14:46:45.816 11845 11905 W AlarmManager: java.lang.IllegalArgumentException: alarm "NetworkLocationActivityDetection" has short window length
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at dqit.c(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):32)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at dqis.c(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):18)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at hwmm.b(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):118)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at hupi.v(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):60)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at hura.q(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):135)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at hura.u(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):107)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at hurg.E(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):74)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at huqq.E(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):5)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at huqq.o(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):47)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at huqq.x(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):2)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at hupi.A(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):363)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at hwlr.handleMessage(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):269)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at android.os.Handler.dispatchMessage(Handler.java:126)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at dsfa.lQ(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):1)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at dsfa.dispatchMessage(:com.google.android.gms@264633038@26.46.33 (260800-1025939565):152)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at android.os.Looper.loopOnce(Looper.java:285)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at android.os.Looper.loop(Looper.java:390)
+12-05 14:46:45.816 11845 11905 W AlarmManager: 	at android.os.HandlerThread.run(HandlerThread.java:143)
+12-05 14:46:45.821 11845 11874 W GoogleApiManager: Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=API_UNAVAILABLE, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+12-05 14:46:45.823 11845 11937 I WearableLocationShim: paired wearable location unsupported - wearable APIs unavailable [CONTEXT service_id=6 ]
+12-05 14:46:45.830 11845 11874 I Multidevice: (REDACTED) [FeatureSettingsApiService] onGetService called from: %s
+12-05 14:46:45.835 11845 11940 I ctxmgr  : (REDACTED) [FencePendingIntentCache]Sending CONTEXT_MANAGER_RESTARTED broadcast to %s
+12-05 14:46:45.844 11845 11874 D nativeloader: Load /data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk!/lib/x86_64/libdatastore_shared_counter.so using class loader ns clns-9 (caller=/data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk): ok
+12-05 14:46:45.861 11845 11944 I GmsDebugLogger: [54] MlkitBarcodeUi.optional_264633100800_3.apk
+12-05 14:46:45.870 11845 11943 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: mlkit.barcode.ui:0
+12-05 14:46:45.877 11845 11944 I GmsDebugLogger: [54] MapsCoreDynamite.integ_264320700100800_3.apk
+12-05 14:46:45.884 11845 11879 W GoogleCertificates: GoogleCertificates has been initialized already
+12-05 14:46:45.887 11845 11845 W SystemServiceRegistry: No service published for: persistent_data_block
+12-05 14:46:45.903 11845 11928 I Multidevice: (REDACTED) [ecav] accountsFlow.collect : it = %s
+12-05 14:46:45.915 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.nearby.uwb.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-05 14:46:45.915 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.nearby.uwb.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-05 14:46:45.923 11845 11903 I Multidevice: (REDACTED) [ecgp] settingsState.collect(): %s
+12-05 14:46:45.938 11845 11903 I Multidevice: [ecgp] presenceClient.sync( [CONTEXT service_id=348 ]
+12-05 14:46:45.939 11845 11903 I Multidevice: (REDACTED) [ecgp]     multideviceEnabled: %s
+12-05 14:46:45.939 11845 11903 I Multidevice: (REDACTED) [ecgp]     deviceName: %s
+12-05 14:46:45.939 11845 11903 I Multidevice: (REDACTED) [ecgp]     accountListForSync: %s
+12-05 14:46:45.939 11845 11903 I Multidevice: [ecgp] ) [CONTEXT service_id=348 ]
+12-05 14:46:45.939 11845 11933 I Multidevice: (REDACTED) [ecdn] Device Name Updated to: %s
+12-05 14:46:45.946 11845 11874 I GmsCoreXrpcWrapper: (REDACTED) Creating a custom channel provider with trafficStatsTag=%d trafficStatsUid=%d
+12-05 14:46:45.948 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.time.trustedtime.singleuserapi.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentSingleUserInternalApiService }
+12-05 14:46:45.948 11845 11943 W FeatureMgr: Attempted to request and unrequest the same feature: appsearch_impl. Ignoring unrequest.
+12-05 14:46:45.948 11845 11943 W FeatureMgr: Attempted to request and unrequest the same feature: identity_credentials_platform. Ignoring unrequest.
+12-05 14:46:45.949 11845 11874 I Multidevice: [FeatureSettingsApiService] Created API Stub. [CONTEXT service_id=348 ]
+12-05 14:46:45.954 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.time.trustedtime.singleuserapi.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentSingleUserInternalApiService }
+12-05 14:46:45.944 11845 11937 I NearbyUWB: Use AOSP Backend in UWB API. [CONTEXT service_id=49 ]
+12-05 14:46:45.963 11845 11874 I Multidevice: (REDACTED) [FeatureSettingsApiService] onGetService called from: %s
+12-05 14:46:45.967 11845 11874 I Multidevice: [FeatureSettingsApiService] Created API Stub. [CONTEXT service_id=348 ]
+12-05 14:46:45.973 11179 11260 W PowerStateManagerModule: <DWB> Context manager broadcast triggered power state fence restoration
+12-05 14:46:45.974 11179 11255 W AutoDndManagerModule: <DWB> Context manager broadcast triggered fence restoration
+12-05 14:46:45.975 11179 11255 W AutoDndManagerImpl: <DWB> Context manager requested to re-register fence
+12-05 14:46:45.976 11845 11933 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-05 14:46:45.977 11179 11297 W JobInfo : Job 'com.google.android.apps.wellbeing/.autodnd.impl.AutoDndJobService#1' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:46:45.978   686  1816 W JobInfo : Job 'com.google.android.apps.wellbeing/.autodnd.impl.AutoDndJobService#1' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:46:45.991 11845 11874 I Multidevice: (REDACTED) [FeatureSettingsApiService] registerXdFeatureStatusListener(featureKeys: %s, enableImmediateCallback: %s)
+12-05 14:46:45.991 11845 11887 W Multidevice: [echk] Failed to check CDM association [CONTEXT service_id=348 ]
+12-05 14:46:45.996 11845 11845 I MagicTether: (REDACTED) [NotificationPresenter] cancelNotification: %d
+12-05 14:46:45.997 11845 11874 I Multidevice: (REDACTED) [FeatureSettingsApiService] registerXdFeatureStatusListener(featureKeys: %s, enableImmediateCallback: %s)
+12-05 14:46:46.007 11845 11845 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-05 14:46:46.008 11179 11255 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=675d85e5-c273-409d-9176-a8642d57deaa, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker,task_manager_work,TikTokWorker#com.google.android.apps.wellbeing.task.Task } ]
+12-05 14:46:46.023 11845 11943 I ChimeraConfigurator: Detected pending changes for urgent request: [mlkit.barcode.ui]. Pending module sets: container:2646339260800+mlkit.barcode.ui+tflite_dynamite+vision.barcode
+12-05 14:46:46.035   686  3399 D ConnectivityService: requestNetwork for uid/pid:10228/11845 activeRequest: null callbackRequest: 390 [NetworkRequest [ TRACK_DEFAULT id=391, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ], NetworkRequest [ REQUEST id=392, [ Transports: SATELLITE Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP
+12-05 14:46:46.037 11845 11893 I cn_CronetLibraryLoader: Cronet version: 152.0.7977.71, arch: x86_64, source: HttpEngine
+12-05 14:46:46.040   686  1213 D ConnectivityService: NetReassign [391 : null → 101] [c 0] [a 1] [i 0]
+12-05 14:46:46.045 11845 11845 I NearbySharing: ReceiveSurfaceService started
+12-05 14:46:46.045 11845 11845 I NearbySharing: SendSurfaceService started
+12-05 14:46:46.054 11845 11874 I NearbySharing: A new client has bound to the NearbySharingService ClientBridge for calling package com.google.android.gms and PID 11845
+12-05 14:46:46.059   686  1213 D ConnectivityService: NetReassign [no changes] [c 0] [a 6] [i 0]
+12-05 14:46:46.064   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:46:46.064   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:46:46.064   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={10148} in 1ms
+12-05 14:46:46.065   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:46:46.065   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:46:46.070 11845 11874 I NearbyUWB: (REDACTED) onGetService: Create client bridge with key %s
+12-05 14:46:46.073 11845 11874 I NearbyUWB: (REDACTED) Analytics is enabled for package %s
+12-05 14:46:46.076   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={20148} in 12ms
+12-05 14:46:46.087 11845 11887 I NearbySharing: Broadcasting NearbySharing state change.
+12-05 14:46:46.092 11845 11874 I NearbyUWB: (REDACTED) Client %s with package name %s, 0p Identifier %s, and sdk version %s has connected.
+12-05 14:46:46.109   686  1393 D UwbServiceCore: registerAdapterStateCallbacks(): notify adapterState = 0, reason = 3
+12-05 14:46:46.112 11845 11937 I NearbyUWB: (REDACTED) Screen unlocked: %s
+12-05 14:46:46.123 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.dtdi.identity.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:46.124 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.dtdi.identity.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:46.138 11845 11845 I Dtdi    : (REDACTED) [TidepoolSettingsSubDelegate] Tidepool Toggles: %s, %s, %s, %s
+12-05 14:46:46.139 11845 11845 I MagicTether: [TidepoolFeatureStatusManager] Successfully registered TidepoolListener [CONTEXT service_id=276 ]
+12-05 14:46:46.140 11845 11903 I Dtdi    : (REDACTED) [AdvertisingSettings] handleMultideviceSyncStateChange: multideviceSyncEnabled=%s, networkAvailable=%s, isAllowedFormFactorToAdvertiseForMultidevice=%s
+12-05 14:46:46.142 11845 11940 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-05 14:46:46.143 11845 11940 I MagicTether: (REDACTED) [NotificationPresenter] cancelNotification: %d
+12-05 14:46:46.146 11845 11944 I GmsDebugLogger: [54] VisionBarcode.optional_264633100800_3.apk
+12-05 14:46:46.147 11845 11845 I MagicTether: (REDACTED) [TidepoolFeatureStatusManager] onFeatureStatusChanged: sharingWifi=%s, sharingHotspot=%s
+12-05 14:46:46.149 11845 11845 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:46.149 11845 11845 I MagicTether: (REDACTED) [TidepoolFeatureStatusManager] onFeatureStatusChanged: notifying listeners with onInstantHotspotUpdate(): listenerCount=%d, isInstantHotspotEnabled=%s
+12-05 14:46:46.149 11845 11845 I MagicTether: (REDACTED) [TetherService] TidepoolUpdateListener#onInstantHotspotUpdate isInstantHotspotEnabled=%s
+12-05 14:46:46.152 11845 11845 I MagicTether: (REDACTED) [TetherService] onTidepoolUpdate: isInstantHotspotEnabled=%s
+12-05 14:46:46.155 11845 11845 I MagicTether: (REDACTED) [TetherService] onTidepoolUpdate: setSettingsState, instantTetherEnabled=%s
+12-05 14:46:46.156 11845 11874 I NearbySharing: A new client has bound to the NearbySharingService ClientBridge for calling package com.google.android.gms and PID 11845
+12-05 14:46:46.158 11845 11904 I MagicTether: [TetherService] starting runnable [CONTEXT service_id=276 ]
+12-05 14:46:46.158 11845 11904 I MagicTether: [TetherService] Starting Instant Hotspot feature. [CONTEXT service_id=276 ]
+12-05 14:46:46.158 11845 11904 I MagicTether: (REDACTED) [HostTetherRole] enableProximityAuth: %s
+12-05 14:46:46.177 11845 11944 I GmsDebugLogger: [54] MlkitOcrCommon.optional_264633100800_3.apk
+12-05 14:46:46.179 11845 11940 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-05 14:46:46.180 11845 11940 I MagicTether: (REDACTED) [NotificationPresenter] cancelNotification: %d
+12-05 14:46:46.195 11845 11944 I GmsDebugLogger: [54] PlayCloudSearch.optional_264633100000_2.apk
+12-05 14:46:46.206   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:46:46.214   322 11972 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:46.222 11845 11943 I DynamicModuleDownloader: Using base module file stored externally.
+12-05 14:46:46.232 11845 11935 I Multidevice: (REDACTED) [ebxm] Multidevice Sync Response: %s
+12-05 14:46:46.239 11855 11891 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.nfc.INfc/default (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+12-05 14:46:46.240 11845 11937 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:46.250   322 11974 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:46.254 11845 11944 I PlayCore: UID: [10228]  PID: [11845] SplitInstallListenerRegistry : registerListener
+12-05 14:46:46.259 11845 11904 W MagicTether: [HostEnablementUtils] Invalid account list. [CONTEXT service_id=276 ]
+12-05 14:46:46.263 11845 11937 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:46.263 11845 11944 I PlayCore: UID: [10228]  PID: [11845] SplitInstallListenerRegistry : registerListener
+12-05 14:46:46.268 11845 11937 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:46.269 11845 11937 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:46.271 11845 11937 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:46.273 11845 11935 I NearbyMediums: [UsbNcm]: ports is empty
+12-05 14:46:46.290 11845 11845 I NearbySharing: Invalidate tile state due to state change.
+12-05 14:46:46.292 11845 11845 I NearbySharing: Invalidate tile state due to state change.
+12-05 14:46:46.295 11845 11845 I NearbySharing: Invalidate tile state due to state change.
+12-05 14:46:46.297 11845 11845 I NearbySharing: Invalidate tile state due to state change.
+12-05 14:46:46.302 11845 11845 I NearbySharing: Invalidate tile state due to state change.
+12-05 14:46:46.307 11845 11935 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:46.309 11845 11935 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:46.315 11845 11904 I MagicTether: (REDACTED) [TidepoolFeatureStatusManager] isInstantHotspotEnabled=%s
+12-05 14:46:46.320 11845 11935 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:46.324 11845 11940 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-05 14:46:46.324 11845 11904 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:46.325 11845 11904 I MagicTether: [TetherService] Stopping Nearby component. [CONTEXT service_id=276 ]
+12-05 14:46:46.326 11845 11904 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:46.327 11845 11935 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:46.327 11845 11904 I MagicTether: [HostTetherRole] Nearby host role already stopped [CONTEXT service_id=276 ]
+12-05 14:46:46.332 11845 11935 I NearbySharing: There is no account metadata, return default instance.
+12-05 14:46:46.345 11845 11845 W ChimeraUtils: Module com.google.android.gms.location_base missing resource location_module_display_name(0)
+12-05 14:46:46.363 11845 11845 I DrivingDndInitializer: Initialize Driving dnd Priority modes
+12-05 14:46:46.371 11845 11904 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-05 14:46:46.371 11845 11904 I MagicTether: [TetherService] Stopping Nearby client role [CONTEXT service_id=276 ]
+12-05 14:46:46.387 11845 11904 I MagicTether: [ClientTetherRole] Client role already stopped [CONTEXT service_id=276 ]
+12-05 14:46:46.409 11845 11845 W ChimeraUtils: Module com.google.android.gms.location_base missing resource location_module_display_name(0)
+12-05 14:46:46.425 11845 11845 I DrivingDndInitializer: Initialize Driving dnd Priority modes with async refactor
+12-05 14:46:46.467 11845 11845 I DrivingDndInitializer: Starting Driving Mode logger service for heartbeat
+12-05 14:46:46.535   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4843:400::]:443 latencyMs=68 err=111
+12-05 14:46:46.537   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4843:400::]:443 latencyMs=93 err=111
+12-05 14:46:46.545   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4843:400::]:443 latencyMs=144 err=111
+12-05 14:46:46.620 11845 11904 W ChimeraUtils: Module com.google.android.gms.location_base missing resource location_module_display_name(0)
+12-05 14:46:46.627   686  1816 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=401287 mSleepTimeMs=42 mIdleTimeMs=14 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[1, 3, 6, 8, 9],mRxTimeMs=9}]}
+12-05 14:46:46.641 11845 11904 I CarDndUtils: No match found for AR trigger in the driving rule description, using BLUETOOTH as default [CONTEXT service_id=6 ]
+12-05 14:46:46.648 11845 11904 W ChimeraUtils: Module com.google.android.gms.location_base missing resource location_module_display_name(0)
+12-05 14:46:46.669 11845 11904 W ChimeraUtils: Module com.google.android.gms.location_base missing resource location_module_display_name(0)
+12-05 14:46:46.669 11845 11845 I MagicTether: (REDACTED) [NotificationPresenter] cancelNotification: %d
+12-05 14:46:46.669   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4846:400::]:443 latencyMs=81 err=111
+12-05 14:46:46.670   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4846:400::]:443 latencyMs=85 err=111
+12-05 14:46:46.670   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4846:400::]:443 latencyMs=101 err=111
+12-05 14:46:46.680 11845 11845 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-05 14:46:46.685 11845 11908 I DrivingDndInitializer: Successfully initialized driving dnd priority modes
+12-05 14:46:46.712 11845 11874 W WearableService: onGetService: Wear is not available on this device. Calling package: com.google.android.gms
+12-05 14:46:46.713 11845 11874 W GoogleApiManager: Not showing notification since connectionResult is not user-facing: ConnectionResult{statusCode=API_UNAVAILABLE, resolution=null, message=null, clientMethodKey=null, errorResolutionInfo=null}
+12-05 14:46:46.741   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4842:400::]:443 latencyMs=48 err=111
+12-05 14:46:46.744   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4842:400::]:443 latencyMs=54 err=111
+12-05 14:46:46.745   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4842:400::]:443 latencyMs=66 err=111
+12-05 14:46:46.748 11845 11937 W ChimeraUtils: Module com.google.android.gms.location_base missing resource location_module_display_name(0)
+12-05 14:46:46.769 11845 11874 W WearableService: onGetService: Wear is not available on this device. Calling package: com.google.android.gms
+12-05 14:46:46.771   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4840:400::]:443 latencyMs=8 err=111
+12-05 14:46:46.773   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4840:400::]:443 latencyMs=10 err=111
+12-05 14:46:46.773   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4840:400::]:443 latencyMs=14 err=111
+12-05 14:46:46.789 11845 11845 I MagicTether: (REDACTED) [NotificationPresenter] cancelNotification: %d
+12-05 14:46:46.801   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[172.217.113.4]:443 latencyMs=40 err=0
+12-05 14:46:46.802   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4845:400::]:443 latencyMs=9 err=111
+12-05 14:46:46.803   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4845:400::]:443 latencyMs=12 err=111
+12-05 14:46:46.803   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4845:400::]:443 latencyMs=14 err=111
+12-05 14:46:46.815   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4844:400::]:443 latencyMs=3 err=111
+12-05 14:46:46.822 11845 11845 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-05 14:46:46.831 11845 11845 I NearbyDiscovery: DiscoveryService created [CONTEXT service_id=265 ]
+12-05 14:46:46.835 11845 11845 W ChimeraUtils: Module com.google.android.gms.fastpair_core missing resource null(0)
+12-05 14:46:46.847   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4841:400::]:443 latencyMs=10 err=111
+12-05 14:46:46.848   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4844:400::]:443 latencyMs=29 err=111
+12-05 14:46:46.849 11845 11845 W ChimeraUtils: Module com.google.android.gms.fastpair_core missing resource null(0)
+12-05 14:46:46.859 11845 11845 W NearbyShared: BTConnStateMgr:untrackable profile:26, the connection status change will not be able to dispatch to stateChangeListener!
+12-05 14:46:46.860   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[172.217.113.4]:443 latencyMs=36 err=0
+12-05 14:46:46.860 11845 11845 D BluetoothAdapter: registerBluetoothConnectionCallback()
+12-05 14:46:46.872 11845 11845 I NearbyShared: BTConnStateMgr: BluetoothConnectionCallback registered.
+12-05 14:46:46.880   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4841:400::]:443 latencyMs=7 err=115
+12-05 14:46:46.887   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:46:46.888   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:46:46.888   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={10218} in 1ms
+12-05 14:46:46.888   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[2001:4860:4847:400::]:443 latencyMs=21 err=111
+12-05 14:46:46.897 11845 11950 I GmsModuleInitializer: Using ContainerGservicesDelegate
+12-05 14:46:46.908 11845 11845 I NearbyDiscovery: (REDACTED) DiscoveryService: registerOrderedIntentReceiver: ordered broadcast receiver registered, %s
+12-05 14:46:46.918   686  1213 D TcpMetricsLogger: connect: uid=10228 netId=101 dst=[172.217.113.4]:443 latencyMs=36 err=0
+12-05 14:46:46.920 11845 11845 I NearbyDiscovery: (REDACTED) DiscoveryService onStartCommand action: %s, startId: %d
+12-05 14:46:46.923 11845 11937 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate start [CONTEXT service_id=265 ]
+12-05 14:46:46.943 11845 11973 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-05 14:46:46.943 11845 11988 I NearbyDiscovery: FastPairController: register location ble observer [CONTEXT service_id=265 ]
+12-05 14:46:46.956 11845 11938 E gle.android.gms: hiddenapi: Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkSupported(I)Z (runtime_flags=0, domain=platform, api=max-target-p) from Lbufi; (domain=app, TargetSdkVersion=37) using reflection: denied
+12-05 14:46:46.977 11845 11937 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate end [CONTEXT service_id=265 ]
+12-05 14:46:46.983 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.onboardingconsent.api.ConsentManagerApiService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-05 14:46:46.984 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.onboardingconsent.api.ConsentManagerApiService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-05 14:46:47.003 11845 11937 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate start [CONTEXT service_id=265 ]
+12-05 14:46:47.058 11845 11937 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate end [CONTEXT service_id=265 ]
+12-05 14:46:47.064 11845 11940 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-05 14:46:47.081 11845 11978 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-05 14:46:47.088 11845 11978 I MagicTether: (REDACTED) [NotificationPresenter] cancelNotification: %d
+12-05 14:46:47.092 11845 11904 I GCoreUlr: Unbound from all signal providers.
+12-05 14:46:47.115 11845 11978 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-05 14:46:47.115 11845 11978 I MagicTether: (REDACTED) [NotificationPresenter] cancelNotification: %d
+12-05 14:46:47.123 11845 11988 I NearbyDiscovery: (REDACTED) ApFastPairScanner: isScreenOn=%s, isLocationEnabled=%s, disableLocationRequirement=%s, isDiscoveryScanningEnabled=%s, during24GhzWifiWarmingUpPeriod=%s
+12-05 14:46:47.125 11845 11988 D BluetoothAdapter: isLeEnabled(): ON
+12-05 14:46:47.131 11845 11988 I NearbyDiscovery: (REDACTED) ApFastPairScanner: eventType=%s, intReq=%s, scanning=%s, scanAllowed=%s, bleEnabled=%s, lockScanRate=%s, startScanningByLowPowerMode=%s
+12-05 14:46:47.131 11845 11988 I NearbyDiscovery: (REDACTED) ApFastPairScanner: isScreenOn=%s, isLocationEnabled=%s, disableLocationRequirement=%s, isDiscoveryScanningEnabled=%s, during24GhzWifiWarmingUpPeriod=%s
+12-05 14:46:47.146 11845 11845 I CAR.DRIVINGMODE: Successfully unregister transition listener
+12-05 14:46:47.157 11845 11978 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-05 14:46:47.158 11845 11978 I MagicTether: (REDACTED) [NotificationPresenter] cancelNotification: %d
+12-05 14:46:47.168 11845 11845 I NearbyDiscovery: (REDACTED) DiscoveryService onStartCommand action: %s, startId: %d
+12-05 14:46:47.180 11845 11845 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:47.184 11845 11941 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-05 14:46:47.184 11845 11941 I MagicTether: (REDACTED) [NotificationPresenter] cancelNotification: %d
+12-05 14:46:47.203 11845 11910 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-05 14:46:47.212   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:46:47.222   322 11990 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:47.224 11845 11969 I SystemMemoryMap: (REDACTED) [activitytransition] serialization complete (extras/values=%.2f/%.2fkb)
+12-05 14:46:47.226 11855 11855 E libnfc_nci: Timeout waiting for NFC AIDL service (future).
+12-05 14:46:47.226 11855 11855 I libnfc_nci: NfcAdaptation::InitializeHalDeviceContext: Failed to retrieve the NFC AIDL!
+12-05 14:46:47.227 11855 11855 E libnfc_nci: Exit current process to recover.
+12-05 14:46:47.261   686  1550 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@e8dfc9b2 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-05 14:46:47.262   488   488 I Zygote  : Process 11855 exited cleanly (0)
+12-05 14:46:47.280   488   488 D Zygote  : Forked child process 11991
+12-05 14:46:47.297   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:46:47.297   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:46:47.297   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={10167} in 1ms
+12-05 14:46:47.323 11991 11991 I libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1027/pid_11991
+12-05 14:46:47.323   686   719 I libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1027/pid_11855
+12-05 14:46:47.336 11845 11874 I ConsentManagerApiServic: (REDACTED) ConsentManagerApiService onGetService success %s
+12-05 14:46:47.356 11991 11991 I Zygote  : Process 11991 created for com.google.android.nfc
+12-05 14:46:47.356 11991 11991 I gle.android.nfc: Using generational CollectorTypeCMC GC.
+12-05 14:46:47.357 11991 11991 W gle.android.nfc: Unexpected CPU variant for x86: x86_64.
+12-05 14:46:47.357 11991 11991 W gle.android.nfc: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-05 14:46:47.373 11991 11991 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-05 14:46:47.392 11845 11851 W System  : A resource failed to call close. 
+12-05 14:46:47.414 11991 11991 D CompatChangeReporter: Compat change id reported: 333566037; UID 1027; state: ENABLED
+12-05 14:46:47.418 11845 11908 I GCoreUlr: Unbound from all signal providers.
+12-05 14:46:47.425 11991 11991 D nativeloader: Configuring clns-shared-9 for other apk /apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7/NfcNciApexGoogle.apk. target_sdk_version=37, uses_libraries=, library_path=/apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user_de/0/com.google.android.nfc:/apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7:/system/lib64:/system_ext/lib64
+12-05 14:46:47.428 11991 11991 D nativeloader: InitApexLibraries:
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_appsearch: libappsearchservice.so:libicing_anywhere.so
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_art: libartservice.so
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_bt: libbluetooth_jni.so
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_conscrypt: libjavacrypto.so
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_extservices: libtflite_support_classifiers_native.so
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_mediaprovider: libpdfclient.so
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_nfcservices: libnfc_nci_jni.so:libnfc_rust_jni.so
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_npumanager: libnpumanager_service_jni.so
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_ondevicepersonalization: libfcp_cpp_dep_jni.so:libfcp_hpke_jni.so
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_os_statsd: libstats_jni.so
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_profiling: libanomaly_detector_service_jni.so
+12-05 14:46:47.428 11991 11991 D nativeloader:   com_android_tethering: libandroid_net_connectivity_com_android_net_module_util_jni.so:libandroid_net_connectivity_com_android_net_module_util_jni_CommonConnectivityJni.so:libcrypto_httpengine.so:libframework-connectivity-jni.so:libframework-connectivity-tiramisu-jni.so:libhttpengine.so:libservice-connectivity.so:libservice
+12-05 14:46:47.439 11991 11991 V GraphicsEnvironment: Currently set values for:
+12-05 14:46:47.440 11991 11991 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-05 14:46:47.441 11991 11991 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-05 14:46:47.445 11991 11991 V GraphicsEnvironment: com.google.android.nfc is not listed in per-application setting
+12-05 14:46:47.445 11991 11991 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-05 14:46:47.447 11845 11949 I NewModuleComplete: Received com.google.android.chimera.IntentOperation.NEW_MODULE(com.google.android.gms.chimera.GmsIntentOperationService,1,false)
+12-05 14:46:47.452 11991 11991 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-05 14:46:47.465 11991 11991 D CompatChangeReporter: Compat change id reported: 407952621; UID 1027; state: ENABLED
+12-05 14:46:47.469 11991 11991 D CompatChangeReporter: Compat change id reported: 419020719; UID 1027; state: ENABLED
+12-05 14:46:47.475 11845 11952 W IntrusionDetection: Onboarding is not completed. [CONTEXT service_id=437 ]
+12-05 14:46:47.496 11845 11950 I LocationHistory: (REDACTED) [IntentOperation] Handling action %s
+12-05 14:46:47.496 11845 11950 I LocationHistory: [IntentOperation] Device settings changed to ENABLED. Scheduling periodic tasks. [CONTEXT service_id=314 ]
+12-05 14:46:47.498 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+12-05 14:46:47.501 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.503 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+12-05 14:46:47.504 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.508 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.508 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.511 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.511 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+12-05 14:46:47.511 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+12-05 14:46:47.516 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.516 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.517 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.519 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+12-05 14:46:47.524 11845 11953 I NewModuleHelper: Received com.google.android.chimera.container.NEW_MODULE_FINALIZE(1/0): com.google.android.gms.chimera.GmsIntentOperationService,1,false
+12-05 14:46:47.524 11845 11953 I NewModuleHelper: Completed all new module init intents for all processes.
+12-05 14:46:47.528 11845 11945 W ChimeraUtils: Module com.google.android.gms.advancedprotection missing resource null(0)
+12-05 14:46:47.535 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.536 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.536 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.540 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.544 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.546 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.549 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+12-05 14:46:47.555 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.555 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.559 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.567 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.568 11845 11950 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.581 11845 11953 I LocationHistory: (REDACTED) [IntentOperation] Handling action %s
+12-05 14:46:47.581 11845 11953 I LocationHistory: [IntentOperation] Device settings changed to ENABLED. Scheduling periodic tasks. [CONTEXT service_id=314 ]
+12-05 14:46:47.587 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+12-05 14:46:47.587 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.587 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+12-05 14:46:47.588 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.588 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.589 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.590 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.590 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+12-05 14:46:47.594 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+12-05 14:46:47.595 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.596 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.596 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.596 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+12-05 14:46:47.597 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.600 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.601 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.602 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.605 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.615 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.616 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Periodic Task %s.%s is scheduled to run %s
+12-05 14:46:47.620 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.621 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.621 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.624 11845 11904 I SystemMemoryMap: (REDACTED) [activityrecognition] serialization complete (extras/values=%.2f/%.2fkb)
+12-05 14:46:47.624 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.626 11845 11953 I SemanticLocation: (REDACTED) [Scheduler] Housekeeping Task %s.%s is scheduled to run at cadence %s
+12-05 14:46:47.627 11845 11845 I PersonalSafety: ConnectivityProtectionLockingIntentOperation: cancelled task [CONTEXT service_id=310 ]
+12-05 14:46:47.649 11845 11908 I GCoreUlr: DispatchingService ignoring Intent { act=android.net.wifi.WIFI_STATE_CHANGED flg=0x4000010 xflg=0x4 (has extras) } because ULR inactive
+12-05 14:46:47.651 11845 11887 I GetConsentOperation: (REDACTED) GetConsentOperation executing for package %s key %s
+12-05 14:46:47.652 11845 11887 I ProtoConsentDataManager: (REDACTED) getConsent: Getting consent for package=[%s], key=[%s]
+12-05 14:46:47.675 11845 11845 I GCoreUlr: Unbound from all signal providers.
+12-05 14:46:47.675 11845 11845 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-05 14:46:47.707 11991 11991 I RegisteredComponentCache: generateComponentsList: New Components => 
+12-05 14:46:47.707 11845 11887 I GetConsentOperation: (REDACTED) GetConsentOperation executing for package %s key %s
+12-05 14:46:47.707 11991 11991 I RegisteredComponentCache: ComponentInfo: ResolveInfo{b01c642 com.google.android.tag/com.android.apps.tag.TagViewer m=0x108000 userHandle=UserHandle{0}}, techs: android.nfc.tech.Ndef, 
+12-05 14:46:47.707 11991 11991 I RegisteredComponentCache: generateComponentsList: Removed Components => 
+12-05 14:46:47.707 11845 11887 I ProtoConsentDataManager: (REDACTED) getConsent: Getting consent for package=[%s], key=[%s]
+12-05 14:46:47.707 11845 11887 I GetConsentOperation: (REDACTED) GetConsentOperation executing for package %s key %s
+12-05 14:46:47.707 11845 11887 I ProtoConsentDataManager: (REDACTED) getConsent: Getting consent for package=[%s], key=[%s]
+12-05 14:46:47.708 11845 11887 I GetConsentOperation: (REDACTED) GetConsentOperation executing for package %s key %s
+12-05 14:46:47.708 11845 11887 I ProtoConsentDataManager: (REDACTED) getConsent: Getting consent for package=[%s], key=[%s]
+12-05 14:46:47.711 11991 12008 D CompatChangeReporter: Compat change id reported: 458413887; UID 1027; state: ENABLED
+12-05 14:46:47.727 11991 12009 I NfcEventLog: readListFromLogFile: No NFC events found in log file
+12-05 14:46:47.754 11991 11991 I NfcService: Starting NFC service
+12-05 14:46:47.755 11991 11991 I NativeNfcManager: Loading C NFC Support
+12-05 14:46:47.766 12010 12010 I android.hardware.uwb: uwb_default_hal: UWB HAL starting up
+12-05 14:46:47.768 11991 11991 D nativeloader: Load libnfc_nci_jni.so using class loader ns clns-shared-9 (caller=/apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7/NfcNciApexGoogle.apk): ok
+12-05 14:46:47.768 11991 11991 I libnfc_nci: JNI_OnLoad: NFC Service: loading nci JNI
+12-05 14:46:47.769 11991 11991 I libnfc_nci: ConfigFile - Parsing file '/etc/libnfc-nci.conf'
+12-05 14:46:47.769 11991 11991 I libnfc_nci: ConfigFile - [NFC_DEBUG_ENABLED] = 0
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [NFA_STORAGE] = "/data/nfc"
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [PRESERVE_STORAGE] = 0x01
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [POLLING_TECH_MASK] = 0x0F
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [UICC_LISTEN_TECH_MASK] = 0x07
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [NFA_MAX_EE_SUPPORTED] = 0x02
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [AID_FOR_EMPTY_SELECT] = {08:A0:00:00:01:51:00:00:00}
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [AID_MATCHING_MODE] = 0x01
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [NCI_RESET_TYPE] = 0x00
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [PRESENCE_CHECK_RETRY_COUNT] = 0
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [EUICC_MEP_MODE] = 0x03
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [NFCEE_EVENT_RF_DISCOVERY_OPTION] = 0x00
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [OPTIMIZE_ROUTING_TABLE_UPDATE] = 0x00
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [NFA_EE_ROUTE_DEBOUNCE_TIMER] = 0x01
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [KOVIO_PRESENCE_CHECK_TYPE] = 0x00
+12-05 14:46:47.771 11991 11991 I libnfc_nci: ConfigFile - [RECOVERY_OPTION] = 1
+12-05 14:46:47.771 11991 11991 I libnfc_nci: NfcAdaptation:440
+12-05 14:46:47.771 11991 11991 I libnfc_nci: NfcAdaptation::InitializeHalDeviceContext: INfc::getService()
+12-05 14:46:47.772   323   323 I hwservicemanager: getTransport: Cannot find entry android.hardware.nfc@1.2::INfc/default in either framework or device VINTF manifest.
+12-05 14:46:47.772   323   323 I hwservicemanager: getTransport: Cannot find entry android.hardware.nfc@1.1::INfc/default in either framework or device VINTF manifest.
+12-05 14:46:47.773   323   323 I hwservicemanager: getTransport: Cannot find entry android.hardware.nfc@1.0::INfc/default in either framework or device VINTF manifest.
+12-05 14:46:47.777 12010 12010 E android.hardware.uwb: uwb_default_hal: panicked at hardware/interfaces/uwb/aidl/default/src/uwb_chip.rs:56:14:
+12-05 14:46:47.777 12010 12010 E android.hardware.uwb: failed to open the serial device: Os { code: 6, kind: Uncategorized, message: "No such device or address" }
+12-05 14:46:47.778 12010 12010 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 12010 (android.hardwar), pid 12010 (android.hardwar)
+12-05 14:46:47.783   322 12017 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:47.810 12020 12020 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+12-05 14:46:47.811   390   390 I tombstoned: received crash request for pid 12010
+12-05 14:46:47.814 12020 12020 I crash_dump64: performing dump of process 12010 (target tid = 12010)
+12-05 14:46:47.827 11845 11887 I GetConsentOperation: GetConsentOperation success [CONTEXT service_id=460 ]
+12-05 14:46:47.840 12020 12020 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-05 14:46:47.840 12020 12020 F DEBUG   : Build fingerprint: 'google/sdk_gphone16k_x86_64/emu64xa16k:17/CP41.260828.004.A7/16296984:user/dev-keys'
+12-05 14:46:47.840 12020 12020 F DEBUG   : Kernel Release: '6.12.81-android16-6-g4f69fc7b210c-ab16167562'
+12-05 14:46:47.840 12020 12020 F DEBUG   : Revision: '0'
+12-05 14:46:47.840 12020 12020 F DEBUG   : ABI: 'x86_64'
+12-05 14:46:47.840 12020 12020 F DEBUG   : Timestamp: 2026-12-05 14:46:47.819964800+0700
+12-05 14:46:47.840 12020 12020 F DEBUG   : Process uptime: 1s
+12-05 14:46:47.840 12020 12020 F DEBUG   : Page size: 16384 bytes
+12-05 14:46:47.840 12020 12020 F DEBUG   : Executable: /vendor/bin/hw/android.hardware.uwb-service
+12-05 14:46:47.840 12020 12020 F DEBUG   : Cmdline: /vendor/bin/hw/android.hardware.uwb-service /dev/uwb0
+12-05 14:46:47.840 12020 12020 F DEBUG   : pid: 12010, ppid: 1, tid: 12010, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.uwb-service <<<
+12-05 14:46:47.840 12020 12020 F DEBUG   : uid: 1083
+12-05 14:46:47.840 12020 12020 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-05 14:46:47.840 12020 12020 F DEBUG   : Abort message: 'failed to open the serial device: Os { code: 6, kind: Uncategorized, message: "No such device or address" }'
+12-05 14:46:47.840 12020 12020 F DEBUG   : 
+12-05 14:46:47.840 12020 12020 F DEBUG   :     rax 0000000000000000  rbx 0000000000002eea  rcx 000074b279c5f06d  rdx 0000000000000006
+12-05 14:46:47.840 12020 12020 F DEBUG   :     r8  00007fff7ce1a810  r9  00007fff7ce1a810  r10 00007fff7ce1a5d0  r11 0000000000000207
+12-05 14:46:47.840 12020 12020 F DEBUG   :     r12 0000000000000000  r13 00007fff7ce1a770  r14 0000000000002eea  r15 00007fff7ce1a5d0
+12-05 14:46:47.840 12020 12020 F DEBUG   :     rdi 0000000000002eea  rsi 0000000000002eea
+12-05 14:46:47.840 12020 12020 F DEBUG   :     rbp 00007fff7ce1a680  rsp 00007fff7ce1a5d0  rip 000074b279c5f06d  err 0000000000000000
+12-05 14:46:47.840 12020 12020 F DEBUG   : 
+12-05 14:46:47.840 12020 12020 F DEBUG   : 18 total frames
+12-05 14:46:47.840 12020 12020 F DEBUG   : backtrace:
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #00 pc 000000000005b06d  /apex/com.android.runtime/lib64/bionic/libc.so (abort+189) (BuildId: 6a12fb8c62f84cd3689f4044ef042df1)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #01 pc 000000000003ed09  /vendor/bin/hw/android.hardware.uwb-service (std::sys::pal::unix::abort_internal+9) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #02 pc 000000000003c488  /vendor/bin/hw/android.hardware.uwb-service (std::process::abort+8) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #03 pc 0000000000038e89  /vendor/bin/hw/android.hardware.uwb-service (__rustc::__rust_abort+9) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #04 pc 000000000002d262  /vendor/bin/hw/android.hardware.uwb-service (__rustc::__rust_start_panic+18) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #05 pc 0000000000038e79  /vendor/bin/hw/android.hardware.uwb-service (__rustc::rust_panic+9) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #06 pc 000000000003c72f  /vendor/bin/hw/android.hardware.uwb-service (std::panicking::panic_with_hook+260) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #07 pc 0000000000038516  /vendor/bin/hw/android.hardware.uwb-service (std::panicking::panic_handler::{closure#0}+70) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #08 pc 0000000000038eab  /vendor/bin/hw/android.hardware.uwb-service (__rustc::rust_begin_unwind+27) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #09 pc 00000000000253db  /vendor/bin/hw/android.hardware.uwb-service (core::panicking::panic_fmt+43) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #10 pc 0000000000025261  /vendor/bin/hw/android.hardware.uwb-service (core::result::unwrap_failed+81) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #11 pc 00000000000641af  /vendor/bin/hw/android.hardware.uwb-service (<uwb_default_hal::uwb_chip::UwbChip>::new::{closure#0}+7999) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #12 pc 000000000006865a  /vendor/bin/hw/android.hardware.uwb-service (<core::iter::adapters::map::Map<core::iter::adapters::map::Map<core::iter::adapters::enumerate::Enumerate<core::iter::adapters::skip::Skip<std::env::Args>>, uwb_default_hal::main::{closure#1}>, <uwb_default_hal::uwb::Uwb>::from_chips<core::iter::adapters::map::Map<core::iter::adapters::enumerate::Enumerate<core::iter::adapters::skip::Skip<std::env::Args>>, uwb_default_hal::main::{closure#1}>>::{closure#0}> as core::iter::traits::iterator::Iterator>::next+3434) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #13 pc 0000000000065c77  /vendor/bin/hw/android.hardware.uwb-service (uwb_default_hal::main+791) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #14 pc 00000000000619fb  /vendor/bin/hw/android.hardware.uwb-service (std::rt::lang_start::<core::result::Result<(), anyhow::Error>>::{closure#0}+27) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #15 pc 000000000003bce6  /vendor/bin/hw/android.hardware.uwb-service (std::rt::lang_start_internal+534) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #16 pc 000000000006b193  /vendor/bin/hw/android.hardware.uwb-service (main+51) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:47.840 12020 12020 F DEBUG   :       #17 pc 00000000000c3c10  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+112) (BuildId: 6a12fb8c62f84cd3689f4044ef042df1)
+12-05 14:46:47.840 12020 12020 F DEBUG   : 
+12-05 14:46:47.840 12020 12020 F DEBUG   : Note: To display stack pointer information, use the pbtombstone tool:
+12-05 14:46:47.840 12020 12020 F DEBUG   :         pbtombstone --display-sp tombstone_XX.pb
+12-05 14:46:47.850   390   390 E tombstoned: Tombstone written to: tombstone_10
+12-05 14:46:47.864 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.advancedprotection.api.AdvancedProtectionSettingsApiChimeraService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsSingleUserInternalApiService }
+12-05 14:46:47.864 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.advancedprotection.api.AdvancedProtectionSettingsApiChimeraService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsSingleUserInternalApiService }
+12-05 14:46:47.878 11845 11887 I GetConsentOperation: GetConsentOperation success [CONTEXT service_id=460 ]
+12-05 14:46:47.918 11845 11887 I GetConsentOperation: GetConsentOperation success [CONTEXT service_id=460 ]
+12-05 14:46:47.940 11845 11887 I GetConsentOperation: GetConsentOperation success [CONTEXT service_id=460 ]
+12-05 14:46:48.029 12023 12023 I flags_health_check: ServerConfigurableFlagsReset reset_mode value: 1
+12-05 14:46:48.030 12023 12023 I flags_health_check: ServerConfigurableFlagsReset updatable crashing detected, resetting flags.
+12-05 14:46:48.061 11845 11904 I SystemMemoryMap: (REDACTED) [activityrecognition] serialization complete (extras/values=%.2f/%.2fkb)
+12-05 14:46:48.066 11845 11845 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.checkin.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:48.231   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:46:48.241   322 12024 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:48.549 11845 11938 I SetConsentOperation: (REDACTED) SetConsentOperation executing for package %s key %s
+12-05 14:46:48.549 11845 11938 I ProtoConsentDataManager: (REDACTED) setConsent: Storing consent for package=[%s], item=[%s]
+12-05 14:46:48.607 11845 11938 I SetConsentOperation: (REDACTED) SetConsentOperation executing for package %s key %s
+12-05 14:46:48.607 11845 11938 I ProtoConsentDataManager: (REDACTED) setConsent: Storing consent for package=[%s], item=[%s]
+12-05 14:46:48.607 11845 11938 I SetConsentOperation: (REDACTED) SetConsentOperation executing for package %s key %s
+12-05 14:46:48.607 11845 11938 I ProtoConsentDataManager: (REDACTED) setConsent: Storing consent for package=[%s], item=[%s]
+12-05 14:46:48.615 11845 11968 I SystemMemoryMap: (REDACTED) [activityrecognition] serialization complete (extras/values=%.2f/%.2fkb)
+12-05 14:46:48.615 11845 11938 I SetConsentOperation: (REDACTED) SetConsentOperation executing for package %s key %s
+12-05 14:46:48.615 11845 11938 I ProtoConsentDataManager: (REDACTED) setConsent: Storing consent for package=[%s], item=[%s]
+12-05 14:46:48.615 11845 11938 I SetConsentOperation: SetConsentOperation success [CONTEXT service_id=460 ]
+12-05 14:46:48.617 11845 11968 I LocationConsentTransfer: (REDACTED) Successfully submitted synchronized consent %s=%s version %d to ConsentManager
+12-05 14:46:48.626 11845 11988 I NearbyDiscovery: (REDACTED) ApFastPairScanner: isScreenOn=%s, isLocationEnabled=%s, disableLocationRequirement=%s, isDiscoveryScanningEnabled=%s, during24GhzWifiWarmingUpPeriod=%s
+12-05 14:46:48.629 11845 11988 I NearbyDiscovery: (REDACTED) ApFastPairScanner: Start scanning internally, %s
+12-05 14:46:48.640 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.checkin.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:48.640 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.checkin.START xflg=0x4 pkg=com.google.android.gms }
+12-05 14:46:48.643 11845 11938 I SetConsentOperation: SetConsentOperation success [CONTEXT service_id=460 ]
+12-05 14:46:48.652 11845 11973 I LocationConsentTransfer: (REDACTED) Successfully submitted synchronized consent %s=%s version %d to ConsentManager
+12-05 14:46:48.659 11845 11976 I AlarmManager: set [name: SystemMemoryCache type: 2 triggerAtMillis: 315360403345 windowMillis: -1 intervalMillis: 0]
+12-05 14:46:48.669 11845 11874 I ConsentManagerApiServic: (REDACTED) ConsentManagerApiService onGetService success %s
+12-05 14:46:48.675 11845 11938 I SetConsentOperation: SetConsentOperation success [CONTEXT service_id=460 ]
+12-05 14:46:48.675 11845 11908 I LocationConsentTransfer: (REDACTED) Successfully submitted synchronized consent %s=%s version %d to ConsentManager
+12-05 14:46:48.680 11845 11874 I Checkin : [CheckinApiChimeraService] onGetService
+12-05 14:46:48.698 11845 11938 I SetConsentOperation: SetConsentOperation success [CONTEXT service_id=460 ]
+12-05 14:46:48.700 11845 11968 I LocationConsentTransfer: (REDACTED) Successfully submitted synchronized consent %s=%s version %d to ConsentManager
+12-05 14:46:48.726 11845 11988 I NearbyDiscovery: (REDACTED) ApFastPairScanner: Start scanning, mode=%s
+12-05 14:46:48.733   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:46:48.736   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:46:48.739   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={10163} in 6ms
+12-05 14:46:48.739 11845 11988 I NearbyDiscovery: (REDACTED) FastPair: HeadsetPieceImage, grant permission files:%d
+12-05 14:46:48.739 11845 11988 I NearbyDiscovery: FastPairController: initializeProfileConnectionState: set event stream listener [CONTEXT service_id=265 ]
+12-05 14:46:48.744   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:46:48.749   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:46:48.750   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={20163} in 11ms
+12-05 14:46:48.755  1487  1745 W BtScan.ScanRadioStats: recordScanRadioStop(caller=configureRegularScanParams): No scan radio to stop
+12-05 14:46:48.767  1487  1703 I bluetooth: system/gd/hci/le_address_manager.cc:571 GetNextPrivateAddressIntervalRange: client=LeAddressManager, nonwake=8m30s, wake=14m23s
+12-05 14:46:48.767  1487  1703 I bluetooth: system/gd/hci/le_address_manager.cc:260 register_client: Scheduled address rotation for first client registered
+12-05 14:46:48.767  1487  1703 I bluetooth: system/gd/hci/le_address_manager.cc:264 register_client: Client registered
+12-05 14:46:48.767  1487  1703 I bluetooth: system/gd/hci/le_address_manager.cc:279 unregister_client: Client unregistered
+12-05 14:46:48.767  1487  1703 I bluetooth: system/gd/hci/le_address_manager.cc:294 unregister_client: Cancelled address rotation alarm
+12-05 14:46:48.767  1487  1703 I bluetooth: system/gd/hci/le_address_manager.cc:571 GetNextPrivateAddressIntervalRange: client=LeAddressManager, nonwake=7m44s, wake=14m37s
+12-05 14:46:48.768  1487  1703 I bluetooth: system/gd/hci/le_address_manager.cc:260 register_client: Scheduled address rotation for first client registered
+12-05 14:46:48.768  1487  1703 I bluetooth: system/gd/hci/le_address_manager.cc:264 register_client: Client registered
+12-05 14:46:48.769   686  1207 E WifiDataStall: Ignore this poll. newStats: null txLinkSpeedMbps: 2 rxLinkSpeedMbps: 2 rssi: -50 connectionCapabilities: com.android.server.wifi.WifiNative$ConnectionCapabilities@74292f0
+12-05 14:46:48.770 10227 10227 V ContactsProvider: Scheduled notifyChange started.
+12-05 14:46:48.771   686  1207 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-05 14:46:48.771   686  1207 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-05 14:46:48.771   686  1207 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-05 14:46:48.782 11991 12014 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.nfc.INfc/default (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+12-05 14:46:48.796   322 12027 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:48.798  9119  9176 I TestRunner: finished: bundledModelReadsInvoicePixelsAndExtractsMoney(com.example.doan24_thu7.OfflineOcrTest)

@@ -53,15 +53,10 @@ data class PaymentRecord(
     val paidOn: String?,
     val note: String = "",
     val actor: String = "",
-    val method: PaymentMethod = PaymentMethod.UNRECORDED,
-    val balanceAfter: Long? = null,
-    val payer: String = "",
-    val shop: String = ""
-)
-
-enum class PaymentMethod(val label: String) {
-    UNRECORDED("Chưa ghi nhận"), CASH("Tiền mặt"), TRANSFER("Chuyển khoản")
-}
+    val voidedAt: String = "",
+    val voidedBy: String = "",
+    val voidReason: String = ""
+) { val isVoided: Boolean get() = voidedAt.isNotBlank() }
 
 enum class RiskLevel(val label: String) {
     LOW("Rủi ro thấp"), MEDIUM("Cần theo dõi"), HIGH("Rủi ro cao"), UNKNOWN("Chưa đủ lịch sử")

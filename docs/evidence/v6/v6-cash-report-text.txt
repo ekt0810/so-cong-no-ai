@@ -1,0 +1,135 @@
+BÁO CÁO THU TIỀN
+Dữ liệu kiểm thử ngày 05/12/2026
+Ngày thu Mã đơn Khách hàng Số tiền VND Người thu Ghi chú
+05/12/2026 DH-TEST-1 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-2 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-3 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-4 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-5 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-6 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-7 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-8 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-9 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-10 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+Dữ liệu minh họa · Tổng 4.500.000 VND
+Trang 1
+BÁO CÁO THU TIỀN
+Dữ liệu kiểm thử ngày 05/12/2026
+Ngày thu Mã đơn Khách hàng Số tiền VND Người thu Ghi chú
+05/12/2026 DH-TEST-11 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-12 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-13 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-14 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-15 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-16 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-17 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-18 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-19 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-20 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+Dữ liệu minh họa · Tổng 4.500.000 VND
+Trang 2
+BÁO CÁO THU TIỀN
+Dữ liệu kiểm thử ngày 05/12/2026
+Ngày thu Mã đơn Khách hàng Số tiền VND Người thu Ghi chú
+05/12/2026 DH-TEST-21 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-22 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-23 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-24 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-25 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-26 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-27 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-28 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-29 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+05/12/2026 DH-TEST-30 Công ty Vật liệu Xây dựng
+Ánh Dương Nguyễn Thị Hồng
+150000 admin1@gmail.com Đã nhận tiền theo chứng từ
+và đối chiếu số dư
+Dữ liệu minh họa · Tổng 4.500.000 VND
+Trang 3

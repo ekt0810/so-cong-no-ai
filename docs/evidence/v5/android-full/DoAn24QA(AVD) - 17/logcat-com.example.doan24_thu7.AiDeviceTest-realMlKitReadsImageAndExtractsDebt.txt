@@ -1,0 +1,762 @@
+12-05 14:45:14.454  9119  9176 I TestRunner: started: realMlKitReadsImageAndExtractsDebt(com.example.doan24_thu7.AiDeviceTest)
+12-05 14:45:14.514  9119  9176 I HWUI    : Using FreeType backend (prop=Auto)
+12-05 14:45:14.534  8189  8279 I Finsky  : [62] UCtl: autoUpdateItems with size=27 is fulfilled from responseFuture
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.apps.wellbeing
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.apps.restore
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.partnersetup
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.tts
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.apps.photos
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.apps.accessibility.voiceaccess
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.apps.youtube.music
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.webview
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.apps.docs
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.gms
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.apps.pulse
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.marvin.talkback
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.apps.wallpaper
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.dialer
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.deskclock
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.apps.safetyhub
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.apps.maps
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.apps.messaging
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.googlequicksearchbox
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.as.oss
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.android.chrome
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.youtube
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.contacts
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.accessibility.switchaccess
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.gm
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.inputmethod.latin
+12-05 14:45:14.536  8189  8189 W Finsky  : [2] No everExternallyHosted provided for com.google.android.calendar
+12-05 14:45:14.538  8189  8276 I Finsky  : [60] UCtl: Capture account null for next update of com.google.android.apps.restore
+12-05 14:45:14.539  8189  8276 I Finsky  : [60] UCtl: Capture account null for next update of com.google.android.partnersetup
+12-05 14:45:14.539  8189  8276 I Finsky  : [60] UCtl: Capture account null for next update of com.google.android.tts
+12-05 14:45:14.539  8189  8276 I Finsky  : [60] UCtl: Capture account null for next update of com.google.android.apps.photos
+12-05 14:45:14.539  8189  8276 I Finsky  : [60] UCtl: Capture account null for next update of com.google.android.apps.accessibility.voiceaccess
+12-05 14:45:14.540  8189  8276 I Finsky  : [60] UCtl: Capture account null for next update of com.google.android.apps.youtube.music
+12-05 14:45:14.540  8189  8276 I Finsky  : [60] UCtl: Capture account null for next update of com.google.android.webview
+12-05 14:45:14.540  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.gms
+12-05 14:45:14.540  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.apps.pulse
+12-05 14:45:14.540  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.marvin.talkback
+12-05 14:45:14.541  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.apps.wallpaper
+12-05 14:45:14.541  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.dialer
+12-05 14:45:14.542  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.deskclock
+12-05 14:45:14.542  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.apps.safetyhub
+12-05 14:45:14.540  8189  8276 I Finsky  : [60] UCtl: Capture account null for next update of com.google.android.apps.docs
+12-05 14:45:14.543  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.apps.maps
+12-05 14:45:14.543  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.apps.messaging
+12-05 14:45:14.544  8189  8189 I Finsky  : [2] AMU: No need profile check, single profile
+12-05 14:45:14.547  8189  8189 I Finsky  : [2] UChk: package com.google.android.apps.wellbeing has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.547  8189  8189 I Finsky  : [2] UChk: package com.google.android.apps.restore has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.548  8189  8189 I Finsky  : [2] UChk: package com.google.android.partnersetup has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.548  8189  8189 I Finsky  : [2] UChk: package com.google.android.tts has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.548  8189  8189 I Finsky  : [2] UChk: package com.google.android.apps.photos has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.549  8189  8189 I Finsky  : [2] UChk: package com.google.android.apps.accessibility.voiceaccess has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.549  8189  8189 I Finsky  : [2] UChk: package com.google.android.apps.youtube.music has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.549  8189  8189 I Finsky  : [2] UChk: package com.google.android.webview has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.549  8189  8189 I Finsky  : [2] UChk: package com.google.android.apps.docs has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.549  8189  8189 I Finsky  : [2] UChk: package com.google.android.gms has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.549  8189  8189 I Finsky  : [2] UChk: package com.google.android.apps.pulse has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.550  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.as.oss
+12-05 14:45:14.550  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.android.chrome
+12-05 14:45:14.550  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.youtube
+12-05 14:45:14.550  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.contacts
+12-05 14:45:14.551  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.accessibility.switchaccess
+12-05 14:45:14.551  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.gm
+12-05 14:45:14.551  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.inputmethod.latin
+12-05 14:45:14.551  8189  8279 I Finsky  : [62] UCtl: Capture account null for next update of com.google.android.calendar
+12-05 14:45:14.560  8189  8272 I Finsky  : [59] UCtl: Capture account null for next update of com.google.android.googlequicksearchbox
+12-05 14:45:14.570  8189  8189 I Finsky  : [2] UChk: package com.google.android.dialer has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.571  8189  8189 I Finsky  : [2] UChk: package com.google.android.deskclock has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.571  8189  8189 I Finsky  : [2] UChk: package com.google.android.apps.safetyhub has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.571  8189  8189 I Finsky  : [2] UChk: package com.google.android.apps.maps has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.571  8189  8189 I Finsky  : [2] UChk: package com.google.android.apps.messaging has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.572  8189  8189 I Finsky  : [2] UChk: package com.google.android.googlequicksearchbox has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.572  8189  8189 I Finsky  : [2] UChk: package com.google.android.as.oss has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.572  8189  8189 I Finsky  : [2] UChk: package com.android.chrome has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.572  8189  8189 I Finsky  : [2] UChk: package com.google.android.youtube has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.572  8189  8189 I Finsky  : [2] UChk: package com.google.android.contacts has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.572  8189  8189 I Finsky  : [2] UChk: package com.google.android.accessibility.switchaccess has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.572  8189  8189 I Finsky  : [2] UChk: package com.google.android.gm has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.573  8189  8189 I Finsky  : [2] UChk: package com.google.android.inputmethod.latin has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.573  8189  8189 I Finsky  : [2] UChk: package com.google.android.calendar has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-05 14:45:14.573  8189  8189 I Finsky  : [2] UChk::Mainline: Evaluate if the pending 0 trains need to be canceled
+12-05 14:45:14.573  8189  8260 I Finsky  : [50] Mainline ASPL: extractSplAndRegisterUpdateFromApiDocumentsInternal
+12-05 14:45:14.573  8189  8189 I Finsky  : [2] SCH: jobFinished: 10-33. TimeElapsed: 12506ms.
+12-05 14:45:14.573  8189  8189 I Finsky  : [2] WM::SCH: Logging work end for 10-33
+12-05 14:45:14.577  8189  8278 I Finsky  : [61] UCtl: Capture account null for next update of com.google.android.apps.wellbeing
+12-05 14:45:14.582  8189  8272 I Finsky  : [59] AU2: scheduling auto update v2 with 25 apps
+12-05 14:45:14.631  8189  8328 I Finsky  : [85] SCH: Satisfied jobs for 9166 are: 37-4, 37-5
+12-05 14:45:14.638  8189  8279 I Finsky  : [62] SCH: Scheduling phonesky job Id: 1-1337, CT: 1796456701568, Constraints: [{ L: 14399992, D: 43624483, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 14:45:14.638  8189  8279 I Finsky  : [62] SCH: Scheduling phonesky job Id: 10-4, CT: 1796456700895, Constraints: [{ L: 1200000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 14:45:14.638  8189  8279 I Finsky  : [62] SCH: Scheduling phonesky job Id: 10-11, CT: 1796456700895, Constraints: [{ L: 600000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 14:45:14.638  8189  8279 I Finsky  : [62] SCH: Scheduling phonesky job Id: 10-26, CT: 1796456700896, Constraints: [{ L: 600000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 14:45:14.638  8189  8279 I Finsky  : [62] SCH: Scheduling phonesky job Id: 10-101, CT: 1796456700897, Constraints: [{ L: 60000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 14:45:14.638  8189  8279 I Finsky  : [62] SCH: Scheduling phonesky job Id: 10-123, CT: 1796456700897, Constraints: [{ L: 600000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 14:45:14.638  8189  8279 I Finsky  : [62] SCH: Scheduling phonesky job Id: 12-1, CT: 1796456708196, Constraints: [{ L: 15000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+12-05 14:45:14.644  8189  8279 I Finsky  : [62] SCH: Scheduling 1 system job(s)
+12-05 14:45:14.644  8189  8279 I Finsky  : [62] SCH: Scheduling system job Id: 9250, L: 8552, D: 43611407, C: false, I: false, N: 1
+12-05 14:45:14.647  8189  8404 I Finsky  : [98] SCH: Job 37-4 starting
+12-05 14:45:14.648  8189  8404 I Finsky  : [98] SCH: Job 37-5 starting
+12-05 14:45:14.648  8189  8189 I Finsky  : [2] WM::SCH: Logging work start for 37-4
+12-05 14:45:14.648  8189  8189 I Finsky  : [2] Received an install/uninstall event for package com.example.doan24_thu7
+12-05 14:45:14.648  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.apps.wellbeing
+12-05 14:45:14.648  8189  8189 I Finsky  : [2] SCH: jobFinished: 37-4. TimeElapsed: 0ms.
+12-05 14:45:14.648  8189  8189 I Finsky  : [2] WM::SCH: Logging work end for 37-4
+12-05 14:45:14.648  8189  8189 I Finsky  : [2] WM::SCH: Logging work start for 37-5
+12-05 14:45:14.648  8189  8189 I Finsky  : [2] Received an install/uninstall event for package com.example.doan24_thu7.test
+12-05 14:45:14.648  8189  8189 I Finsky  : [2] SCH: jobFinished: 37-5. TimeElapsed: 1ms.
+12-05 14:45:14.648  8189  8189 I Finsky  : [2] WM::SCH: Logging work end for 37-5
+12-05 14:45:14.653  1706  1706 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.apperrors.service.START_APP_ERROR dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:45:14.662  8189  8276 I Finsky  : [60] Not an active Cubes user. Ignoring package install/uninstall event.
+12-05 14:45:14.663  8189  8279 I Finsky  : [62] Not an active Cubes user. Ignoring package install/uninstall event.
+12-05 14:45:14.682  8189  8276 I Finsky  : [60] SCH: Scheduling phonesky job Id: 26-1414141414, CT: 1796456702240, Constraints: [{ L: 900000, D: 1800000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_NONE, B: BATTERY_ANY }]
+12-05 14:45:14.682  8189  8404 I Finsky  : [98] SCH: job service finished with id 9159.
+12-05 14:45:14.682  8189  8260 I Finsky  : [50] Mainline ASPL: Successfully unregistered Mainline ASPL
+12-05 14:45:14.686  8189  8276 I Finsky  : [60] SCH: Scheduling 1 system job(s)
+12-05 14:45:14.687  8189  8276 W JobInfo : Job 'com.android.vending/com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain#9257' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:45:14.687  8189  8276 I Finsky  : [60] SCH: Scheduling system job Id: 9257, L: 887553, D: 1787553, C: false, I: false, N: 0
+12-05 14:45:14.688   686  2252 W JobInfo : Job 'com.android.vending/com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain#9257' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:45:14.701  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:14.702  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.apps.wellbeing
+12-05 14:45:14.713  8189  8404 I Finsky  : [98] SCH: job service finished with id 9166.
+12-05 14:45:14.729  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.apps.restore
+12-05 14:45:14.766  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:14.766  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.apps.restore
+12-05 14:45:14.789  8189  8272 I Finsky  : [59] AU2: building with System Service Policy Builder for com.google.android.partnersetup
+12-05 14:45:14.799  9119  9253 D CompatChangeReporter: Compat change id reported: 418924588; UID 10230; state: ENABLED
+12-05 14:45:14.813  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.tts
+12-05 14:45:14.838  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:14.838  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.tts
+12-05 14:45:14.847  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.apps.photos
+12-05 14:45:14.866  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:14.866  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.apps.photos
+12-05 14:45:14.874  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.apps.accessibility.voiceaccess
+12-05 14:45:14.895  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:14.895  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.apps.accessibility.voiceaccess
+12-05 14:45:14.914  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.apps.youtube.music
+12-05 14:45:14.928  9119  9262 D DecoupledTextDelegate: Start loading thick OCR module.
+12-05 14:45:14.929  9119  9262 I DynamiteModule: Considering local module com.google.mlkit.dynamite.text.latin:10000 and remote module com.google.mlkit.dynamite.text.latin:0
+12-05 14:45:14.929  9119  9262 I DynamiteModule: Selected local version of com.google.mlkit.dynamite.text.latin
+12-05 14:45:14.945  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:14.945  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.apps.youtube.music
+12-05 14:45:14.981   686  1207 E WifiDataStall: Ignore this poll. newStats: null txLinkSpeedMbps: 1 rxLinkSpeedMbps: 2 rssi: -50 connectionCapabilities: com.android.server.wifi.WifiNative$ConnectionCapabilities@74292f0
+12-05 14:45:14.983  8189  8272 I Finsky  : [59] AU2: building with System Service Policy Builder for com.google.android.webview
+12-05 14:45:14.991   686  1207 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-05 14:45:14.992   686  1207 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-05 14:45:14.992   686  1207 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-05 14:45:15.002  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.apps.docs
+12-05 14:45:15.007  9119  9263 D nativeloader: Load /data/app/~~47_MM0IhPJS6VrgPKfBHHg==/com.example.doan24_thu7-tzzVrAJAhYgv7WkSGIUUKQ==/base.apk!/lib/x86_64/libmlkit_google_ocr_pipeline.so using class loader ns clns-9 (caller=/data/app/~~47_MM0IhPJS6VrgPKfBHHg==/com.example.doan24_thu7-tzzVrAJAhYgv7WkSGIUUKQ==/base.apk!12): ok
+12-05 14:45:15.032  9119  9263 I native  : I0000 00:00:1796456715.032734    9263 asset_manager_util.cc:61] Created global reference to asset manager.
+12-05 14:45:15.037  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.037  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.apps.docs
+12-05 14:45:15.055  8189  8272 I Finsky  : [59] AU2: building with PhoneGMSCore for com.google.android.gms
+12-05 14:45:15.079  8189  8272 I Finsky  : [59] AU2: building with System Service Policy Builder for com.google.android.apps.pulse
+12-05 14:45:15.097  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.dialer
+12-05 14:45:15.104  9119  9258 W ple.doan24_thu7: Verification of void com.google.android.gms.internal.mlkit_vision_text_common.zzmq.configure(com.google.firebase.encoders.config.EncoderConfig) took 133.311ms (10509.22 bytecodes/s) (0B arena alloc)
+12-05 14:45:15.126  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.129  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.dialer
+12-05 14:45:15.146  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.deskclock
+12-05 14:45:15.159  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.160  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.deskclock
+12-05 14:45:15.167  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.apps.safetyhub
+12-05 14:45:15.185  9119  9263 I Manager : DeviceManager::DeviceManager
+12-05 14:45:15.185  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.185  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.apps.safetyhub
+12-05 14:45:15.186  9119  9263 I Manager : findAvailableDevices
+12-05 14:45:15.191  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.apps.maps
+12-05 14:45:15.209  9119  9265 I native  : I0000 00:00:1796456715.209752    9265 text_detector_thread_pool_context.cc:38] Compute manager max in flight region detector overwrite: 1
+12-05 14:45:15.218  9119  9266 I native  : I0000 00:00:1796456715.218517    9266 text_classifier.cc:32] Creating classifier TfliteTextClassifier
+12-05 14:45:15.219  9119  9266 I native  : I0000 00:00:1796456715.219043    9266 common_util.h:41] Resizing Thread Pool: ocr_segm to 3
+12-05 14:45:15.220  9119  9266 I native  : I0000 00:00:1796456715.220837    9266 tflite_lstm_client_base.cc:371] Resizing interpreter pool to 4
+12-05 14:45:15.221  9119  9266 I tflite  : Initialized TensorFlow Lite runtime.
+12-05 14:45:15.230  9119  9265 I native  : I0000 00:00:1796456715.218501    9265 common_util.h:41] Resizing Thread Pool: ocr_det_0 to 3
+12-05 14:45:15.236  9119  9266 I native  : I0000 00:00:1796456715.236265    9266 multi_pass_line_recognition_mutator.cc:342] Preloading recognizers.
+12-05 14:45:15.236   686   698 I system_server: Background young concurrent mark compact GC freed 22MB AllocSpace bytes, 20(960KB) LOS objects, 41% free, 33MB/57MB, paused 4.056ms,39.491ms total 89.901ms
+12-05 14:45:15.241  9119  9274 I native  : I0000 00:00:1796456715.241123    9274 tflite_model_pooled_runner.cc:625] Loading mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/Latn_ctc/optical/conv_model.fb
+12-05 14:45:15.241  9119  9274 I native  : I0000 00:00:1796456715.241469    9274 tflite_model_pooled_runner.cc:636] Loading mlkit-google-ocr-models/gocr/gocr_models/line_recognition_legacy_mobile/Latn_ctc/optical/lstm_model.fb
+12-05 14:45:15.246  9119  9265 I tflite  : Created TensorFlow Lite XNNPACK delegate for CPU.
+12-05 14:45:15.247  9119  9265 I tflite  : Replacing 44 out of 46 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for the whole graph.
+12-05 14:45:15.248  9119  9265 I native  : I0000 00:00:1796456715.248441    9265 tflite_detector_client_with_shape_cache.cc:105] Caching size: 10
+12-05 14:45:15.250  9119  9274 I native  : I0000 00:00:1796456715.250879    9274 tflite_model_pooled_runner.cc:836] Resizing interpreter pool to 4
+12-05 14:45:15.252  9119  9274 I native  : I0000 00:00:1796456715.252908    9274 mobile_langid_v2.cc:58] MobileLangID V2 initialized.
+12-05 14:45:15.253  9119  9274 I native  : I0000 00:00:1796456715.253047    9274 multi_pass_line_recognition_mutator.cc:364] Finished preloading a recognizer for "Latn"
+12-05 14:45:15.254  9119  9266 I native  : I0000 00:00:1796456715.254539    9266 multi_pass_line_recognition_mutator.cc:398] Finished preloading recognizers.
+12-05 14:45:15.254  9119  9266 I native  : I0000 00:00:1796456715.254896    9266 tflite_model_pooled_runner.cc:625] Loading mlkit-google-ocr-models/gocr/layout/line_splitting_custom_ops/model.tflite
+12-05 14:45:15.255  9119  9266 I native  : I0000 00:00:1796456715.255042    9266 tflite_model_pooled_runner.cc:836] Resizing interpreter pool to 1
+12-05 14:45:15.255  9119  9266 I native  : I0000 00:00:1796456715.255346    9266 tflite_model_pooled_runner.cc:625] Loading mlkit-google-ocr-models/gocr/layout/line_clustering_custom_ops/model.tflite
+12-05 14:45:15.255  9119  9266 I native  : I0000 00:00:1796456715.255660    9266 tflite_model_pooled_runner.cc:836] Resizing interpreter pool to 1
+12-05 14:45:15.258  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.259  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.apps.maps
+12-05 14:45:15.264  9119  9263 D PipelineManager: Start process bitmap
+12-05 14:45:15.265  9119  9263 I ple.doan24_thu7: hiddenapi: Accessing hidden field Landroid/graphics/Bitmap;->mNativePtr:J (runtime_flags=0, domain=platform, api=unsupported) from Lcom/google/android/libraries/vision/visionkit/pipeline/alt/zbc; (domain=app, TargetSdkVersion=37) using JNI: allowed
+12-05 14:45:15.265  9119  9263 I native  : I0000 00:00:1796456715.265340    9263 scheduler.cc:693] ImageMetadata: 1500x1000
+12-05 14:45:15.282  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.apps.messaging
+12-05 14:45:15.296  9119  9266 I tflite  : Replacing 44 out of 46 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for the whole graph.
+12-05 14:45:15.302  1595  1595 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-05 14:45:15.307  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.307  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.apps.messaging
+12-05 14:45:15.315  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.googlequicksearchbox
+12-05 14:45:15.325   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:45:15.329  9217  9234 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.nfc.INfc/default (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+12-05 14:45:15.330   322  9281 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:45:15.335  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.336  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.googlequicksearchbox
+12-05 14:45:15.340   322  9282 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:45:15.347  8189  8272 I Finsky  : [59] AU2: building with System Service Policy Builder for com.google.android.as.oss
+12-05 14:45:15.365  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.android.chrome
+12-05 14:45:15.380  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.381  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.android.chrome
+12-05 14:45:15.393  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.youtube
+12-05 14:45:15.396  8189  8276 W Finsky  : [60] PreloadClasses: Unable to load [androidx.compose.ui.platform.ViewCompositionStrategy$DisposeOnViewTreeLifecycleDestroyed$installFor$1, androidx.compose.ui.platform.AndroidUiDispatcher$Companion$Main$2, androidx.compose.ui.platform.AndroidCompositionLocals_androidKt$LocalConfiguration$1, androidx.compose.ui.platform.AndroidCompositionLocals_androidKt$LocalContext$1, androidx.compose.ui.platform.AndroidCompositionLocals_androidKt$LocalView$1, androidx.compose.ui.platform.DisposableSaveableStateRegistry_androidKt$DisposableSaveableStateRegistry$saveableStateRegistry$1, androidx.compose.ui.platform.DisposableSaveableStateRegistry_androidKt$DisposableSaveableStateRegistry$1, androidx.compose.ui.platform.InspectableValueKt$NoInspectorInfo$1, androidx.compose.ui.node.ComposeUiNode$Companion$SetModifier$1, androidx.compose.ui.node.ComposeUiNode$Companion$SetLayoutDirection$1, androidx.compose.ui.semantics.SemanticsProperties$ContentDescription$1, androidx.compose.ui.semantics.SemanticsPropertyKey$1, androidx.compose.ui.semantics.SemanticsProperties$PaneTitle$1, androidx.compose.ui.semantics.SemanticsProperties$InvisibleToUser$1, androidx.compose.ui.semantics.SemanticsProperties$IsPopup$1, androidx.compose.ui.semantics.SemanticsProperties$IsDialog$1, androidx.compose.ui.semantics.SemanticsProperties$Role$1, androidx.compose.ui.semantics.SemanticsProperties$TestTag$1, androidx.compose.ui.semantics.SemanticsProperties$Text$1, androidx.compose.ui.platform.ComposeView$Content$1, androidx.compose.ui.platform.CompositionLocalsKt$ProvideCommonCompositionLocals$1, androidx.compose.ui.layout.RootMeasurePolicy$measure$2, androidx.compose.ui.input.pointer.PointerInteropFilter_androidKt$pointerInteropFilter$2, androidx.compose.ui.graphics.painter.Painter$drawLambda$1, androidx.compose.ui.graphics.SimpleGraphicsLayerModifier$layerBlock$1, androidx.compose.ui.input.nestedscroll.NestedScrollDispatcher$calculateNestedScrollScope$1, androidx.compose.animation.TransitionData, androidx.compose.animation.Fade, androidx.compose.ui.layout.SubcomposeLayoutState$setRoot$1, androidx.compose.ui.layout.SubcomposeLayoutState$setMeasurePolicy$1, androidx.compose.runtime.saveable.SaveableStateRegistryImpl$registerProvider$3, androidx.compose.ui.graphics.BlockGraphicsLayerModifier$measure$1, androidx.compose.ui.text.platform.AndroidParagraphIntrinsics, androidx.compose.ui.graphics.SimpleGraphicsLayerModifier$measure$1, androidx.compose.ui.layout.SubcomposeLayoutKt$SubcomposeLayout$2, androidx.compose.ui.platform.ViewCompositionStrategy$DisposeOnDetachedFromWindowOrReleasedFromPool$installFor$1, androidx.navigation.NavControllerViewModel, androidx.navigation.NavControllerViewModel$Companion]
+12-05 14:45:15.423  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.423  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.youtube
+12-05 14:45:15.439  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.contacts
+12-05 14:45:15.462  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.462  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.contacts
+12-05 14:45:15.468  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.accessibility.switchaccess
+12-05 14:45:15.498  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.498  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.accessibility.switchaccess
+12-05 14:45:15.511  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.gm
+12-05 14:45:15.546  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.partnersetup, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.547  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.partnersetup, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.541Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 17309, new discovered version: 17309
+12-05 14:45:15.550  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.550  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.gm
+12-05 14:45:15.552  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.tts, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.552  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.tts, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.542Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 210698267, new discovered version: 210698267
+12-05 14:45:15.555  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.apps.restore, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.555  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.apps.restore, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.540Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 1167148, new discovered version: 1167148
+12-05 14:45:15.564  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.apps.photos, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.565  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.apps.photos, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.550Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 52721946, new discovered version: 52721946
+12-05 14:45:15.573  9119  9257 D TransportRuntime.SQLiteEventStore: Storing event with priority=DEFAULT, name=FIREBASE_ML_SDK for destination cct
+12-05 14:45:15.592  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.apps.accessibility.voiceaccess, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.592  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.apps.accessibility.voiceaccess, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.566Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 138417, new discovered version: 138417
+12-05 14:45:15.595  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.inputmethod.latin
+12-05 14:45:15.602  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.apps.youtube.music, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.602  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.apps.youtube.music, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.566Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 94752280, new discovered version: 94752280
+12-05 14:45:15.617  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.webview, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.617  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.webview, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.569Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 812709208, new discovered version: 812709208
+12-05 14:45:15.620  9119  9257 D TransportRuntime.JobInfoScheduler: Scheduling upload for context TransportContext(cct, DEFAULT, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) with jobId=-1649203748 in 30000ms(Backend next call timestamp 0). Attempt 1
+12-05 14:45:15.621   686  2108 D ConnectivityService: requestNetwork for uid/pid:1000/686 asUid: 10230 activeRequest: null callbackRequest: 270 [NetworkRequest [ REQUEST id=271, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|BLK
+12-05 14:45:15.623   686  1213 D ConnectivityService: NetReassign [271 : null → 101] [c 0] [a 1] [i 0]
+12-05 14:45:15.629   686  1207 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=271, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-05 14:45:15.629   686  1207 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=271, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-05 14:45:15.629   686  1207 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=271, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-05 14:45:15.629   686  1207 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=271, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-05 14:45:15.629  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.gms, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.629  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.gms, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.616Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 264633038, new discovered version: 264633038
+12-05 14:45:15.646  9119  9257 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-05 14:45:15.649  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.apps.pulse, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.649  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.apps.pulse, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.619Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 11730, new discovered version: 11730
+12-05 14:45:15.675  9119  9257 D TransportRuntime.JobInfoScheduler: Scheduling upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) with jobId=-1644223011 in 86400000ms(Backend next call timestamp 0). Attempt 1
+12-05 14:45:15.678  9119  9266 I tflite  : Replacing 44 out of 46 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for the whole graph.
+12-05 14:45:15.679  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.dialer, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.679  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.dialer, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.665Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 20264708, new discovered version: 20264708
+12-05 14:45:15.691  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.deskclock, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.691  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.deskclock, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.665Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 76133250, new discovered version: 76133250
+12-05 14:45:15.698  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.apps.safetyhub, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.698  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.apps.safetyhub, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.685Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 100918613, new discovered version: 100918613
+12-05 14:45:15.699  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.699  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.inputmethod.latin
+12-05 14:45:15.705  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.apps.maps, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.705  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.apps.maps, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.691Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 1068904937, new discovered version: 1068904937
+12-05 14:45:15.711  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.apps.messaging, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.711  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.apps.messaging, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.705Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 329292063, new discovered version: 329292063
+12-05 14:45:15.716  8189  8272 I Finsky  : [59] AU2: building with PhoneBasic for com.google.android.calendar
+12-05 14:45:15.723  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.as.oss, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.724  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.as.oss, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.706Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 152999, new discovered version: 152999
+12-05 14:45:15.727  8189  8276 I Finsky  : [60] UCtl: For package com.android.chrome, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.727  8189  8276 I Finsky  : [60] UCtl: For package com.android.chrome, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.712Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 812710708, new discovered version: 812710708
+12-05 14:45:15.750  8301  8475 I Finsky:background: [95] DSC::L: Update all listeners for download <9:RUNNING:80%[80%]> in group com.google.android.gms:fOD6PqhXRH6RkMpkd3ZH6w
+12-05 14:45:15.750  8301  8475 I Finsky:background: [95] DSC::L: Updating listener xur@29a85a3 for download
+12-05 14:45:15.750  8301  8475 I Finsky:background: [95] DSC::L: Updating listener DownloadServiceManagerListener::atpj@ee97d15 for download
+12-05 14:45:15.750  8301  8475 I Finsky:background: [95] DS: Received onProgress request_id=9
+12-05 14:45:15.750  8301  8475 I Finsky:background: [95] RM: receive resource status onProgress download_request_id=9, pkg_id=com.google.android.gms artifact_id=com.google.android.gms.apk reason=auto_update isid=fOD6PqhXRH6RkMpkd3ZH6w, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 63749610/79667130
+12-05 14:45:15.750  8301  8475 I Finsky:background: [95] DSC::L: Updating listener DownloadServiceManagerListener::vbz@8e600d2 for download
+12-05 14:45:15.751  8301  8475 I Finsky:background: [95] DS::IDC: updateWith: <9:RUNNING:80%[80%]>
+12-05 14:45:15.751  8301  8384 I Finsky:background: [60] RM: getStatus resource_request=efe29540-a8a0-4d31-82ad-966a886adf45 request_id=9 pkg_id=com.google.android.gms artifact_id=com.google.android.gms.apk isid=fOD6PqhXRH6RkMpkd3ZH6w
+12-05 14:45:15.751  8301  8384 I Finsky:background: [60] DSC: reviveDownload(9)
+12-05 14:45:15.752  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.youtube, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.752  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.youtube, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.720Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 1561317016, new discovered version: 1561317016
+12-05 14:45:15.753  8301  8376 I Finsky:background: [55] DS: reviveDownload(request_id=9)
+12-05 14:45:15.753  8301  8475 I Finsky:background: [95] DS: DS: onReviveDownload(request_id=9, files_to_download=[com.google.android.gms.apk(size:79667130)], context[group_id=com.google.android.gms:fOD6PqhXRH6RkMpkd3ZH6w], display_data[invisible=true, title=Play support libraries update], network_restrictions=ANY_NETWORK status=running, bytes_downloaded=63749610, total_bytes=79667130, retry[count=0, next_retry=n/a])
+12-05 14:45:15.754  9119  9258 W ple.doan24_thu7: Verification of void com.google.android.gms.internal.mlkit_vision_common.zzhe.configure(com.google.firebase.encoders.config.EncoderConfig) took 172.254ms (5735.71 bytecodes/s) (0B arena alloc)
+12-05 14:45:15.755  8301  8301 I Finsky:background: [2] RF: onProgress request_id=9, pkg_id=com.google.android.gms artifact_id=com.google.android.gms.apk isid=fOD6PqhXRH6RkMpkd3ZH6w artifact_bytes=63749610/79667130 pkg_bytes=116603032/138604967
+12-05 14:45:15.755  8301  8301 I Finsky:background: [2] Updated time lastBroadcast=2026-12-05T07:45:11.823Z current=2026-12-05T07:45:15.755Z
+12-05 14:45:15.758  8301  8301 I Finsky:background: [2] bytesCompleted/bytesTotal/ratio = 122687447 / 138604967 / 0.885159
+12-05 14:45:15.766  8301  8383 I Finsky:background: [59] IV2: onTaskProgress com.google.android.gms[iid:1] [isid:fOD6PqhXRH6RkMpkd3ZH6w] status:RESOURCE_FETCH_PROGRESS, size: 122687447/138604967
+12-05 14:45:15.769  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.contacts, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.769  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.contacts, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.754Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 3301655, new discovered version: 3301655
+12-05 14:45:15.769  9119  9266 I tflite  : Replacing 44 out of 46 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for the whole graph.
+12-05 14:45:15.773  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.gms, isid:fOD6PqhXRH6RkMpkd3ZH6w] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT1M25.504S, attempt=0
+12-05 14:45:15.777  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.accessibility.switchaccess, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.777  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.accessibility.switchaccess, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.755Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 827, new discovered version: 827
+12-05 14:45:15.786  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.gm, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.786  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.gm, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.757Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 66177385, new discovered version: 66177385
+12-05 14:45:15.791  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.gms, isid: fOD6PqhXRH6RkMpkd3ZH6w
+12-05 14:45:15.799  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.inputmethod.latin, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.799  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.inputmethod.latin, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.791Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 176071768, new discovered version: 176071768
+12-05 14:45:15.805  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.calendar, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.805  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.calendar, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.791Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 2018388430, new discovered version: 2018388430
+12-05 14:45:15.812  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.apps.docs, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.813  8189  8278 I Finsky  : [61] UCtl: For package com.google.android.apps.docs, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.792Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 214733669, new discovered version: 214733669
+12-05 14:45:15.817  9119  9257 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-05 14:45:15.817  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:15.817  8189  8272 I Finsky  : [59] AU2: Auto update is enabled, skipping global auto update disabled check for package com.google.android.calendar
+12-05 14:45:15.821  8189  8189 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.gms, isid:fOD6PqhXRH6RkMpkd3ZH6w] state:DOWNLOADING]
+12-05 14:45:15.824  8189  8189 I Finsky  : [2] setup::RES: shouldRecoverRestoredPackages: versionCodeSystem 85285530
+12-05 14:45:15.827  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.827  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.827  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.828  8189  8189 I Finsky  : [2] Detected restoreservicev2://recovery not needed, will not run
+12-05 14:45:15.830  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.googlequicksearchbox, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.830  8189  8279 I Finsky  : [62] UCtl: For package com.google.android.googlequicksearchbox, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.817Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 301844504, new discovered version: 301844504
+12-05 14:45:15.828  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.831  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.833  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.833  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.833  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.836  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.apps.wellbeing, first update discovery timestamp is set to 2026-12-05T07:43:50.398743Z
+12-05 14:45:15.836  8189  8276 I Finsky  : [60] UCtl: For package com.google.android.apps.wellbeing, latest version update discovery timestamp is set to: 2026-12-05T07:45:15.817Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 899797, new discovered version: 899797
+12-05 14:45:15.838  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.838  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.839  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.839  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.839  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.839  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.839  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.839  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.839  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.839  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.839  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.839  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.839  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.840  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.840  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.840  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.840  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.840  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.840  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.840  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.840  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.840  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.841  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.841  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.841  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.841  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.841  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.841  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.841  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.841  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.841  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.845  9119  9257 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-05 14:45:15.850  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.850  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.850  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.850  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.850  8189  8272 E Finsky  : [59] AU2: RequiredInteractivityState is missing.
+12-05 14:45:15.850  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.850  8189  8272 E Finsky  : [59] AU2: RequiredNetworkType is missing.
+12-05 14:45:15.850  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.850  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.850  8189  8272 E Finsky  : [59] AU2: RequiredInteractivityState is missing.
+12-05 14:45:15.850  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.850  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.850  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.850  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.850  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.850  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.850  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.851  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.851  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.859  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.859  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.859  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.859  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.860  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.860  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.860  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.860  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.860  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.860  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.860  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.860  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.860  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.860  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.860  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.860  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.860  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.860  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.860  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.860  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.860  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.860  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.866  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.870  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.870  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.875  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.875  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.875  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.875  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.875  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.876  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.876  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.876  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.877  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.877  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.877  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.877  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.877  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.877  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.877  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.877  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.877  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.877  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.877  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.877  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.877  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.877  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.877  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.877  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.877  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.877  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.877  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.877  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.878  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.878  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.878  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.878  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.878  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.878  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.878  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.878  8189  8272 E Finsky  : [59] AU2: RequiredBatteryLevel is missing.
+12-05 14:45:15.878  8189  8272 I Finsky  : [59] AU2: No Authentication Constraint, default to ANY.
+12-05 14:45:15.878  8189  8272 E Finsky  : [59] AU2: RequiredVehicleState is missing.
+12-05 14:45:15.919  8189  8272 I Finsky  : [59] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-05 14:45:16.006  9119  9266 I tflite  : Replacing 44 out of 46 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for the whole graph.
+12-05 14:45:16.049  8189  8712 I Finsky  : [118] registerListener
+12-05 14:45:16.050  8189  8712 I Finsky  : [118] DSC: queryDownloads()
+12-05 14:45:16.051  8189  8712 I Finsky  : [118] Initialized AssetModuleDownloader.
+12-05 14:45:16.051  8301  8376 I Finsky:background: [55] DS: queryDownloads()
+12-05 14:45:16.189   686  3042 W ApplicationInfo: Large ApplicationInfo parcel: size=19968 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-05 14:45:16.189   686  3042 W PackageInfo: Large parcel: size=23384 pkg=com.google.android.googlequicksearchbox uid=10156 sig=1208(1) prevAllowSquashing=false
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Preprocessor for install holdoff enabled.
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Preprocessor for backup ready constraint enabled.
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: ASL preprocessor enabled
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.apps.wellbeing, isid:7m3MzeyXSdShE1RfJYFN0Q]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.apps.restore, isid:MvLqkalgTAKxhtwvONiiBQ]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.partnersetup, isid:Yw-u7JYdTLS_ZHvtq7ywuA]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.tts, isid:3gnPU4HSSOW9X7mHVPtwAQ]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.apps.photos, isid:vbagYxo7QbOSbV6SDPQVYg]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.apps.accessibility.voiceaccess, isid:Tcdw04-iT863gJJxFF_nYw]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.apps.youtube.music, isid:wUs1lXKZRAGHPl_NiS5Meg]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.webview, isid:d738s7yOS-ujI2fS5zPmDg]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.apps.docs, isid:2mAb-3pkSFuxesePyZEvpw]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.gms, isid:UOQiaCs9TeKg2QwfYFmlIg]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.apps.pulse, isid:UiQfHv0JTdWMrG-GoOTQJQ]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.dialer, isid:Mw_mb8-kSOO3KQrY4oTL9g]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.deskclock, isid:xCAw_bLnTtuQV9SY9yRdPQ]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.apps.safetyhub, isid:FT1-AMOaROCGDiJjPUv8Wg]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.apps.maps, isid:EF2IYDzXSFS2m4bJrDpibg]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.apps.messaging, isid:zcvpsGzaSLuB_1gcSDfXvg]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.googlequicksearchbox, isid:5jhF-iN9Q_uR6tJwjdDA2g]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.as.oss, isid:aCrxViXBQMa_kQzODrZAoA]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.android.chrome, isid:fg6CGr-RTjCAv4mciZEArg]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.youtube, isid:6kdh6efTRF2G8zvOWEmYgw]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.contacts, isid:gVWf6vDGT7ymdkzHpa5kZg]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.accessibility.switchaccess, isid:OZU7OHJDSkmIeD0n6ftrgA]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.gm, isid:kX1hRqvMSLi5RbLfqufLeA]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.inputmethod.latin, isid:QERqw4fwTLOicfqhm68NgA]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ: Attempting to validate incoming request. [Package:com.google.android.calendar, isid:hGi4L0DYQM-B24Zh3Z-Krw]
+12-05 14:45:16.320  8301  8385 I Finsky:background: [61] IQ::SLP: Process requests [Package:com.google.android.apps.wellbeing, isid:7m3MzeyXSdShE1RfJYFN0Q], [Package:com.google.android.apps.restore, isid:MvLqkalgTAKxhtwvONiiBQ], [Package:com.google.android.partnersetup, isid:Yw-u7JYdTLS_ZHvtq7ywuA], [Package:com.google.android.tts, isid:3gnPU4HSSOW9X7mHVPtwAQ], [Package:com.google.android.apps.photos, isid:vbagYxo7QbOSbV6SDPQVYg], [Package:com.google.android.apps.accessibility.voiceaccess, isid:Tcdw04-iT863gJJxFF_nYw], [Package:com.google.android.apps.youtube.music, isid:wUs1lXKZRAGHPl_NiS5Meg], [Package:com.google.android.webview, isid:d738s7yOS-ujI2fS5zPmDg], [Package:com.google.android.apps.docs, isid:2mAb-3pkSFuxesePyZEvpw], [Package:com.google.android.gms, isid:UOQiaCs9TeKg2QwfYFmlIg], [Package:com.google.android.apps.pulse, isid:UiQfHv0JTdWMrG-GoOTQJQ], [Package:com.google.android.dialer, isid:Mw_mb8-kSOO3KQrY4oTL9g], [Package:com.google.android.deskclock, isid:xCAw_bLnTtuQV9SY9yRdPQ], [Package:com.google.android.apps.safetyhub, isid:FT1-AMOaROCGDiJjPUv8Wg], [Package:com.google.android.apps.maps, isid:EF2IYDzXSFS2m4bJrDpibg], [Package:com.google.android.apps.messaging, isid:zcvpsGzaSLuB_1gcSDfXvg], [Package:com.google.android.googlequicksearchbox, isid:5jhF-iN9Q_uR6tJwjdDA2g], [Package:com.google.android.as.oss, isid:aCrxViXBQMa_kQzODrZAoA], [Package:com.android.chrome, isid:fg6CGr-RTjCAv4mciZEArg], [Package:com.google.android.youtube, isid:6kdh6efTRF2G8zvOWEmYgw], [Package:com.google.android.contacts, isid:gVWf6vDGT7ymdkzHpa5kZg], [Package:com.google.android.accessibility.switchaccess, isid:OZU7OHJDSkmIeD0n6ftrgA], [Package:com.google.android.gm, isid:kX1hRqvMSLi5RbLfqufLeA], [Package:com.google.android.inputmethod.latin, isid:QERqw4fwTLOicfqhm68NgA], [Package:com.google.android.calendar, isid:hGi4L0DYQM-B24Zh3Z-Krw].
+12-05 14:45:16.325  9217  9217 E libnfc_nci: Timeout waiting for NFC AIDL service (future).
+12-05 14:45:16.325  9217  9217 I libnfc_nci: NfcAdaptation::InitializeHalDeviceContext: Failed to retrieve the NFC AIDL!
+12-05 14:45:16.325  9217  9217 E libnfc_nci: Exit current process to recover.
+12-05 14:45:16.328   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:45:16.335   322  9296 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:45:16.423  9119  9266 I tflite  : Replacing 44 out of 46 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 3 partitions for the whole graph.
+12-05 14:45:16.424  8301  8374 I Finsky:background: [53] IQ-PP-SC: Could not perform AutoArchiving due to not supported install reason.
+12-05 14:45:16.433   686  3042 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@e8dfc9b2 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-05 14:45:16.433   488   488 I Zygote  : Process 9217 exited cleanly (0)
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.apps.wellbeing, pm_package_name=com.google.android.apps.wellbeing, version=899797, priority=3, reason=auto_update, account_name=, type=0, isid=7m3MzeyXSdShE1RfJYFN0Q, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.apps.restore, pm_package_name=com.google.android.apps.restore, version=1167148, priority=3, reason=auto_update, account_name=, type=0, isid=MvLqkalgTAKxhtwvONiiBQ, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.partnersetup, pm_package_name=com.google.android.partnersetup, version=17309, priority=2, reason=auto_update, account_name=, type=0, isid=Yw-u7JYdTLS_ZHvtq7ywuA, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.tts, pm_package_name=com.google.android.tts, version=210698267, priority=3, reason=auto_update, account_name=, type=0, isid=3gnPU4HSSOW9X7mHVPtwAQ, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.apps.photos, pm_package_name=com.google.android.apps.photos, version=52721946, priority=3, reason=auto_update, account_name=, type=0, isid=vbagYxo7QbOSbV6SDPQVYg, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.apps.accessibility.voiceaccess, pm_package_name=com.google.android.apps.accessibility.voiceaccess, version=138417, priority=3, reason=auto_update, account_name=, type=0, isid=Tcdw04-iT863gJJxFF_nYw, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.apps.youtube.music, pm_package_name=com.google.android.apps.youtube.music, version=94752280, priority=3, reason=auto_update, account_name=, type=0, isid=wUs1lXKZRAGHPl_NiS5Meg, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.webview, pm_package_name=com.google.android.webview, version=812709208, priority=2, reason=auto_update, account_name=, type=0, isid=d738s7yOS-ujI2fS5zPmDg, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.apps.docs, pm_package_name=com.google.android.apps.docs, version=214733669, priority=3, reason=auto_update, account_name=, type=0, isid=2mAb-3pkSFuxesePyZEvpw, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.gms, pm_package_name=com.google.android.gms, version=264633038, priority=2, reason=auto_update, account_name=, type=0, isid=UOQiaCs9TeKg2QwfYFmlIg, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_GEARHEAD_PROJECTION_OFF, NETWORK=ANY, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125, REQ_CAR_KEY_NOT_IN_USE=true),), commitConstraints=((REQ_GEARHEAD_PROJECTION_OFF, NETWORK=ANY, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125, REQ_CAR_KEY_NOT_IN_USE=true),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.apps.pulse, pm_package_name=com.google.android.apps.pulse, version=11730, priority=2, reason=auto_update, account_name=, type=0, isid=UiQfHv0JTdWMrG-GoOTQJQ, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.dialer, pm_package_name=com.google.android.dialer, version=20264708, priority=3, reason=auto_update, account_name=, type=0, isid=Mw_mb8-kSOO3KQrY4oTL9g, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.deskclock, pm_package_name=com.google.android.deskclock, version=76133250, priority=3, reason=auto_update, account_name=, type=0, isid=xCAw_bLnTtuQV9SY9yRdPQ, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.apps.safetyhub, pm_package_name=com.google.android.apps.safetyhub, version=100918613, priority=3, reason=auto_update, account_name=, type=0, isid=FT1-AMOaROCGDiJjPUv8Wg, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.apps.maps, pm_package_name=com.google.android.apps.maps, version=1068904937, priority=3, reason=auto_update, account_name=, type=0, isid=EF2IYDzXSFS2m4bJrDpibg, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.apps.messaging, pm_package_name=com.google.android.apps.messaging, version=329292063, priority=3, reason=auto_update, account_name=, type=0, isid=zcvpsGzaSLuB_1gcSDfXvg, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.googlequicksearchbox, pm_package_name=com.google.android.googlequicksearchbox, version=301844504, priority=3, reason=auto_update, account_name=, type=0, isid=5jhF-iN9Q_uR6tJwjdDA2g, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.as.oss, pm_package_name=com.google.android.as.oss, version=152999, priority=2, reason=auto_update, account_name=, type=0, isid=aCrxViXBQMa_kQzODrZAoA, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.433  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.android.chrome, pm_package_name=com.android.chrome, version=812710708, priority=3, reason=auto_update, account_name=, type=0, isid=fg6CGr-RTjCAv4mciZEArg, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.437  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.youtube, pm_package_name=com.google.android.youtube, version=1561317016, priority=3, reason=auto_update, account_name=, type=0, isid=6kdh6efTRF2G8zvOWEmYgw, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.440  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.contacts, pm_package_name=com.google.android.contacts, version=3301655, priority=3, reason=auto_update, account_name=, type=0, isid=gVWf6vDGT7ymdkzHpa5kZg, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.440  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.accessibility.switchaccess, pm_package_name=com.google.android.accessibility.switchaccess, version=827, priority=3, reason=auto_update, account_name=, type=0, isid=OZU7OHJDSkmIeD0n6ftrgA, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.440  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.gm, pm_package_name=com.google.android.gm, version=66177385, priority=3, reason=auto_update, account_name=, type=0, isid=kX1hRqvMSLi5RbLfqufLeA, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.440  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.inputmethod.latin, pm_package_name=com.google.android.inputmethod.latin, version=176071768, priority=3, reason=auto_update, account_name=, type=0, isid=QERqw4fwTLOicfqhm68NgA, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.440  8301  8374 I Finsky:background: [53] IQ: Scheduling install request package_name=com.google.android.calendar, pm_package_name=com.google.android.calendar, version=2018388430, priority=3, reason=auto_update, account_name=, type=0, isid=hGi4L0DYQM-B24Zh3Z-Krw, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),(REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z]),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-05 14:45:16.441  8301  8374 I Finsky:background: [53] IQ::UOR: Owner package name: com.android.vending
+12-05 14:45:16.448   488   488 D Zygote  : Forked child process 9300
+12-05 14:45:16.466   686   719 I libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1027/pid_9217
+12-05 14:45:16.466  9300  9300 I libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1027/pid_9300
+12-05 14:45:16.487  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.android.chrome. Status Code: 8304
+12-05 14:45:16.487  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.android.chrome statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.488  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.android.chrome, isid:fg6CGr-RTjCAv4mciZEArg] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.497  9300  9300 I Zygote  : Process 9300 created for com.google.android.nfc
+12-05 14:45:16.498  9300  9300 I gle.android.nfc: Using generational CollectorTypeCMC GC.
+12-05 14:45:16.498  9300  9300 W gle.android.nfc: Unexpected CPU variant for x86: x86_64.
+12-05 14:45:16.498  9300  9300 W gle.android.nfc: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-05 14:45:16.506  9300  9300 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-05 14:45:16.526  9300  9300 D CompatChangeReporter: Compat change id reported: 333566037; UID 1027; state: ENABLED
+12-05 14:45:16.533  9300  9300 D nativeloader: Configuring clns-shared-9 for other apk /apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7/NfcNciApexGoogle.apk. target_sdk_version=37, uses_libraries=, library_path=/apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user_de/0/com.google.android.nfc:/apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7:/system/lib64:/system_ext/lib64
+12-05 14:45:16.538  9300  9300 D nativeloader: InitApexLibraries:
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_appsearch: libappsearchservice.so:libicing_anywhere.so
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_art: libartservice.so
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_bt: libbluetooth_jni.so
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_conscrypt: libjavacrypto.so
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_extservices: libtflite_support_classifiers_native.so
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_mediaprovider: libpdfclient.so
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_nfcservices: libnfc_nci_jni.so:libnfc_rust_jni.so
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_npumanager: libnpumanager_service_jni.so
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_ondevicepersonalization: libfcp_cpp_dep_jni.so:libfcp_hpke_jni.so
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_os_statsd: libstats_jni.so
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_profiling: libanomaly_detector_service_jni.so
+12-05 14:45:16.538  9300  9300 D nativeloader:   com_android_tethering: libandroid_net_connectivity_com_android_net_module_util_jni.so:libandroid_net_connectivity_com_android_net_module_util_jni_CommonConnectivityJni.so:libcrypto_httpengine.so:libframework-connectivity-jni.so:libframework-connectivity-tiramisu-jni.so:libhttpengine.so:libservice-connectivity.so:libservice
+12-05 14:45:16.548  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.accessibility.switchaccess. Status Code: 8304
+12-05 14:45:16.549  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.accessibility.switchaccess statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.549  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.accessibility.switchaccess, isid:OZU7OHJDSkmIeD0n6ftrgA] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.555  9300  9300 V GraphicsEnvironment: Currently set values for:
+12-05 14:45:16.555  9300  9300 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-05 14:45:16.555  9300  9300 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-05 14:45:16.555  9300  9300 V GraphicsEnvironment: com.google.android.nfc is not listed in per-application setting
+12-05 14:45:16.555  9300  9300 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-05 14:45:16.559  9300  9300 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-05 14:45:16.563  9300  9300 D CompatChangeReporter: Compat change id reported: 407952621; UID 1027; state: ENABLED
+12-05 14:45:16.563  9300  9300 D CompatChangeReporter: Compat change id reported: 419020719; UID 1027; state: ENABLED
+12-05 14:45:16.577   686   859 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@b539c2b1 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-05 14:45:16.590  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.apps.accessibility.voiceaccess. Status Code: 8304
+12-05 14:45:16.590  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.apps.accessibility.voiceaccess statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.591  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.apps.accessibility.voiceaccess, isid:Tcdw04-iT863gJJxFF_nYw] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.594   488   488 D Zygote  : Forked child process 9311
+12-05 14:45:16.600  9311  9311 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10148/pid_9311
+12-05 14:45:16.614  9311  9311 I Zygote  : Process 9311 created for com.google.android.settings.intelligence
+12-05 14:45:16.615  9311  9311 I gs.intelligence: Using generational CollectorTypeCMC GC.
+12-05 14:45:16.615  9311  9311 W gs.intelligence: Unexpected CPU variant for x86: x86_64.
+12-05 14:45:16.615  9311  9311 W gs.intelligence: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-05 14:45:16.628  9311  9311 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-05 14:45:16.628  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.apps.docs. Status Code: 8304
+12-05 14:45:16.628  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.apps.docs statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.629  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.apps.docs, isid:2mAb-3pkSFuxesePyZEvpw] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.630  9300  9300 I RegisteredComponentCache: generateComponentsList: New Components => 
+12-05 14:45:16.631  9300  9300 I RegisteredComponentCache: ComponentInfo: ResolveInfo{b01c642 com.google.android.tag/com.android.apps.tag.TagViewer m=0x108000 userHandle=UserHandle{0}}, techs: android.nfc.tech.Ndef, 
+12-05 14:45:16.631  9300  9300 I RegisteredComponentCache: generateComponentsList: Removed Components => 
+12-05 14:45:16.632  9300  9319 D CompatChangeReporter: Compat change id reported: 458413887; UID 1027; state: ENABLED
+12-05 14:45:16.660  9300  9323 I NfcEventLog: readListFromLogFile: No NFC events found in log file
+12-05 14:45:16.661  9311  9311 D CompatChangeReporter: Compat change id reported: 333566037; UID 10148; state: ENABLED
+12-05 14:45:16.667  9311  9311 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-05 14:45:16.668  9311  9311 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-05 14:45:16.671  9311  9311 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcamera_metadata.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libnpumanager.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so:libwrapfd.so
+12-05 14:45:16.671  9311  9311 D nativeloader: Configuring product-clns-9 for unbundled product apk /product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk. target_sdk_version=37, uses_libraries=, library_path=/product/priv-app/SettingsIntelligenceGooglePrebuilt/lib/x86_64:/product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.settings.intelligence:/product/lib64:/system/product/lib64
+12-05 14:45:16.672  9311  9311 D nativeloader: InitVndkspLibrariesProduct: VNDK is deprecated with product
+12-05 14:45:16.681  9300  9300 I NfcService: Starting NFC service
+12-05 14:45:16.681  9300  9300 I NativeNfcManager: Loading C NFC Support
+12-05 14:45:16.687  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.apps.maps. Status Code: 8304
+12-05 14:45:16.687  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.apps.maps statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.689  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.apps.maps, isid:EF2IYDzXSFS2m4bJrDpibg] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.695  9311  9311 V GraphicsEnvironment: Currently set values for:
+12-05 14:45:16.695  9311  9311 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-05 14:45:16.695  9311  9311 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-05 14:45:16.695  9311  9311 V GraphicsEnvironment: com.google.android.settings.intelligence is not listed in per-application setting
+12-05 14:45:16.695  9311  9311 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-05 14:45:16.698  9311  9311 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-05 14:45:16.699  9300  9300 D nativeloader: Load libnfc_nci_jni.so using class loader ns clns-shared-9 (caller=/apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7/NfcNciApexGoogle.apk): ok
+12-05 14:45:16.699  9300  9300 I libnfc_nci: JNI_OnLoad: NFC Service: loading nci JNI
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - Parsing file '/etc/libnfc-nci.conf'
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [NFC_DEBUG_ENABLED] = 0
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [NFA_STORAGE] = "/data/nfc"
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [PRESERVE_STORAGE] = 0x01
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [POLLING_TECH_MASK] = 0x0F
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [UICC_LISTEN_TECH_MASK] = 0x07
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [NFA_MAX_EE_SUPPORTED] = 0x02
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [AID_FOR_EMPTY_SELECT] = {08:A0:00:00:01:51:00:00:00}
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [AID_MATCHING_MODE] = 0x01
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [NCI_RESET_TYPE] = 0x00
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [PRESENCE_CHECK_RETRY_COUNT] = 0
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [EUICC_MEP_MODE] = 0x03
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [NFCEE_EVENT_RF_DISCOVERY_OPTION] = 0x00
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [OPTIMIZE_ROUTING_TABLE_UPDATE] = 0x00
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [NFA_EE_ROUTE_DEBOUNCE_TIMER] = 0x01
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [KOVIO_PRESENCE_CHECK_TYPE] = 0x00
+12-05 14:45:16.699  9300  9300 I libnfc_nci: ConfigFile - [RECOVERY_OPTION] = 1
+12-05 14:45:16.699  9300  9300 I libnfc_nci: NfcAdaptation:440
+12-05 14:45:16.699  9300  9300 I libnfc_nci: NfcAdaptation::InitializeHalDeviceContext: INfc::getService()
+12-05 14:45:16.701  9311  9311 D CompatChangeReporter: Compat change id reported: 407952621; UID 10148; state: ENABLED
+12-05 14:45:16.701  9311  9311 D CompatChangeReporter: Compat change id reported: 419020719; UID 10148; state: ENABLED
+12-05 14:45:16.703   323   323 I hwservicemanager: getTransport: Cannot find entry android.hardware.nfc@1.2::INfc/default in either framework or device VINTF manifest.
+12-05 14:45:16.710   323   323 I hwservicemanager: getTransport: Cannot find entry android.hardware.nfc@1.1::INfc/default in either framework or device VINTF manifest.
+12-05 14:45:16.716   323   323 I hwservicemanager: getTransport: Cannot find entry android.hardware.nfc@1.0::INfc/default in either framework or device VINTF manifest.
+12-05 14:45:16.722   322  9326 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:45:16.723  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.apps.messaging. Status Code: 8304
+12-05 14:45:16.723  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.apps.messaging statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.723  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.apps.messaging, isid:zcvpsGzaSLuB_1gcSDfXvg] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.725  9311  9327 D CompatChangeReporter: Compat change id reported: 458413887; UID 10148; state: ENABLED
+12-05 14:45:16.732  9311  9311 D CompatChangeReporter: Compat change id reported: 418924588; UID 10148; state: ENABLED
+12-05 14:45:16.735  9311  9311 W BatterySettingsContentProvider: create content provider from null
+12-05 14:45:16.739  9311  9311 W PrimesLoggerHolder: Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
+12-05 14:45:16.746  9311  9311 W JobInfo : Job 'com.google.android.settings.intelligence/.modules.routines.impl.worker.RoutinesJobIntentService#1728' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:45:16.750   686  1821 W JobInfo : Job 'com.google.android.settings.intelligence/.modules.routines.impl.worker.RoutinesJobIntentService#1728' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:45:16.758  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.apps.photos. Status Code: 8304
+12-05 14:45:16.759  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.apps.photos statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.759  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.apps.photos, isid:vbagYxo7QbOSbV6SDPQVYg] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.767  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.apps.pulse. Status Code: 8304
+12-05 14:45:16.767  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.apps.pulse statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.768  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.apps.pulse, isid:UiQfHv0JTdWMrG-GoOTQJQ] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125)], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125)]
+12-05 14:45:16.779  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.apps.restore. Status Code: 8304
+12-05 14:45:16.780  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.apps.restore statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.780  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.apps.restore, isid:MvLqkalgTAKxhtwvONiiBQ] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.782   686   703 W JobInfo : Job 'com.google.android.settings.intelligence/.modules.routines.impl.worker.RoutinesJobIntentService#1728' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:45:16.783   686   703 W JobInfo : Job 'com.google.android.settings.intelligence/.modules.routines.impl.worker.RoutinesJobIntentService#1728' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:45:16.803  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.apps.safetyhub. Status Code: 8304
+12-05 14:45:16.804  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.apps.safetyhub statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.805  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.apps.safetyhub, isid:FT1-AMOaROCGDiJjPUv8Wg] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.818  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.apps.wellbeing. Status Code: 8304
+12-05 14:45:16.819  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.apps.wellbeing statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.819  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.apps.wellbeing, isid:7m3MzeyXSdShE1RfJYFN0Q] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.832  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.apps.youtube.music. Status Code: 8304
+12-05 14:45:16.833  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.apps.youtube.music statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.833  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.apps.youtube.music, isid:wUs1lXKZRAGHPl_NiS5Meg] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.834  9311  9336 W ChargingPolicyUpdateWorker: doWork: chargeLimitEnabled = false
+12-05 14:45:16.837  1335  1335 I HealthService: HealthService bound
+12-05 14:45:16.849  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.as.oss. Status Code: 8304
+12-05 14:45:16.849  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.as.oss statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.849  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.as.oss, isid:aCrxViXBQMa_kQzODrZAoA] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125)], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125)]
+12-05 14:45:16.864  9311  9328 W JobInfo : Requested important-while-foreground flag for job23 is ignored and takes no effect
+12-05 14:45:16.864  9311  9327 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.home.wifipresence.service.START
+12-05 14:45:16.868  9311  9327 W GmsClient: unable to connect to service: com.google.android.gms.home.wifipresence.service.START on com.google.android.gms
+12-05 14:45:16.873  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.calendar. Status Code: 8304
+12-05 14:45:16.874  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.calendar statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.874  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.calendar, isid:hGi4L0DYQM-B24Zh3Z-Krw] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.877  9311  9327 W GoogleApiManager: Not showing notification since connectionResult is not user-facing: gnr{statusCode=API_UNAVAILABLE, resolution=null, message=null, clientMethodKey=null}
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: setWifiFences failed
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: goz: 17: API: WifiPresenceClient.API is not available on this device. Connection failed with: gnr{statusCode=API_UNAVAILABLE, resolution=null, message=null, clientMethodKey=null}
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at gbv.g(PG:15)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at oao.a(PG:5)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at gqa.f(PG:5)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at gqs.t(PG:48)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at gqs.f(PG:10)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at gqs.j(PG:164)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at gqs.i(PG:2)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at gqq.run(PG:905)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at android.os.Handler.handleCallback(Handler.java:1080)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at android.os.Handler.dispatchMessage(Handler.java:126)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at android.os.Looper.loopOnce(Looper.java:285)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at android.os.Looper.loop(Looper.java:390)
+12-05 14:45:16.878  9311  9327 E rules.WifiPresence: 	at android.os.HandlerThread.run(HandlerThread.java:143)
+12-05 14:45:16.887  9311  9328 W JobInfo : Requested important-while-foreground flag for job24 is ignored and takes no effect
+12-05 14:45:16.897  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.contacts. Status Code: 8304
+12-05 14:45:16.897  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.contacts statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.897  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.contacts, isid:gVWf6vDGT7ymdkzHpa5kZg] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.905  9311  9328 W JobInfo : Requested important-while-foreground flag for job25 is ignored and takes no effect
+12-05 14:45:16.910  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.deskclock. Status Code: 8304
+12-05 14:45:16.910  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.deskclock statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.910  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.deskclock, isid:xCAw_bLnTtuQV9SY9yRdPQ] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.916  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.dialer. Status Code: 8304
+12-05 14:45:16.916  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.dialer statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.917  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.dialer, isid:Mw_mb8-kSOO3KQrY4oTL9g] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.920  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.gm. Status Code: 8304
+12-05 14:45:16.920  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.gm statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.920  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.gm, isid:kX1hRqvMSLi5RbLfqufLeA] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.922  8301  8408 W Finsky:background: [70] IQ: Ignoring request: [Package:com.google.android.gms, isid:fOD6PqhXRH6RkMpkd3ZH6w] state:DOWNLOADING. existingState=1, existingReason=auto_update, oldConstraints=[(REQ_GEARHEAD_PROJECTION_OFF, NETWORK=ANY, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125, REQ_CAR_KEY_NOT_IN_USE=true)], newConstraints=[(REQ_GEARHEAD_PROJECTION_OFF, NETWORK=ANY, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125, REQ_CAR_KEY_NOT_IN_USE=true)]
+12-05 14:45:16.927  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.googlequicksearchbox. Status Code: 8304
+12-05 14:45:16.927  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.googlequicksearchbox statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.927  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.googlequicksearchbox, isid:5jhF-iN9Q_uR6tJwjdDA2g] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.937  9311  9328 W JobInfo : Requested important-while-foreground flag for job26 is ignored and takes no effect
+12-05 14:45:16.968  9311  9328 W JobInfo : Requested important-while-foreground flag for job27 is ignored and takes no effect
+12-05 14:45:16.971  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.inputmethod.latin. Status Code: 8304
+12-05 14:45:16.971  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.inputmethod.latin statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.971  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.inputmethod.latin, isid:QERqw4fwTLOicfqhm68NgA] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:16.979  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.partnersetup. Status Code: 8304
+12-05 14:45:16.979  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.partnersetup statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.979  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.partnersetup, isid:Yw-u7JYdTLS_ZHvtq7ywuA] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125)], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125)]
+12-05 14:45:16.988  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.tts. Status Code: 8304
+12-05 14:45:16.988  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.tts statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:16.988  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.tts, isid:3gnPU4HSSOW9X7mHVPtwAQ] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:17.025  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.webview. Status Code: 8304
+12-05 14:45:17.025  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.webview statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:17.025  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.webview, isid:d738s7yOS-ujI2fS5zPmDg] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125)], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=125)]
+12-05 14:45:17.076  8301  8408 I Finsky:background: [70] IQ: CRV2: PreferIncoming: Package: com.google.android.youtube. Status Code: 8304
+12-05 14:45:17.084  8301  8408 I Finsky:background: [70] IQ: CRV2: Updated request for remote install fields. package=com.google.android.youtube statusCode=8308 originalModifiedRequestIsNull=false existingShouldNotifyRemoteInstall=false incomingShouldNotifyRemoteInstall=false
+12-05 14:45:17.084  8301  8408 W Finsky:background: [70] IQ: Resolved conflict: [Package:com.google.android.youtube, isid:6kdh6efTRF2G8zvOWEmYgw] state:SCHEDULED. oldConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])], newConstraints=[(REQ_CHARGING, REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY), (REQ_DEVICE_IDLE, REQ_GEARHEAD_PROJECTION_OFF, MIN_BATTERY=20, SHOULD_APPLY_BUDGET=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, TIME=[2026-12-05T18:00:00Z-2026-12-05T21:00:00Z])]
+12-05 14:45:17.084  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.youtube, isid:6kdh6efTRF2G8zvOWEmYgw] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT1.694S, attempt=0
+12-05 14:45:17.104  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.youtube, isid: 6kdh6efTRF2G8zvOWEmYgw
+12-05 14:45:17.109  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.googlequicksearchbox, isid:5jhF-iN9Q_uR6tJwjdDA2g] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT1.795S, attempt=0
+12-05 14:45:17.124  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.googlequicksearchbox, isid: 5jhF-iN9Q_uR6tJwjdDA2g
+12-05 14:45:17.131  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.apps.messaging, isid:zcvpsGzaSLuB_1gcSDfXvg] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT1.853S, attempt=0
+12-05 14:45:17.147  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.messaging, isid: zcvpsGzaSLuB_1gcSDfXvg
+12-05 14:45:17.150  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.apps.safetyhub, isid:FT1-AMOaROCGDiJjPUv8Wg] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT1.986S, attempt=0
+12-05 14:45:17.166  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.safetyhub, isid: FT1-AMOaROCGDiJjPUv8Wg
+12-05 14:45:17.169  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.apps.accessibility.voiceaccess, isid:Tcdw04-iT863gJJxFF_nYw] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.295S, attempt=0
+12-05 14:45:17.183  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.accessibility.voiceaccess, isid: Tcdw04-iT863gJJxFF_nYw
+12-05 14:45:17.184  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.deskclock, isid:xCAw_bLnTtuQV9SY9yRdPQ] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.042S, attempt=0
+12-05 14:45:17.205  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.deskclock, isid: xCAw_bLnTtuQV9SY9yRdPQ
+12-05 14:45:17.210  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.gm, isid:kX1hRqvMSLi5RbLfqufLeA] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT1.701S, attempt=0
+12-05 14:45:17.225  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.gm, isid: kX1hRqvMSLi5RbLfqufLeA
+12-05 14:45:17.228  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.as.oss, isid:aCrxViXBQMa_kQzODrZAoA] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT1.883S, attempt=0
+12-05 14:45:17.237  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.as.oss, isid: aCrxViXBQMa_kQzODrZAoA
+12-05 14:45:17.238  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.apps.wellbeing, isid:7m3MzeyXSdShE1RfJYFN0Q] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.633S, attempt=0
+12-05 14:45:17.247  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.wellbeing, isid: 7m3MzeyXSdShE1RfJYFN0Q
+12-05 14:45:17.248  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.dialer, isid:Mw_mb8-kSOO3KQrY4oTL9g] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.156S, attempt=0
+12-05 14:45:17.257  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.dialer, isid: Mw_mb8-kSOO3KQrY4oTL9g
+12-05 14:45:17.260  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.apps.docs, isid:2mAb-3pkSFuxesePyZEvpw] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.266S, attempt=0
+12-05 14:45:17.268  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.docs, isid: 2mAb-3pkSFuxesePyZEvpw
+12-05 14:45:17.273  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.apps.maps, isid:EF2IYDzXSFS2m4bJrDpibg] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.084S, attempt=0
+12-05 14:45:17.282  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.maps, isid: EF2IYDzXSFS2m4bJrDpibg
+12-05 14:45:17.282  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.webview, isid:d738s7yOS-ujI2fS5zPmDg] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.306S, attempt=0
+12-05 14:45:17.290  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.webview, isid: d738s7yOS-ujI2fS5zPmDg
+12-05 14:45:17.293  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.contacts, isid:gVWf6vDGT7ymdkzHpa5kZg] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT1.858S, attempt=0
+12-05 14:45:17.301  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.contacts, isid: gVWf6vDGT7ymdkzHpa5kZg
+12-05 14:45:17.302  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.android.chrome, isid:fg6CGr-RTjCAv4mciZEArg] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT1.943S, attempt=0
+12-05 14:45:17.312  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.android.chrome, isid: fg6CGr-RTjCAv4mciZEArg
+12-05 14:45:17.313  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.tts, isid:3gnPU4HSSOW9X7mHVPtwAQ] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.507S, attempt=0
+12-05 14:45:17.322  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.tts, isid: 3gnPU4HSSOW9X7mHVPtwAQ
+12-05 14:45:17.326  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.partnersetup, isid:Yw-u7JYdTLS_ZHvtq7ywuA] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.545S, attempt=0
+12-05 14:45:17.332   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:45:17.337  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.partnersetup, isid: Yw-u7JYdTLS_ZHvtq7ywuA
+12-05 14:45:17.342  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.apps.photos, isid:vbagYxo7QbOSbV6SDPQVYg] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.496S, attempt=0
+12-05 14:45:17.343   322  9344 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:45:17.352  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.photos, isid: vbagYxo7QbOSbV6SDPQVYg
+12-05 14:45:17.352  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.calendar, isid:hGi4L0DYQM-B24Zh3Z-Krw] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT1.64S, attempt=0
+12-05 14:45:17.368  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.calendar, isid: hGi4L0DYQM-B24Zh3Z-Krw
+12-05 14:45:17.370  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.accessibility.switchaccess, isid:OZU7OHJDSkmIeD0n6ftrgA] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT1.903S, attempt=0
+12-05 14:45:17.379  1706  1715 W .gms.persistent: Suspending all threads took: 24.887ms
+12-05 14:45:17.380  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.accessibility.switchaccess, isid: OZU7OHJDSkmIeD0n6ftrgA
+12-05 14:45:17.381  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.apps.pulse, isid:UiQfHv0JTdWMrG-GoOTQJQ] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.306S, attempt=0
+12-05 14:45:17.394  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.pulse, isid: UiQfHv0JTdWMrG-GoOTQJQ
+12-05 14:45:17.398  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.apps.youtube.music, isid:wUs1lXKZRAGHPl_NiS5Meg] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.493S, attempt=0
+12-05 14:45:17.409  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.youtube.music, isid: wUs1lXKZRAGHPl_NiS5Meg
+12-05 14:45:17.415  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.inputmethod.latin, isid:QERqw4fwTLOicfqhm68NgA] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT1.826S, attempt=0
+12-05 14:45:17.428  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.inputmethod.latin, isid: QERqw4fwTLOicfqhm68NgA
+12-05 14:45:17.431  8301  8408 I Finsky:background: [70] IQ: Notifying installation update. [Package:com.google.android.apps.restore, isid:MvLqkalgTAKxhtwvONiiBQ] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=auto_update, tsc=PT2.716S, attempt=0
+12-05 14:45:17.444  8301  8301 I Finsky:background: [2] PIM: Ignore install package event for: com.google.android.apps.restore, isid: MvLqkalgTAKxhtwvONiiBQ
+12-05 14:45:17.451  8301  8378 I Finsky:background: [56] IQ: start evaluating install requests.
+12-05 14:45:17.468  8301  8378 I Finsky:background: [56] IQ: There are 0 installs pending for job 10: []
+12-05 14:45:17.468  8301  8378 I Finsky:background: [56] IQ: No matching installs to run for jobs: [10]
+12-05 14:45:17.478  9119  9263 D PipelineManager: OCR process succeeded via visionkit pipeline.
+12-05 14:45:17.480  8301  8378 I Finsky:background: [56] IQ: 0 scheduled install statuses found to proceed. 
+12-05 14:45:17.507  9119  9257 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-05 14:45:17.514  9119  9257 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-05 14:45:17.541  9119  9347 D ProfileInstaller: Installing profile for com.example.doan24_thu7
+12-05 14:45:17.552  9182  9348 W d.process.acore: Could not open the profile file: /data/misc/profiles/ref/com.android.providers.blockednumber/primary.prof: No such file or directory
+12-05 14:45:17.556  9119  9257 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-05 14:45:17.566  9119  9257 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-05 14:45:17.597  9119  9176 I TestRunner: finished: realMlKitReadsImageAndExtractsDebt(com.example.doan24_thu7.AiDeviceTest)

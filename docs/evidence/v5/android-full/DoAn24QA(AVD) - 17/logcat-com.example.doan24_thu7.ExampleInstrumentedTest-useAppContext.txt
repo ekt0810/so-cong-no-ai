@@ -1,0 +1,2 @@
+12-05 14:46:16.229  9119  9176 I TestRunner: started: useAppContext(com.example.doan24_thu7.ExampleInstrumentedTest)
+12-05 14:46:16.236  9119  9176 I TestRunner: finished: useAppContext(com.example.doan24_thu7.ExampleInstrumentedTest)

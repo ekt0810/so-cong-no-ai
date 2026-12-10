@@ -14,6 +14,9 @@ object DemoData {
             Customer("KH-021", "Lê Hoàng Nam", "0987654321", "210 Cộng Hòa, Tân Bình",20_000_000,true),
             Customer("KH-005", "Phạm Minh Tuấn", "0932118900", "19 Võ Văn Ngân, Thủ Đức",30_000_000,true)
         )
+        val assignedCustomers = customers.mapIndexed { i,c -> c.copy(
+            assignedTo=listOf("admin1@gmail.com","admin2@gmail.com","nv1@gmail.com","nv2@gmail.com","")[i],
+            company="Công ty demo ${i+1}", companyAddress=c.address, note="Hồ sơ minh họa, không phải thông tin công ty thật.") }
         val orders = mutableListOf<Order>()
         val payments = mutableListOf<PaymentRecord>()
         val delays = listOf(listOf(12,18,25,8,15,5), listOf(0,0,3,0,0,1), listOf(0,8,0,6), listOf(0,0,0,0,0,0), listOf(0,0,0,0,0,0,0,0))
@@ -36,6 +39,6 @@ object DemoData {
                 payments += PaymentRecord("PAY-$id",id,paid,DebtDates.display(today.minusDays(15)),"Trả trước minh họa","demo")
             }
         }
-        return DebtSnapshot(customers,orders,payments,demo=true)
+        return DebtSnapshot(assignedCustomers,orders.map { it.copy(createdOn=DebtDates.display(DebtDates.parse(it.dueDate)!!.minusDays(20))) },payments,demo=true)
     }
 }

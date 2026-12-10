@@ -1,5 +1,7 @@
 # Hướng dẫn tích hợp với các phần còn lại
 
+**Cập nhật v5:** Snapshot version 2 (đọc được v1), payload AI version 2 có `tasks`, `taskUser`, `online`, `ledOn`, `buzzerOn`. Mô phỏng OLED/giờ yên lặng nằm trong `DeviceEngine.kt` và `DeviceDisplayPanel.kt`. Phần bên dưới là thiết kế nền tảng v4.1; các ví dụ payload v1 được giữ để tham khảo. Quy trình hiện tại: [Nâng cấp v5](NANG_CAP_V5.md).
+
 ## Android
 
 Dùng nguyên dự án trong gói bàn giao. MainActivity.kt vẫn giữ các màn hình cơ bản và hệ màu cũ; model, ViewModel và màn hình AI đã tách file. Không chép lại nguyên MainActivity.kt từ tài liệu Word vì sẽ ghi đè luồng AI mới và tạo trùng class.
@@ -31,8 +33,6 @@ Schema snapshot ở `data/SnapshotCodec`, version 1. Nhật ký giữ tối đa 
 
 ## IoT
 
-Từ 4.2, đồng bộ cảnh báo theo hạn đơn tới mạch dùng [CounterDesk](../firmware/CounterDesk/README.md). Mục bên dưới mô tả riêng đường xuất JSON dự báo AI của bản 4.1.
-
 Lấy `vm.earlyWarningPayload()` ở thời điểm cần đồng bộ. Ví dụ cấu trúc, số liệu chỉ để mô tả:
 
 ```json
@@ -58,7 +58,7 @@ Lấy `vm.earlyWarningPayload()` ở thời điểm cần đồng bộ. Ví dụ
 
 Các trường score/probability trong ví dụ trên không phải số cố định của ứng dụng. Payload thật được tính từ state khi bấm xuất. Chỉ đưa khách bật IoT, còn nợ và có rủi ro cao hoặc đang quá hạn. LED RED khi đang quá hạn; YELLOW khi cảnh báo sớm do dự báo cao. Nợ bằng 0 bị loại khỏi payload.
 
-Nhóm IoT chịu trách nhiệm chọn Firebase/MQTT/HTTP, xác thực thiết bị, gửi/nhận ACK, retry, đồng bộ nhiều khoản nợ, tín hiệu tắt và cập nhật OLED/buzzer. Riêng luồng JSON này không gọi thiết bị thật; nút tạo cảnh báo chỉ thêm mô tả vào hàng đợi mô phỏng. Không coi thao tác đó là xác nhận mạch đã nhận. Nên dùng payload trạng thái đầy đủ kèm revision/TTL để mạch tự loại cảnh báo cũ và lấy snapshot mới sau tất toán.
+Nhóm IoT chịu trách nhiệm chọn Firebase/MQTT/HTTP, xác thực thiết bị, gửi/nhận ACK, retry, đồng bộ nhiều khoản nợ, tín hiệu tắt và cập nhật OLED/buzzer. App hiện không gọi thiết bị thật; nút tạo cảnh báo chỉ thêm mô tả vào hàng đợi mô phỏng. Không coi thao tác đó là xác nhận mạch đã nhận. Nên dùng payload trạng thái đầy đủ kèm revision/TTL để mạch tự loại cảnh báo cũ và lấy snapshot mới sau tất toán.
 
 `simulation` chỉ đổi sau khi nhóm thực sự triển khai và kiểm thử transport. Không dùng xác suất thử nghiệm làm căn cứ duy nhất kích còi; chính sách cảnh báo cần nhóm thống nhất. Quy tắc đến hạn, quiet hours, snooze và nút nhấn vật lý thuộc phần IoT.
 

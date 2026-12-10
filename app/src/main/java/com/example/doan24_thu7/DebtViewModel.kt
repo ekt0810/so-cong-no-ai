@@ -10,6 +10,7 @@ import android.content.Context
 import android.net.Uri
 import com.example.doan24_thu7.ai.*
 import com.example.doan24_thu7.data.*
+import com.example.doan24_thu7.catalog.*
 import java.time.LocalDate
 import java.time.Instant
 import java.util.UUID
@@ -19,7 +20,7 @@ import org.json.JSONObject
 
 class DebtViewModel(private val repository: DebtRepository? = null,
                     private val clock: () -> LocalDate = DebtDates::today) : ViewModel() {
-    private val accounts = listOf(
+    val accounts = listOf(
         Account("admin1@gmail.com","190305","Quản lý 1",Role.ADMIN),
         Account("admin2@gmail.com","190305","Quản lý 2",Role.ADMIN),
         Account("nv1@gmail.com","190305","Nhân viên 1",Role.STAFF),
@@ -32,11 +33,6 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     var currentUser by mutableStateOf<Account?>(null); private set
     val isLoggedIn get() = currentUser != null
     val isAdmin get() = currentUser?.role == Role.ADMIN
-    var orderFilter by mutableIntStateOf(0)
-    fun openOrders(filter: Int) {
-        orderFilter = filter
-        open(Screen.ORDERS)
-    }
     var loginEmail by mutableStateOf("")
     var loginPassword by mutableStateOf("")
     var loginError by mutableStateOf<String?>(null)
@@ -44,6 +40,27 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     val customers = mutableStateListOf<Customer>()
     val orders = mutableStateListOf<Order>()
     val payments = mutableStateListOf<PaymentRecord>()
+    val products = mutableStateListOf<Product>()
+    var sessionId by mutableLongStateOf(0L); private set
+    var pendingDeleteCustomer by mutableStateOf<String?>(null)
+    var pendingDeleteOrder by mutableStateOf<String?>(null)
+    suspend fun saveProduct(product:Product):Boolean {
+        if(!isAdmin) { toast("Chỉ quản lý được sửa danh mục");return false }
+        product.validationError()?.let { toast(it);return false }
+        if(products.any { it.id!=product.id && it.sku.equals(product.sku,true) }) { toast("SKU đã tồn tại");return false }
+        val list=if(products.any { it.id==product.id }) products.map { if(it.id==product.id) product else it } else products+product
+        if(list.size>5000) { toast("Danh mục tối đa 5.000 mặt hàng");return false }
+        val ok=commit(snapshot().copy(products=list),"SAVE_PRODUCT","${product.sku}: ${product.name}; ${product.unitPrice}")
+        if(ok) toast("Đã lưu mặt hàng ${product.sku}")
+        return ok
+    }
+    fun addProductToOrder(product:Product) {
+        if(!isLoggedIn || !product.active || products.none { it==product }) { toast("Danh mục đã thay đổi, chọn lại mặt hàng");return }
+        val rows=formItems.filterNot { it.name.isBlank() && it.unitPrice.isBlank() }
+        if(rows.size>=50) { toast("Mỗi đơn tối đa 50 mặt hàng");return }
+        formItems.clear();formItems.addAll(rows);formItems.add(DraftLine(product.name,"1",product.unitPrice.toString()));orderReviewed=false
+        toast("Đã thêm ${product.name}; kiểm tra số lượng trước khi lưu")
+    }
     val audit = mutableStateListOf<AuditEntry>()
     var bank by mutableStateOf(BankSettings()); private set
     var demoData by mutableStateOf(false); private set
@@ -51,16 +68,35 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     var device by mutableStateOf(DeviceState(pending = emptyList())); private set
     var selectedCustomerId by mutableStateOf("")
     var selectedOrderId by mutableStateOf("")
-    var receiptId by mutableStateOf(""); private set
-    fun openReceipt(id: String) {
-        if (isLoggedIn && !saving && payments.any { it.id == id }) { receiptId = id; open(Screen.RECEIPT) }
-    }
     var paymentText by mutableStateOf("")
     var editingCustomerId: String? = null
-    private var customerFromOcr = false
     var custName by mutableStateOf("")
     var custPhone by mutableStateOf("")
     var custAddress by mutableStateOf("")
+    var custCompany by mutableStateOf("")
+    var custTaxCode by mutableStateOf("")
+    var custEmail by mutableStateOf("")
+    var custCompanyAddress by mutableStateOf("")
+    var custNote by mutableStateOf("")
+    var custAssignedTo by mutableStateOf("")
+    var aiAllCustomers by mutableStateOf(false); private set
+    private var analyzedScope = false
+    private var analyzedUser = ""
+    var deviceTime by mutableStateOf(java.time.LocalTime.now(java.time.ZoneId.of("Asia/Ho_Chi_Minh"))); private set
+    private var disconnectedOutput = DeviceOutput()
+    fun setAiScope(all: Boolean) {
+        aiAllCustomers=all && isAdmin; intelligenceRevision=-1
+    }
+    fun personalCustomers() = customers.filter { it.assignedTo==currentUser?.email || (isAdmin && it.assignedTo.isBlank()) }
+    fun aiCustomers() = if(isAdmin && aiAllCustomers) customers.toList() else personalCustomers()
+    var lanBridge by mutableStateOf<com.example.doan24_thu7.iot.Esp32Bridge?>(null); private set
+    fun attachLan(context:Context) { if(lanBridge==null) lanBridge=com.example.doan24_thu7.iot.Esp32Bridge(context.applicationContext) }
+    fun latestDeviceOutput() = DeviceEngine.project(customers,orders,
+        if(intelligenceReady) intelligence.actions else emptyList(),today,deviceTime,device.quietHours,device.buzzerSnoozed)
+    fun deviceOutput(): DeviceOutput = if(device.online) DeviceEngine.project(customers,orders,
+        if(intelligenceReady) intelligence.actions else emptyList(),today,deviceTime,device.quietHours,device.buzzerSnoozed)
+        else disconnectedOutput
+    fun deviceConfig() = DeviceConfig(device.ssid,device.ip,device.quietHours)
     var custLimit by mutableStateOf("1000000")
     var custIot by mutableStateOf(true)
     var editingOrderId: String? = null
@@ -98,7 +134,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     private val assessmentCache=mutableMapOf<String,CreditAssessment>()
     var intelligence by mutableStateOf(IntelligenceReport()); private set
     var intelligenceRevision by mutableIntStateOf(-1); private set
-    val intelligenceReady get() = intelligenceRevision==dataRevision
+    val intelligenceReady get() = isLoggedIn && intelligenceRevision==dataRevision && analyzedScope==aiAllCustomers && analyzedUser==currentUser?.email
     var intelligenceError by mutableStateOf<String?>(null); private set
     var autoOcr by mutableStateOf(true)
     var ocrStatus by mutableStateOf(""); private set
@@ -109,8 +145,9 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     suspend fun refreshIntelligence() {
         if(!isLoggedIn) return
         val session=sessionGeneration
-        val revision=dataRevision;val day=today;val people=customers.toList();val index=ledger
-        val settings=bank;val acknowledged=audit.filter { it.action=="AI_REVIEW" }.map { it.detail }.toSet()
+        val revision=dataRevision;val day=today;val people=aiCustomers();val index=ledger
+        val actor=currentUser!!.email; val scope=aiAllCustomers
+        val settings=bank;val acknowledged=audit.filter { it.action=="AI_REVIEW" && it.actor==actor }.map { it.detail }.toSet()
         val previous=assessmentCache.toMap()
         try {
             val (report,assessments)=withContext(Dispatchers.Default) {
@@ -118,9 +155,10 @@ class DebtViewModel(private val repository: DebtRepository? = null,
                     currentCoroutineContext().ensureActive()
                     c.id to (previous[c.id] ?: CreditEngine.assess(c,index.orders(c.id),index.payments(c.id),day))
                 }
-                IntelligenceEngine.analyze(people,index,settings,day,scores,acknowledged) to scores
+                IntelligenceEngine.analyze(people,index,settings,day,scores,acknowledged,isAdmin) to scores
             }
-            if(revision==dataRevision && day==today && session==sessionGeneration && isLoggedIn) {
+            if(revision==dataRevision && day==today && session==sessionGeneration && isLoggedIn && scope==aiAllCustomers) {
+                analyzedScope=scope;analyzedUser=actor
                 assessmentCache.putAll(assessments);intelligence=report;intelligenceRevision=revision;intelligenceError=null
             }
         } catch(e:CancellationException) { throw e }
@@ -182,11 +220,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if(repository is LocalDebtRepository) viewModelScope.launch {
             try {
                 val initial=withContext(Dispatchers.IO) {
-                    val existing = repository.load()
-                    val initial = existing ?: DemoData.create(today)
-                    val configured = initial.copy(bank=ShopPaymentDefaults.configureIfEmpty(initial.bank))
-                    if(existing == null || configured != initial) repository.save(configured)
-                    configured
+                    repository.load() ?: DemoData.create(today).also { repository.save(it) }
                 }
                 install(initial)
             } catch(e:Exception) { storageError="Không đọc/lưu được dữ liệu. Không ghi đè dữ liệu cũ." }
@@ -209,16 +243,26 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         customers.clear(); customers.addAll(s.customers)
         orders.clear(); orders.addAll(s.orders.map { it.copy(daysOverdue = DebtDates.overdue(it.dueDate,today)) })
         payments.clear(); payments.addAll(s.payments)
+        products.clear();products.addAll(s.products)
         audit.clear(); audit.addAll(s.audit)
         bank = s.bank; demoData = s.demo
+        device=device.copy(ssid=s.deviceConfig.ssid,ip=s.deviceConfig.ip,quietHours=s.deviceConfig.quietHours,
+            lastSync=if(device.online) nowTime() else device.lastSync,
+            pending=if(device.online) emptyList() else listOf("Cập nhật công nợ và gợi ý AI mới nhất khi kết nối lại"))
+        devSsid=device.ssid;devIp=device.ip;devQuiet=device.quietHours
         ledger=nextIndex;dataRevision++
         if (customers.none { it.id == selectedCustomerId }) selectedCustomerId = customers.firstOrNull()?.id.orEmpty()
         if (orders.none { it.id == selectedOrderId }) selectedOrderId = orders.firstOrNull()?.id.orEmpty()
     }
-    private fun snapshot() = DebtSnapshot(customers.toList(),orders.toList(),payments.toList(),bank,audit.toList(),demoData)
+    private fun snapshot() = DebtSnapshot(customers.toList(),orders.toList(),payments.toList(),bank,audit.toList(),demoData,deviceConfig(),products.toList())
     fun exportBackup(): String {
         check(isAdmin) { "Chỉ quản lý được xuất dữ liệu" }
+        check(storageError==null) { "Sổ hiện tại chưa đọc được; không xuất bản rỗng." }
         return SnapshotCodec.encode(snapshot())
+    }
+    suspend fun previousBackup():String? {
+        if(!isAdmin) return null
+        return withContext(Dispatchers.IO) { repository?.previous()?.let(SnapshotCodec::encode) }
     }
     suspend fun restoreBackup(text: String, expectedRevision: Int = dataRevision): Boolean {
         if (!isAdmin) { toast("Chỉ quản lý được khôi phục dữ liệu"); return false }
@@ -226,7 +270,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         return try {
             require(text.toByteArray(Charsets.UTF_8).size <= SnapshotCodec.MAX_BYTES) { "Tệp dữ liệu quá lớn" }
             val incoming = withContext(Dispatchers.Default) { SnapshotCodec.decode(text) }
-            val ok = commit(incoming, "RESTORE_BACKUP", "Khôi phục "+incoming.customers.size+" khách; "+incoming.orders.size+" đơn", expectedRevision, session)
+            val ok = commit(incoming, "RESTORE_BACKUP", "Khôi phục "+incoming.customers.size+" khách; "+incoming.orders.size+" đơn", expectedRevision, session, recover=storageError!=null)
             if (ok) { finishDataReplacement(); toast("Đã khôi phục dữ liệu") }
             ok
         } catch (e: CancellationException) { throw e }
@@ -234,7 +278,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     }
     suspend fun resetDemo(): Boolean {
         if (!isAdmin || !demoData) { toast("Chỉ đặt lại được bộ dữ liệu demo"); return false }
-        val ok = commit(DemoData.create(today).copy(bank=bank), "RESET_DEMO", "Tạo lại dữ liệu minh họa theo ngày hiện tại")
+        val ok = commit(DemoData.create(today).copy(bank=bank,deviceConfig=deviceConfig(),products=products.toList()), "RESET_DEMO", "Tạo lại dữ liệu minh họa theo ngày hiện tại")
         if (ok) { finishDataReplacement(); toast("Đã đặt lại bộ demo") }
         return ok
     }
@@ -245,7 +289,8 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         ocrCustomerId="";ocrError=null;ocrStatus=""
     }
     private fun clearTransientForms() {
-        clearOcr();resetCustomerForm(null);receiptId=""
+        clearOcr();resetCustomerForm(null)
+        pendingDeleteCustomer=null;pendingDeleteOrder=null
         editingOrderId=null;orderCustomerId="";ordCustName="";ordCustPhone=""
         formItems.clear();formItems.add(DraftLine())
         ordPrepaid="0";ordDue="";orderReviewed=false;paymentText=""
@@ -255,15 +300,19 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     }
     private val commitMutex=Mutex()
     private suspend fun commit(s: DebtSnapshot, action: String, detail: String,
-                               revision:Int=dataRevision, session:Long=sessionGeneration): Boolean {
+                               revision:Int=dataRevision, session:Long=sessionGeneration, recover:Boolean=false): Boolean {
         return commitMutex.withLock {
         if(session!=sessionGeneration) { toast("Phiên đăng nhập đã thay đổi; thao tác cũ không được lưu.");return@withLock false }
         if(revision!=dataRevision) { toast("Dữ liệu vừa thay đổi; kiểm tra lại trước khi lưu.");return@withLock false }
-        if (!isLoggedIn || storageError != null) { toast(storageError ?: "Vui lòng đăng nhập"); return false }
+        if (!isLoggedIn || (storageError != null && !(recover && isAdmin && action=="RESTORE_BACKUP"))) { toast(storageError ?: "Vui lòng đăng nhập"); return false }
         val next = s.copy(audit = (s.audit + AuditEntry(Instant.now().toString(),currentUser!!.email,action,detail)).takeLast(5000))
         try {
             withContext(NonCancellable) {
-                withContext(Dispatchers.IO) { repository?.save(next) }
+                withContext(Dispatchers.IO) {
+                    LedgerValidator.validate(next)
+                    if(recover) repository?.recover(next) else repository?.save(next)
+                }
+                storageError=null
                 install(next)
             }; true
         }
@@ -271,6 +320,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     }
     }
     fun refreshDate() {
+        deviceTime=java.time.LocalTime.now(java.time.ZoneId.of("Asia/Ho_Chi_Minh"))
         if (today != clock()) {
             today = clock()
             assessmentCache.clear();dataRevision++
@@ -283,18 +333,21 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         refreshDate()
         if (target != screen) { history.add(screen); screen = target }
     }
-    fun openTab(target: Screen) { if(saving) return; if (isLoggedIn) { refreshDate(); history.clear(); if (target == Screen.ORDERS) orderFilter = 0; screen = target } }
+    fun openTab(target: Screen) { if(saving) return; if (isLoggedIn) { refreshDate(); history.clear(); screen = target } }
     fun back() { if (history.isNotEmpty()) screen = history.removeAt(history.lastIndex) }
     fun login() {
         if(storageLoading || saving) return
         val account = accounts.find { it.email == loginEmail.trim().lowercase() && it.password == loginPassword }
         if (account == null) { loginError = "Email hoặc mật khẩu không đúng."; return }
-        sessionGeneration++
+        sessionGeneration++;sessionId=sessionGeneration
+        aiAllCustomers=false;intelligenceRevision=-1;intelligence=IntelligenceReport()
         currentUser = account; loginError = null; loginPassword = ""; history.clear(); refreshDate(); screen = Screen.HOME
     }
     fun logout() {
         if(saving) { toast("Chờ lưu dữ liệu hoàn tất trước khi đăng xuất.");return }
-        sessionGeneration++;clearTransientForms();orderFilter=0
+        sessionGeneration++;sessionId=sessionGeneration;clearTransientForms()
+        lanBridge?.resetSession()
+        disconnectedOutput=disconnectedOutput.copy(tasks=emptyList())
         intelligence=IntelligenceReport();intelligenceRevision=-1;intelligenceError=null
         currentUser = null; loginEmail = ""; loginPassword = ""; loginError = null
         cloudToken = ""; ocrRaw = ""; ocrDraft = null; ocrUri = null
@@ -308,7 +361,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     fun upcomingOrders() = orders.filter { it.daysOverdue < 0 && it.remaining > 0 }
     fun totalOverdue() = overdueOrders().sumOf { it.remaining }
     fun totalUpcoming() = upcomingOrders().sumOf { it.remaining }
-    fun buzzerOn() = device.online && overdueOrders().any { o -> customers.any { it.id == o.customerId && it.iotAlert } } && !device.buzzerSnoozed
+    fun buzzerOn() = deviceOutput().buzzerOn
     fun assess(c: Customer):CreditAssessment {
         dataRevision
         return assessmentCache.getOrPut(c.id) { CreditEngine.assess(c,ledger.orders(c.id),ledger.payments(c.id),today) }
@@ -324,21 +377,12 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         return ok
     }
     private fun resetCustomerForm(c: Customer?) {
-        customerFromOcr=false
         editingCustomerId=c?.id; custName=c?.name.orEmpty(); custPhone=c?.phone.orEmpty()
+        custCompany=c?.company.orEmpty();custTaxCode=c?.taxCode.orEmpty();custEmail=c?.email.orEmpty()
+        custCompanyAddress=c?.companyAddress.orEmpty();custNote=c?.note.orEmpty();custAssignedTo=c?.assignedTo.orEmpty()
         custAddress=c?.address.orEmpty(); custLimit=(c?.creditLimit ?: 1_000_000L).toString(); custIot=c?.iotAlert ?: true
     }
     fun openNewCustomer() { if (isAdmin) { resetCustomerForm(null); open(Screen.CUSTOMER_FORM) } else toast("Chỉ quản lý được thêm khách hàng") }
-    fun openCustomerFromOcr() {
-        if(!isAdmin) { toast("Nhờ quản lý thêm khách hàng mới rồi chọn lại hồ sơ."); return }
-        val draft=ocrDraft ?: return
-        openNewCustomer();customerFromOcr=true
-        custName=draft.customerName;custPhone=draft.phone
-    }
-    fun openCustomerQr(id:String) {
-        if(customers.none { it.id==id }) return
-        selectedCustomerId=id;open(Screen.CUSTOMER_QR)
-    }
     fun openEditCustomer(c: Customer) { if (isAdmin) { resetCustomerForm(c); open(Screen.CUSTOMER_FORM) } else toast("Chỉ quản lý được sửa khách hàng") }
     suspend fun saveCustomer() {
         if (!isAdmin) { toast("Chỉ quản lý được lưu khách hàng"); return }
@@ -346,19 +390,17 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         val limit = MoneyInput.parse(custLimit)
         if (custName.trim().isEmpty() || phone.length !in 9..12 || limit == null) { toast("Kiểm tra tên, số điện thoại và hạn mức hợp lệ"); return }
         if (customers.any { it.id != editingCustomerId && normalizePhone(it.phone) == phone }) { toast("Số điện thoại đã thuộc một khách hàng khác"); return }
+        if(editingCustomerId!=null && customers.none { it.id==editingCustomerId }) { toast("Hồ sơ đang sửa không còn tồn tại");return }
         val id = editingCustomerId ?: "KH-"+UUID.randomUUID().toString().take(8).uppercase()
-        val c = Customer(id,custName.trim(),phone,custAddress.trim(),limit,custIot)
+        if(listOf(custName,custAddress,custCompany,custTaxCode,custEmail,custCompanyAddress,custNote).any { it.length>2000 }) { toast("Thông tin quá dài (tối đa 2000 ký tự/trường)");return }
+        if(custEmail.isNotBlank() && !custEmail.trim().matches(Regex("[^\\s@]+@[^\\s@]+\\.[^\\s@]+"))) { toast("Email liên hệ không hợp lệ");return }
+        if(custTaxCode.isNotBlank() && !custTaxCode.trim().matches(Regex("[0-9]{10}(-?[0-9]{3})?"))) { toast("Mã số thuế gồm 10 hoặc 13 chữ số (có thể có dấu -)");return }
+        if(custAssignedTo.isNotBlank() && accounts.none { it.email==custAssignedTo }) { toast("Chọn tài khoản phụ trách hợp lệ");return }
+        val c = Customer(id,custName.trim(),phone,custAddress.trim(),limit,custIot,
+            custCompany.trim(),custTaxCode.trim(),custEmail.trim(),custCompanyAddress.trim(),custNote.trim(),custAssignedTo)
         val list = if (editingCustomerId == null) listOf(c)+customers else customers.map { if (it.id==id) c else it }
         if (commit(snapshot().copy(customers=list,orders=orders.map { if (it.customerId==id) it.copy(customerName=c.name,customerPhone=c.phone) else it }),"SAVE_CUSTOMER",id)) {
-            selectedCustomerId=id
-            if(customerFromOcr) {
-                ocrCustomerId=id;ocrReviewed=false;customerFromOcr=false
-                back();toast("Đã thêm và ghép khách hàng. Tiếp tục rà soát chứng từ.")
-            } else {
-                back()
-                if(screen!=Screen.CUSTOMER_DEBT) { history.add(screen);screen=Screen.CUSTOMER_DEBT }
-                toast("Đã lưu khách hàng. VietQR đã sẵn sàng trong hồ sơ.")
-            }
+            selectedCustomerId=id; toast("Đã lưu khách hàng"); back()
         }
     }
     suspend fun deleteCustomer(id: String) {
@@ -396,7 +438,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if (!isLoggedIn || (editingOrderId!=null && !isAdmin)) { toast("Không có quyền lưu đơn"); return }
         val c=orderCustomer() ?: run { toast("Chọn lại khách hàng trước khi lưu đơn.");return }
         val items=draftItems(); val total=draftTotal(); val prepaid=MoneyInput.parse(ordPrepaid)
-        if (items.isEmpty() || items.size!=formItems.size || total !in 1..MoneyInput.MAX) { toast("Kiểm tra tên hàng, số lượng và đơn giá của từng dòng"); return }
+        if (items.size !in 1..50 || items.size!=formItems.size || total !in 1..MoneyInput.MAX) { toast("Kiểm tra tên hàng, số lượng và đơn giá của từng dòng"); return }
         if (DebtDates.parse(ordDue)==null) { toast("Hạn trả phải là ngày hợp lệ dd/MM/yyyy"); return }
         if (prepaid==null || prepaid !in 0..total) { toast("Tiền trả trước phải từ 0 đến tổng tiền"); return }
         if (!orderReviewed) { toast("Đánh dấu đã kiểm tra đơn trước khi lưu"); return }
@@ -407,10 +449,10 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         val fingerprint=ocrOrderFingerprint
         if (fingerprint!=null && audit.any { it.action=="OCR_ORDER" && it.detail.startsWith(fingerprint+";") }) { toast("Chứng từ này đã tạo đơn; kiểm tra danh sách để tránh trùng."); return }
         val id=old?.id ?: "DH-"+UUID.randomUUID().toString().take(8).uppercase()
-        val order=Order(id,c.id,c.name,c.phone,ordDue.trim(),items,total,prepaid,DebtDates.overdue(ordDue,today))
+        val order=Order(id,c.id,c.name,c.phone,ordDue.trim(),items,total,prepaid,DebtDates.overdue(ordDue,today),
+            if(old==null) DebtDates.display(today) else old.createdOn)
         val ledger=payments.toMutableList()
-        if (old==null && prepaid>0) ledger += PaymentRecord(UUID.randomUUID().toString(),id,prepaid,DebtDates.display(today),"Trả trước",currentUser!!.email,
-            balanceAfter=order.remaining, payer=c.name, shop=bank.shopName)
+        if (old==null && prepaid>0) ledger += PaymentRecord(UUID.randomUUID().toString(),id,prepaid,DebtDates.display(today),"Trả trước",currentUser!!.email)
         val next=if (old==null) listOf(order)+orders else orders.map { if (it.id==id) order else it }
         if (commit(snapshot().copy(orders=next,payments=ledger),if(fingerprint!=null) "OCR_ORDER" else "SAVE_ORDER",if(fingerprint!=null) "$fingerprint;$id" else id)) {
             selectedOrderId=id;orderReviewed=false
@@ -425,24 +467,50 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if (commit(snapshot().copy(orders=orders.filterNot { it.id==id }),"DELETE_ORDER",id)) back()
     }
     fun openPayment(o: Order) { selectedOrderId=o.id; selectedCustomerId=o.customerId; paymentText=o.remaining.toString(); open(Screen.PAYMENT) }
-    suspend fun pay(all: Boolean, method: PaymentMethod = PaymentMethod.UNRECORDED, note: String = "",
-                    reviewedOrder: Order? = null, reviewedAmount: Long? = null) {
+    suspend fun pay(all: Boolean) {
         if (!isLoggedIn) return
         val o=selectedOrder() ?: return
         val amount=if(all) o.remaining else MoneyInput.parse(paymentText)
-        if (reviewedOrder != null && (reviewedOrder != o || amount != reviewedAmount)) {
-            toast("Khoản thu đã thay đổi. Mở lại phần xác nhận để đối chiếu."); return
-        }
         if(amount==null || amount<=0 || amount>o.remaining) { toast("Số tiền phải lớn hơn 0 và không vượt dư nợ"); return }
+        payAmount(o.id,amount,dataRevision)
+    }
+    suspend fun payAmount(orderId:String,amount:Long,expectedRevision:Int) {
+        if(!isLoggedIn || dataRevision!=expectedRevision) { toast("Dữ liệu đã thay đổi, kiểm tra khoản thu lại");return }
+        val o=orders.find { it.id==orderId } ?: return
+        if(amount<=0 || amount>o.remaining) { toast("Số tiền không hợp lệ");return }
         val updated=o.copy(paid=o.paid+amount)
-        val p=PaymentRecord(UUID.randomUUID().toString(),o.id,amount,DebtDates.display(today),note.trim().take(160).ifBlank { "Thu nợ" },currentUser!!.email,
-            method,updated.remaining,o.customerName,bank.shopName)
-        if(commit(snapshot().copy(orders=orders.map { if(it.id==o.id) updated else it },payments=payments+p),"PAYMENT","${o.id};$amount")) {
-            paymentText=""; receiptId=p.id
-            if (reviewedOrder != null) { history.removeAll { it == Screen.RECEIPT }; history.add(Screen.PAYMENT); screen=Screen.RECEIPT }
-            else if(updated.remaining==0L) { history.clear(); screen=Screen.PAYMENT_DONE }
+        val p=PaymentRecord(UUID.randomUUID().toString(),o.id,amount,DebtDates.display(today),"Thu nợ",currentUser!!.email)
+        if(commit(snapshot().copy(orders=orders.map { if(it.id==o.id) updated else it },payments=payments+p),"PAYMENT","${o.id};$amount",expectedRevision)) {
+            paymentText=""
+            if(updated.remaining==0L) { history.clear(); screen=Screen.PAYMENT_DONE }
             else toast("Đã thu ${vnd(amount)}; còn ${vnd(updated.remaining)}")
         }
+    }
+    suspend fun voidPayment(paymentId:String,reason:String,expectedRevision:Int):Boolean {
+        if(!isAdmin) { toast("Chỉ quản lý được hủy ghi nhận khoản thu");return false }
+        if(dataRevision!=expectedRevision) { toast("Sổ đã thay đổi; xem lại khoản thu trước khi hủy");return false }
+        if(reason.trim().length !in 5..500) { toast("Nhập lý do hủy từ 5–500 ký tự");return false }
+        val p=payments.find { it.id==paymentId } ?: return false
+        if(p.isVoided) { toast("Khoản thu này đã được hủy");return false }
+        val order=orders.find { it.id==p.orderId } ?: return false
+        if(order.paid<p.amount) return false
+        val cancelled=p.copy(voidedAt=Instant.now().toString(),voidedBy=currentUser!!.email,voidReason=reason.trim())
+        val ok=commit(snapshot().copy(
+            orders=orders.map { if(it.id==order.id) it.copy(paid=it.paid-p.amount) else it },
+            payments=payments.map { if(it.id==p.id) cancelled else it }),
+            "VOID_PAYMENT","${p.id};${order.id};${p.amount};${reason.trim()}",expectedRevision)
+        if(ok) toast("Đã hủy ghi nhận; giữ lịch sử và cập nhật dư nợ")
+        return ok
+    }
+    suspend fun importProducts(incoming:List<Product>,overwrite:Boolean,expectedRevision:Int):Boolean {
+        if(!isAdmin) { toast("Chỉ quản lý được nhập danh mục");return false }
+        if(dataRevision!=expectedRevision) { toast("Danh mục đã đổi; phân tích lại tệp trước khi nhập");return false }
+        val merged=runCatching { CatalogCsv.merge(products.toList(),incoming,overwrite) }.getOrElse {
+            toast(it.message ?: "Danh mục không hợp lệ");return false
+        }
+        val ok=commit(snapshot().copy(products=merged),"IMPORT_CATALOG","Nhập ${incoming.size} SKU; cập nhật giá hiện có: $overwrite",expectedRevision)
+        if(ok) toast("Đã nhập ${incoming.size} mặt hàng")
+        return ok
     }
     suspend fun saveBank(value: BankSettings): Boolean {
         if(!isAdmin) { toast("Chỉ quản lý được đổi tài khoản nhận tiền"); return false }
@@ -476,13 +544,26 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         .joinToString("") { "%02x".format(it) }
     fun openAlert(o: Order) { selectedOrderId=o.id; selectedCustomerId=o.customerId; open(Screen.ALERT_DETAIL) }
     fun toggleSnooze() { if(isLoggedIn) device=device.copy(buzzerSnoozed=!device.buzzerSnoozed) }
-    fun toggleWifi() { if(isLoggedIn) device=device.copy(online=!device.online,lastSync=nowTime(),pending=if(!device.online) emptyList() else device.pending) }
-    fun saveDevice() {
+    fun toggleWifi() {
+        if(!isLoggedIn) return
+        if(device.online) disconnectedOutput=deviceOutput()
+        device=device.copy(online=!device.online,lastSync=if(!device.online) nowTime() else device.lastSync,
+            pending=if(!device.online) emptyList() else device.pending)
+    }
+    suspend fun saveDevice() {
         if(!isAdmin) { toast("Chỉ quản lý được đổi cấu hình"); return }
-        device=device.copy(ssid=devSsid,ip=devIp,quietHours=devQuiet); toast("Đã lưu cấu hình mô phỏng")
+        val config=DeviceConfig(devSsid.trim(),devIp.trim(),devQuiet.trim())
+        config.validationError()?.let { toast(it); return }
+        if(commit(snapshot().copy(deviceConfig=config),"DEVICE_CONFIG","Cập nhật cấu hình thiết bị mô phỏng")) toast("Đã lưu cấu hình mô phỏng")
     }
     fun earlyWarningPayload(): String = JSONObject().apply {
-        put("schemaVersion",1); put("type","AI_EARLY_WARNING"); put("assessedOn",DebtDates.display(today))
+        put("schemaVersion",2); put("type","AI_EARLY_WARNING");
+        val output=deviceOutput()
+        put("online",device.online);put("ledOn",output.ledOn);put("buzzerOn",output.buzzerOn)
+        put("taskUser",currentUser?.email.orEmpty())
+        put("tasks",JSONArray().apply { output.tasks.forEach { task -> put(JSONObject().apply {
+            put("customerId",task.customerId);put("title",task.title);put("reason",task.reason);put("priority",task.priority)
+        }) } }); put("assessedOn",DebtDates.display(today))
         put("modelVersion",CreditModel.VERSION); put("simulation",true)
         put("customers",JSONArray().apply { customers.filter { it.iotAlert && debtOf(it.id)>0 }.forEach { c ->
             val a=assess(c)
@@ -496,7 +577,9 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     fun sendEarlyWarning() {
         if(!isLoggedIn) return
         val count=JSONObject(earlyWarningPayload()).getJSONArray("customers").length()
-        device=device.copy(pending=(device.pending+"AI: $count khách cần theo dõi (${DebtDates.display(today)})").distinct())
-        toast("Đã thêm $count khách vào hàng đợi mô phỏng; chưa gửi tới ESP32 thật.")
+        device=if(device.online) device.copy(lastSync=nowTime(),pending=emptyList())
+            else device.copy(pending=listOf("Cập nhật công nợ và AI: $count khách cần theo dõi"))
+        toast(if(device.online) "Đã cập nhật màn hình mô phỏng; chưa gửi tới ESP32 thật."
+            else "Đã chờ đồng bộ trạng thái mới nhất khi có Wi-Fi mô phỏng.")
     }
 }

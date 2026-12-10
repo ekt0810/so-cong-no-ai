@@ -1,0 +1,606 @@
+12-05 14:45:47.101  9119  9176 I TestRunner: started: cancelledOcrDoesNotInstallStaleResultAfterLogout(com.example.doan24_thu7.AutomaticAiDeviceTest)
+12-05 14:45:47.101  1638  1638 D LauncherStateManager: StateManager.createAtomicAnimation: fromState: Normal, toState: Normal, partial trace:
+12-05 14:45:47.101  1638  1638 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:19)
+12-05 14:45:47.101  1638  1638 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:10)
+12-05 14:45:47.101  1638  1638 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:842)
+12-05 14:45:47.101  1638  1638 D AllAppsTransitionController: shouldProtectHeader: false skipScrim: true state: Normal stateManager.getState(): Normal
+12-05 14:45:47.102  1638  1638 D KeyboardInsetsHandler: removePendingImeController: pendingImeController=null
+12-05 14:45:47.102  1638  1638 D b/311077782: LauncherAnimationRunner.setAnimation
+12-05 14:45:47.105  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active|state_transition_active] +[state_transition_active]
+12-05 14:45:47.105  1638  1638 D LauncherStateManager: StateManager.onStateTransitionStart: state: Normal
+12-05 14:45:47.106  1638  1638 D ConnectorStatusChecker: Connector disabled by search config flag.
+12-05 14:45:47.106  1638  1638 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+12-05 14:45:47.109  1638  1679 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=23 windowingMode=1 user=0 lastActiveTime=341503 lastFocusedTime=0] null, [id=24 windowingMode=1 user=0 lastActiveTime=341585 lastFocusedTime=341567] null]
+12-05 14:45:47.110  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] -[state_transition_active]
+12-05 14:45:47.110   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.110   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.110   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.110   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.110   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.110   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.110   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.110  1638  1638 D LauncherStateManager: StateManager.onStateTransitionEnd: state: Normal
+12-05 14:45:47.110  1638  1638 D RecentsView: reset - mEnableDrawingLiveTile: false, mRecentsAnimationController: null
+12-05 14:45:47.110  1638  1638 D ActivityAllAppsContainerView: rebindAdapters: force: false
+12-05 14:45:47.110  1638  1638 D ActivityAllAppsContainerView: rebindAdapters: Not needed.
+12-05 14:45:47.110  1638  1638 D ConnectorStatusChecker: Connector disabled by search config flag.
+12-05 14:45:47.110  1638  1638 D ConnectorStatusChecker: Connector disabled by search config flag.
+12-05 14:45:47.117  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] +[state_window_focused]
+12-05 14:45:47.118  1638  1638 D ExtendedEditText: onWindowFocusChanged: hasWindowFocus=true
+12-05 14:45:47.119  9119  9176 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@dd527f6]
+12-05 14:45:47.121  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.126   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.126   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.126   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.126   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.126   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.126   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.126  9119  9176 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-05 14:45:47.127 10335 10335 I RevelioTipsContentProvi: enter
+12-05 14:45:47.127 10335 10335 I TidepodsRevelioTipsCont: enter
+12-05 14:45:47.133 10008 10008 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-05 14:45:47.135 10012 10012 I SubtypeOperator: SubtypeOperator$1.onUnbindInput():43 
+12-05 14:45:47.140   686  1738 W InputChannel-JNI: Channel already disposed.
+12-05 14:45:47.140 10012 10012 I SubtypeOperator: SubtypeOperator$1.onBindInput():33 
+12-05 14:45:47.143   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.143   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.143   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.143   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.143   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.152   686  3406 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@4127259f does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-05 14:45:47.154 10012 10012 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2361 
+12-05 14:45:47.156 10008 10008 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-05 14:45:47.157 10008 10047 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: null
+12-05 14:45:47.159 10012 10074 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-05 14:45:47.159 10008 10008 D ViewRootImpl: Skipping stats log for color mode
+12-05 14:45:47.160   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.161   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.161   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.161   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.161   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.161 10012 10012 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1532 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-05 14:45:47.162 10012 10012 W LatinIMEBase: LatinIMEBase.updateInputViewCoverNavigation():321 Null input view, cannot update padding!
+12-05 14:45:47.166   550   575 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x786bcdc65b80) with descriptor: '(not cached)'
+12-05 14:45:47.166 10012 10068 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-05 14:45:47.166  1638  1638 D RecentsView: onTaskDisplayChanged: 25, new displayId = 0
+12-05 14:45:47.173  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] -[]
+12-05 14:45:47.176   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.176   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.176   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.176   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.176   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.182  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused] -[state_user_active]
+12-05 14:45:47.182  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_window_focused] -[state_resumed|state_deferred_resumed]
+12-05 14:45:47.183  1638  1638 W SplitSelectStateCtor: Missing session instanceIds
+12-05 14:45:47.184  1638  1638 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-05 14:45:47.186   686  1738 I Surface : Creating surface for consumer unnamed-686-22 with slotExpansion=1 for 64 slots
+12-05 14:45:47.186   686  1738 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-686-22 with slotExpansion=1 for 64 slots
+12-05 14:45:47.186   686  1738 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-05 14:45:47.187   686  3406 W InputChannel-JNI: Channel already disposed.
+12-05 14:45:47.196   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.196   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.196   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.196   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.204  1638  1638 D TopTaskTracker: handleTaskMovedToFront: TaskInfo{userId=0 taskId=25 effectiveUid=10230 seqId=0 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=com.example.doan24_thu7/androidx.activity.ComponentActivity } baseActivity=ComponentInfo{com.example.doan24_thu7/androidx.activity.ComponentActivity} topActivity=ComponentInfo{com.example.doan24_thu7/androidx.activity.ComponentActivity} origActivity=null realActivity=ComponentInfo{com.example.doan24_thu7/androidx.activity.ComponentActivity} realActivityIsAppLockEnabled=false numActivities=1 lastActiveTime=341843 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@c9bef84} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{577636d androidx.activity.ComponentActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isInteractive=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0 idealTaskOrientation=-1} topActivityMainWindowFrame=null}
+12-05 14:45:47.205  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.206  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.207  1638  1638 D RecentsView: onTaskRemoved: 24, not handling task stack changes
+12-05 14:45:47.207  1638  1638 D TopTaskTracker: onTaskRemoved: 24
+12-05 14:45:47.207   686  1738 E ConsumerBase: [ImageReader-864x1920f1m1-686-22] abandonLocked: ConsumerBase is abandoned!
+12-05 14:45:47.208  1638  1638 D RecentsView: onTaskRemoved: 24, not handling task stack changes
+12-05 14:45:47.209   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.209   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.209   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.209   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.209   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.212  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@60d8083 in: PRE_ON_CREATE
+12-05 14:45:47.213  9119  9119 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-05 14:45:47.220  1335  1479 I Surface : Creating surface for consumer unnamed-1335-19 with slotExpansion=1 for 64 slots
+12-05 14:45:47.221  1335  1479 I Surface : Creating surface for consumer VRI[doan24_thu7]#19(BLAST Consumer)19 with slotExpansion=1 for 64 slots
+12-05 14:45:47.223  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.227   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.228   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.228   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.228   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.232  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@60d8083 in: CREATED
+12-05 14:45:47.234  9119  9119 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=androidx.activity.ComponentActivity@60d8083
+12-05 14:45:47.238  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@60d8083 in: STARTED
+12-05 14:45:47.238  9119  9119 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=androidx.activity.ComponentActivity@60d8083
+12-05 14:45:47.241  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@60d8083 in: RESUMED
+12-05 14:45:47.241  9119  9119 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=androidx.activity.ComponentActivity@60d8083
+12-05 14:45:47.258  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.259  1638  1638 D TopTaskTracker: handleTaskMovedToFront: TaskInfo{userId=0 taskId=25 effectiveUid=10230 seqId=0 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=com.example.doan24_thu7/androidx.activity.ComponentActivity } baseActivity=ComponentInfo{com.example.doan24_thu7/androidx.activity.ComponentActivity} topActivity=ComponentInfo{com.example.doan24_thu7/androidx.activity.ComponentActivity} origActivity=null realActivity=ComponentInfo{com.example.doan24_thu7/androidx.activity.ComponentActivity} realActivityIsAppLockEnabled=false numActivities=1 lastActiveTime=341880 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@c9bef84} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{76ebba2 androidx.activity.ComponentActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isInteractive=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0 idealTaskOrientation=-1} topActivityMainWindowFrame=null}
+12-05 14:45:47.260   686  3121 W InputChannel-JNI: Channel already disposed.
+12-05 14:45:47.263   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.264   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.264   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.264   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.264   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.264   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.269  1638  1638 D BaseActivity: Launcher flags updated: [state_started] -[state_window_focused]
+12-05 14:45:47.272  1638  1638 D ExtendedEditText: onWindowFocusChanged: hasWindowFocus=false
+12-05 14:45:47.272  1638  1638 D ExtendedEditText: resetConnectionAndPendingStates
+12-05 14:45:47.272  1638  1638 D ExtendedEditText: resetConnectionState
+12-05 14:45:47.276   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.277   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.277   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.277   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.277   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.287   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.287   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.289  9119  9119 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@d90bd2e
+12-05 14:45:47.289  9119  9119 D VRI[ComponentActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-05 14:45:47.291  9119  9386 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.app.Activity$$ExternalSyntheticLambda0@d90bd2e
+12-05 14:45:47.291  9119  9119 I Surface : Creating surface for consumer unnamed-9119-9 with slotExpansion=1 for 64 slots
+12-05 14:45:47.293   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.293   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.293   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.293   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.293   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.294  9119  9119 I Surface : Creating surface for consumer VRI[ComponentActivity]#9(BLAST Consumer)9 with slotExpansion=1 for 64 slots
+12-05 14:45:47.296  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.299  1595  1595 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-05 14:45:47.310   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.311   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.311   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.316  1638  1638 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-05 14:45:47.322  1335  1636 D WallpaperService: onVisibilityChanged(false): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@4bc14ff
+12-05 14:45:47.323   686  1285 I Surface : Creating surface for consumer unnamed-686-23 with slotExpansion=1 for 64 slots
+12-05 14:45:47.323   686  1285 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-686-23 with slotExpansion=1 for 64 slots
+12-05 14:45:47.325   686  1285 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-05 14:45:47.327   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.327   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.327   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.327   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.328  1638  1638 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-05 14:45:47.343   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.343   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.343   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.343   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.343   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.343   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.343   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.346   686   708 I ActivityTaskManager: Displayed com.example.doan24_thu7/androidx.activity.ComponentActivity for user 0: +202ms
+12-05 14:45:47.346  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.352  1638  1638 D BaseActivity: Launcher flags updated: [] -[state_started]
+12-05 14:45:47.353  1638  1679 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=24 windowingMode=1 user=0 lastActiveTime=341585 lastFocusedTime=0] null, [id=25 windowingMode=1 user=0 lastActiveTime=341880 lastFocusedTime=341942] null]
+12-05 14:45:47.353  1638  1638 D BaseDepthController: setSurface:
+12-05 14:45:47.353  1638  1638 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-05 14:45:47.353  1638  1638 D BaseDepthController: 	mBaseSurface: null
+12-05 14:45:47.353  1638  1638 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-05 14:45:47.355   686  1285 E ConsumerBase: [ImageReader-864x1920f1m1-686-23] abandonLocked: ConsumerBase is abandoned!
+12-05 14:45:47.355  1638  1638 D LauncherStateManager: StateManager.goToState: fromState: Normal, toState: Normal, partial trace:
+12-05 14:45:47.355  1638  1638 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:26)
+12-05 14:45:47.355  1638  1638 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:35)
+12-05 14:45:47.355  1638  1638 D LauncherStateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:31)
+12-05 14:45:47.357  1638  1638 D LauncherStateManager: StateManager.onRepeatStateSetAborted: state: Normal
+12-05 14:45:47.358  1638  1638 D KeyboardStateManager: hideKeyboard
+12-05 14:45:47.360   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.360   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.360   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.360   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.360  1638  1638 D KeyboardStateManager: isImeShown: false
+12-05 14:45:47.360  1638  1638 D StatsLog: LAUNCHER_ONSTOP
+12-05 14:45:47.371  1638  1638 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-05 14:45:47.378   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.378   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.378   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.378   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.378   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.383  1638  1678 D LauncherAmbientCueVM: recalculateStates: isRootAttached=false (isTestMode=false, hasActions=false, isAmbientCueEnabled=true, isNotDeactivated=true, isTaskFocused=false [focusedId=25, targetId=-1])
+12-05 14:45:47.389   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.390   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.394   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.394   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.394   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.394   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.394   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.401 10012 10012 I SubtypeOperator: SubtypeOperator$1.onUnbindInput():43 
+12-05 14:45:47.402 10012 10012 I SubtypeOperator: SubtypeOperator$1.onBindInput():33 
+12-05 14:45:47.409   686   894 W InputChannel-JNI: Channel already disposed.
+12-05 14:45:47.410   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.410   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.410   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.417 10012 10012 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2361 
+12-05 14:45:47.419 10012 10012 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1532 onStartInput(EditorInfo{EditorInfo{packageName=com.example.doan24_thu7, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-05 14:45:47.419 10012 10012 W LatinIMEBase: LatinIMEBase.updateInputViewCoverNavigation():321 Null input view, cannot update padding!
+12-05 14:45:47.422 10012 10074 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-05 14:45:47.423 10012 10074 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-05 14:45:47.426   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.427   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.427   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.427   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.450   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.450   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.450   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.450   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.464 10012 10081 I PrimesLoggerHolder: FlightRecordReaderImpl.getFlightRecord():59 Flight records directory does not exist
+12-05 14:45:47.484 10335 10335 D CompatChangeReporter: Compat change id reported: 418924588; UID 10153; state: ENABLED
+12-05 14:45:47.491   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.497 10335 10335 I DialerBaseApplication: onCreate
+12-05 14:45:47.511  9119  9257 I TransportRuntime.CctTransportBackend: Status Code: 200
+12-05 14:45:47.511  9119  9257 I TransportRuntime.CctTransportBackend: Content-Type: application/json; charset=UTF-8
+12-05 14:45:47.511  9119  9257 I TransportRuntime.CctTransportBackend: Content-Encoding: gzip
+12-05 14:45:47.519   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:45:47.524   322 10364 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:45:47.525  9119  9257 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-05 14:45:47.529  9119  9257 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-05 14:45:47.534  9119  9257 D TransportRuntime.SQLiteEventStore: Storing event with priority=DEFAULT, name=FIREBASE_ML_SDK for destination cct
+12-05 14:45:47.537  9119  9257 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, DEFAULT, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-05 14:45:47.544  9119  9257 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-05 14:45:47.548  9119  9257 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-05 14:45:47.593   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.599   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.631   686  3042 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@42dbfe3e does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-05 14:45:47.635   550   756 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x786bcdc582f0) with descriptor: '(not cached)'
+12-05 14:45:47.635  1638  1638 D RecentsView: onTaskDisplayChanged: 26, new displayId = 0
+12-05 14:45:47.638  1638  1638 D TopTaskTracker: handleTaskMovedToFront: TaskInfo{userId=0 taskId=26 effectiveUid=10231 seqId=0 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity } baseActivity=ComponentInfo{com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} topActivity=ComponentInfo{com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} origActivity=null realActivity=ComponentInfo{com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} realActivityIsAppLockEnabled=false numActivities=1 lastActiveTime=342319 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@72cb2ab} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{7ba5d08 androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isInteractive=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0 idealTaskOrientation=-1} topActivityMainWindowFrame=null}
+12-05 14:45:47.641   686  3042 W InputChannel-JNI: Channel already disposed.
+12-05 14:45:47.643   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.643   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.643   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.647  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@60d8083 in: PAUSED
+12-05 14:45:47.647  9119  9119 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=androidx.activity.ComponentActivity@60d8083
+12-05 14:45:47.650  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.650  1335  1479 I Surface : Creating surface for consumer unnamed-1335-20 with slotExpansion=1 for 64 slots
+12-05 14:45:47.651  1335  1479 I Surface : Creating surface for consumer VRI[test]#20(BLAST Consumer)20 with slotExpansion=1 for 64 slots
+12-05 14:45:47.653  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.660 10008 10038 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-05 14:45:47.660   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.660   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.660   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.661 10008 10038 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-05 14:45:47.662 10008 10038 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-05 14:45:47.675 10008 10038 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-05 14:45:47.676   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.676   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.676   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.690 10368 10368 I android.hardware.uwb: uwb_default_hal: UWB HAL starting up
+12-05 14:45:47.692 10368 10368 E android.hardware.uwb: uwb_default_hal: panicked at hardware/interfaces/uwb/aidl/default/src/uwb_chip.rs:56:14:
+12-05 14:45:47.692 10368 10368 E android.hardware.uwb: failed to open the serial device: Os { code: 6, kind: Uncategorized, message: "No such device or address" }
+12-05 14:45:47.692 10368 10368 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 10368 (android.hardwar), pid 10368 (android.hardwar)
+12-05 14:45:47.694   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.694   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.694   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.694   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.694   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.707   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.707   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.707   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.707   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.707   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.708   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.708   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.708   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.708   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.708   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.708   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.708   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.708   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.708   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.710   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.710   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.710   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.716  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.717 10323 10349 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.nfc.INfc/default (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+12-05 14:45:47.718   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.724   322 10379 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:45:47.728  1638  1638 D TopTaskTracker: handleTaskMovedToFront: TaskInfo{userId=0 taskId=26 effectiveUid=10231 seqId=0 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity } baseActivity=ComponentInfo{com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} topActivity=ComponentInfo{com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} origActivity=null realActivity=ComponentInfo{com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} realActivityIsAppLockEnabled=false numActivities=1 lastActiveTime=342344 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@72cb2ab} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{ee23ca1 androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isInteractive=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0 idealTaskOrientation=-1} topActivityMainWindowFrame=null}
+12-05 14:45:47.732   686  2254 W InputChannel-JNI: Channel already disposed.
+12-05 14:45:47.732 10378 10378 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+12-05 14:45:47.732   390   390 I tombstoned: received crash request for pid 10368
+12-05 14:45:47.732 10378 10378 I crash_dump64: performing dump of process 10368 (target tid = 10368)
+12-05 14:45:47.739 10008 10008 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@88b5bc5
+12-05 14:45:47.740 10008 10008 D VRI[InstrumentationActivityInvoker$EmptyActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-05 14:45:47.741 10008 10047 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.app.Activity$$ExternalSyntheticLambda0@88b5bc5
+12-05 14:45:47.743   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.743   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.743   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.743   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.744 10008 10008 I Surface : Creating surface for consumer unnamed-10008-4 with slotExpansion=1 for 64 slots
+12-05 14:45:47.748 10008 10008 I Surface : Creating surface for consumer VRI[InstrumentationActivityInvoker$EmptyActivity]#4(BLAST Consumer)4 with slotExpansion=1 for 64 slots
+12-05 14:45:47.754 10378 10378 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-05 14:45:47.754 10378 10378 F DEBUG   : Build fingerprint: 'google/sdk_gphone16k_x86_64/emu64xa16k:17/CP41.260828.004.A7/16296984:user/dev-keys'
+12-05 14:45:47.754 10378 10378 F DEBUG   : Kernel Release: '6.12.81-android16-6-g4f69fc7b210c-ab16167562'
+12-05 14:45:47.754 10378 10378 F DEBUG   : Revision: '0'
+12-05 14:45:47.754 10378 10378 F DEBUG   : ABI: 'x86_64'
+12-05 14:45:47.754 10378 10378 F DEBUG   : Timestamp: 2026-12-05 14:45:47.733118900+0700
+12-05 14:45:47.754 10378 10378 F DEBUG   : Process uptime: 1s
+12-05 14:45:47.754 10378 10378 F DEBUG   : Page size: 16384 bytes
+12-05 14:45:47.754 10378 10378 F DEBUG   : Executable: /vendor/bin/hw/android.hardware.uwb-service
+12-05 14:45:47.754 10378 10378 F DEBUG   : Cmdline: /vendor/bin/hw/android.hardware.uwb-service /dev/uwb0
+12-05 14:45:47.754 10378 10378 F DEBUG   : pid: 10368, ppid: 1, tid: 10368, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.uwb-service <<<
+12-05 14:45:47.754 10378 10378 F DEBUG   : uid: 1083
+12-05 14:45:47.754 10378 10378 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-05 14:45:47.754 10378 10378 F DEBUG   : Abort message: 'failed to open the serial device: Os { code: 6, kind: Uncategorized, message: "No such device or address" }'
+12-05 14:45:47.754 10378 10378 F DEBUG   : 
+12-05 14:45:47.754 10378 10378 F DEBUG   :     rax 0000000000000000  rbx 0000000000002880  rcx 000078867f12b06d  rdx 0000000000000006
+12-05 14:45:47.754 10378 10378 F DEBUG   :     r8  00007ff0dc245330  r9  00007ff0dc245330  r10 00007ff0dc2450f0  r11 0000000000000207
+12-05 14:45:47.754 10378 10378 F DEBUG   :     r12 0000000000000000  r13 00007ff0dc245290  r14 0000000000002880  r15 00007ff0dc2450f0
+12-05 14:45:47.754 10378 10378 F DEBUG   :     rdi 0000000000002880  rsi 0000000000002880
+12-05 14:45:47.754 10378 10378 F DEBUG   :     rbp 00007ff0dc2451a0  rsp 00007ff0dc2450f0  rip 000078867f12b06d  err 0000000000000000
+12-05 14:45:47.754 10378 10378 F DEBUG   : 
+12-05 14:45:47.754 10378 10378 F DEBUG   : 18 total frames
+12-05 14:45:47.754 10378 10378 F DEBUG   : backtrace:
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #00 pc 000000000005b06d  /apex/com.android.runtime/lib64/bionic/libc.so (abort+189) (BuildId: 6a12fb8c62f84cd3689f4044ef042df1)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #01 pc 000000000003ed09  /vendor/bin/hw/android.hardware.uwb-service (std::sys::pal::unix::abort_internal+9) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #02 pc 000000000003c488  /vendor/bin/hw/android.hardware.uwb-service (std::process::abort+8) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #03 pc 0000000000038e89  /vendor/bin/hw/android.hardware.uwb-service (__rustc::__rust_abort+9) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #04 pc 000000000002d262  /vendor/bin/hw/android.hardware.uwb-service (__rustc::__rust_start_panic+18) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #05 pc 0000000000038e79  /vendor/bin/hw/android.hardware.uwb-service (__rustc::rust_panic+9) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #06 pc 000000000003c72f  /vendor/bin/hw/android.hardware.uwb-service (std::panicking::panic_with_hook+260) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #07 pc 0000000000038516  /vendor/bin/hw/android.hardware.uwb-service (std::panicking::panic_handler::{closure#0}+70) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #08 pc 0000000000038eab  /vendor/bin/hw/android.hardware.uwb-service (__rustc::rust_begin_unwind+27) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #09 pc 00000000000253db  /vendor/bin/hw/android.hardware.uwb-service (core::panicking::panic_fmt+43) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #10 pc 0000000000025261  /vendor/bin/hw/android.hardware.uwb-service (core::result::unwrap_failed+81) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #11 pc 00000000000641af  /vendor/bin/hw/android.hardware.uwb-service (<uwb_default_hal::uwb_chip::UwbChip>::new::{closure#0}+7999) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #12 pc 000000000006865a  /vendor/bin/hw/android.hardware.uwb-service (<core::iter::adapters::map::Map<core::iter::adapters::map::Map<core::iter::adapters::enumerate::Enumerate<core::iter::adapters::skip::Skip<std::env::Args>>, uwb_default_hal::main::{closure#1}>, <uwb_default_hal::uwb::Uwb>::from_chips<core::iter::adapters::map::Map<core::iter::adapters::enumerate::Enumerate<core::iter::adapters::skip::Skip<std::env::Args>>, uwb_default_hal::main::{closure#1}>>::{closure#0}> as core::iter::traits::iterator::Iterator>::next+3434) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #13 pc 0000000000065c77  /vendor/bin/hw/android.hardware.uwb-service (uwb_default_hal::main+791) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #14 pc 00000000000619fb  /vendor/bin/hw/android.hardware.uwb-service (std::rt::lang_start::<core::result::Result<(), anyhow::Error>>::{closure#0}+27) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #15 pc 000000000003bce6  /vendor/bin/hw/android.hardware.uwb-service (std::rt::lang_start_internal+534) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #16 pc 000000000006b193  /vendor/bin/hw/android.hardware.uwb-service (main+51) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:45:47.754 10378 10378 F DEBUG   :       #17 pc 00000000000c3c10  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+112) (BuildId: 6a12fb8c62f84cd3689f4044ef042df1)
+12-05 14:45:47.754 10378 10378 F DEBUG   : 
+12-05 14:45:47.754 10378 10378 F DEBUG   : Note: To display stack pointer information, use the pbtombstone tool:
+12-05 14:45:47.754 10378 10378 F DEBUG   :         pbtombstone --display-sp tombstone_XX.pb
+12-05 14:45:47.760   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.760   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.760   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.760   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.764   390   390 E tombstoned: Tombstone written to: tombstone_30
+12-05 14:45:47.768  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.770 10335 10335 I aebt    : SslGuard completed installation.
+12-05 14:45:47.808  9119  9119 D VRI[ComponentActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-05 14:45:47.814  1638  1638 D RecentsView: onTaskRemoved: 25, not handling task stack changes
+12-05 14:45:47.815  1638  1638 D TopTaskTracker: onTaskRemoved: 25
+12-05 14:45:47.815  1638  1638 D RecentsView: onTaskRemoved: 25, not handling task stack changes
+12-05 14:45:47.822  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.825  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.826   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.829   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.829   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.835   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.840   686   708 I ActivityTaskManager: Displayed com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +208ms
+12-05 14:45:47.844   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.844   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.844   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.844   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.844   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.855  1638  1678 D LauncherAmbientCueVM: recalculateStates: isRootAttached=false (isTestMode=false, hasActions=false, isAmbientCueEnabled=true, isNotDeactivated=true, isTaskFocused=false [focusedId=26, targetId=-1])
+12-05 14:45:47.859   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.859   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.859   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.859   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.859  1638  1679 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=25 windowingMode=1 user=0 lastActiveTime=342323 lastFocusedTime=0] null, [id=26 windowingMode=1 user=0 lastActiveTime=342523 lastFocusedTime=342401] null]
+12-05 14:45:47.865 10335 10335 I DialerInternalSemanticEventLogger: com.android.dialer.cui.impl.InternalSemanticEventLogger.handleEvent$<anonymous>:140 CUI event: APP_ON_CREATE; uniqueCallId: null
+12-05 14:45:47.866   550   575 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x786bcdc5f9e0) with descriptor: '(not cached)'
+12-05 14:45:47.873 10385 10385 I flags_health_check: ServerConfigurableFlagsReset reset_mode value: 1
+12-05 14:45:47.873 10385 10385 I flags_health_check: ServerConfigurableFlagsReset updatable crashing detected, resetting flags.
+12-05 14:45:47.874  1638  1638 D ViewRootImpl: Skipping stats log for color mode
+12-05 14:45:47.874  1638  1638 D BaseActivity: Launcher flags updated: [state_started] +[state_started]
+12-05 14:45:47.874  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[state_resumed|state_user_active]
+12-05 14:45:47.876  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[]
+12-05 14:45:47.876  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] +[state_deferred_resumed]
+12-05 14:45:47.876  1638  1638 D StatsLog: LAUNCHER_ONRESUME
+12-05 14:45:47.877   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.877   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.877   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.877   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.878  1638  1638 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-05 14:45:47.880  1638  1638 I Surface : Creating surface for consumer unnamed-1638-54 with slotExpansion=1 for 64 slots
+12-05 14:45:47.881  1638  1638 I Surface : Creating surface for consumer VRI[NexusLauncherActivity]#15(BLAST Consumer)15 with slotExpansion=1 for 64 slots
+12-05 14:45:47.883  1638  1638 D BaseDepthController: setSurface:
+12-05 14:45:47.883  1638  1638 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-05 14:45:47.883  1638  1638 D BaseDepthController: 	mBaseSurface: Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#429)/@0x9f40e27
+12-05 14:45:47.883  1638  1638 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#429)/@0x9f40e27 applyImmediately: false
+12-05 14:45:47.885  1638  1638 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{26418d4 V.ED..... .......D 0,0-1080,2400 #7f0a0499 app:id/workspace}, com.android.launcher3.Hotseat{c275a7d V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-05 14:45:47.888  1638  1681 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-05 14:45:47.893  1638  1647 W System  : A resource failed to call release. 
+12-05 14:45:47.893  1638  1647 W System  : A resource failed to call release. 
+12-05 14:45:47.893  1638  1647 W System  : A resource failed to call release. 
+12-05 14:45:47.893  2133  2445 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-05 14:45:47.894  2133  2445 I AiAiEcho: EchoTargets: 
+12-05 14:45:47.894  2133  2445 I AiAiEcho: Filtered by AiAi flag check: 
+12-05 14:45:47.894  2133  2445 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-05 14:45:47.895   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.895   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.895   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.895   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.897  2133  2445 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-05 14:45:47.900  2133  2445 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-05 14:45:47.910   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.910   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.910   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.910   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.912  1335  1636 D WallpaperService: onVisibilityChanged(true): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@4bc14ff
+12-05 14:45:47.925  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.926  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@60d8083 in: STOPPED
+12-05 14:45:47.926  9119  9119 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=androidx.activity.ComponentActivity@60d8083
+12-05 14:45:47.928   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.928   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.928   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.928   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.928   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.928  1638  1638 D SsBaseTemplateCard: Passed-in item info is null
+12-05 14:45:47.928  1638  1638 D SsBaseTemplateCard: Passed-in item info is null
+12-05 14:45:47.928  1638  1638 D SsBaseTemplateCard: Passed-in item info is null
+12-05 14:45:47.928  1638  1638 D SsBaseTemplateCard: Passed-in item info is null
+12-05 14:45:47.928  1638  1638 I SsBaseTemplateCard: Secondary card pane is null
+12-05 14:45:47.929 10335 10376 I DialerGmsFlagCommitter: com.android.dialer.phenotype.GmsFlagCommitter.commit:52 flags committing
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.936   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.938   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.938   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.952  1638  1638 D LauncherStateManager: StateManager.createAtomicAnimation: fromState: Normal, toState: Normal, partial trace:
+12-05 14:45:47.952  1638  1638 D LauncherStateManager: 	at com.android.quickstep.util.ScalingWorkspaceRevealAnim.<init>(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:69)
+12-05 14:45:47.952  1638  1638 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager$2.onHomeVisibilityChanged(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:45)
+12-05 14:45:47.952  1638  1638 D LauncherStateManager: 	at com.android.quickstep.HomeVisibilityState$init$1$onHomeVisibilityChanged$1.run(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:63)
+12-05 14:45:47.952  1638  1638 D AllAppsTransitionController: shouldProtectHeader: false skipScrim: true state: Normal stateManager.getState(): Normal
+12-05 14:45:47.953  1638  1638 D KeyboardInsetsHandler: removePendingImeController: pendingImeController=null
+12-05 14:45:47.954  1638  1638 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#429)/@0x9f40e27 applyImmediately: false
+12-05 14:45:47.954  1638  1638 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{26418d4 V.ED..... ......ID 0,0-1080,2400 #7f0a0499 app:id/workspace}, com.android.launcher3.Hotseat{c275a7d V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-05 14:45:47.954  1638  1638 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#429)/@0x9f40e27 applyImmediately: false
+12-05 14:45:47.954  1638  1638 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{26418d4 V.ED..... ......ID 0,0-1080,2400 #7f0a0499 app:id/workspace}, com.android.launcher3.Hotseat{c275a7d V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-05 14:45:47.954  1638  1638 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#429)/@0x9f40e27 applyImmediately: false
+12-05 14:45:47.954  1638  1638 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{26418d4 V.ED..... ......ID 0,0-1080,2400 #7f0a0499 app:id/workspace}, com.android.launcher3.Hotseat{c275a7d V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-05 14:45:47.954  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active|state_transition_active] +[state_transition_active]
+12-05 14:45:47.954  1638  1638 D LauncherStateManager: StateManager.onStateTransitionStart: state: Normal
+12-05 14:45:47.954  1638  1638 D ConnectorStatusChecker: Connector disabled by search config flag.
+12-05 14:45:47.954  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.960   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.960   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.960   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.960   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.960   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.961  1638  1638 D ScalingWorkspaceRevealAnim: onAnimationEnd, workspace and hotseat are visible
+12-05 14:45:47.961  1638  1638 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#429)/@0x9f40e27 applyImmediately: false
+12-05 14:45:47.961  1638  1638 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{26418d4 V.ED..... ......ID 0,0-1080,2400 #7f0a0499 app:id/workspace}, com.android.launcher3.Hotseat{c275a7d V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-05 14:45:47.961  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] -[state_transition_active]
+12-05 14:45:47.962  1638  1638 D LauncherStateManager: StateManager.onStateTransitionEnd: state: Normal
+12-05 14:45:47.962  1638  1638 D RecentsView: reset - mEnableDrawingLiveTile: false, mRecentsAnimationController: null
+12-05 14:45:47.962  1638  1638 D ActivityAllAppsContainerView: rebindAdapters: force: false
+12-05 14:45:47.962  1638  1638 D ActivityAllAppsContainerView: rebindAdapters: Not needed.
+12-05 14:45:47.962  1638  1638 D ConnectorStatusChecker: Connector disabled by search config flag.
+12-05 14:45:47.966  1638  1638 D ConnectorStatusChecker: Connector disabled by search config flag.
+12-05 14:45:47.971   686  1738 I Surface : Creating surface for consumer unnamed-686-24 with slotExpansion=1 for 64 slots
+12-05 14:45:47.971   686  1738 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-686-24 with slotExpansion=1 for 64 slots
+12-05 14:45:47.971   686  1738 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-05 14:45:47.976  1335  1335 W mapper.ranchu: freeBuffer:503: 1 read locks leaked, id=350
+12-05 14:45:47.977   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.977   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.977   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.977   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.977   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.993  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:47.993   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.993   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.993   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.993   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:47.993   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.000 10335 10335 I DialerShortcutsJobScheduler: com.android.dialer.shortcuts.ShortcutsJobScheduler.schedule:55 schedule
+12-05 14:45:48.003  1638  1638 D LauncherStateManager: StateManager.createAtomicAnimation: fromState: Normal, toState: Normal, partial trace:
+12-05 14:45:48.003  1638  1638 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:19)
+12-05 14:45:48.003  1638  1638 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:10)
+12-05 14:45:48.003  1638  1638 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:842)
+12-05 14:45:48.003  1638  1638 D AllAppsTransitionController: shouldProtectHeader: false skipScrim: true state: Normal stateManager.getState(): Normal
+12-05 14:45:48.003  1638  1638 D KeyboardInsetsHandler: removePendingImeController: pendingImeController=null
+12-05 14:45:48.004  1638  1638 D b/311077782: LauncherAnimationRunner.setAnimation
+12-05 14:45:48.004  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active|state_transition_active] +[state_transition_active]
+12-05 14:45:48.005  1638  1638 D LauncherStateManager: StateManager.onStateTransitionStart: state: Normal
+12-05 14:45:48.005  1638  1638 D ConnectorStatusChecker: Connector disabled by search config flag.
+12-05 14:45:48.006  1638  1638 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+12-05 14:45:48.008  1638  1679 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=25 windowingMode=1 user=0 lastActiveTime=342323 lastFocusedTime=0] null, [id=26 windowingMode=1 user=0 lastActiveTime=342523 lastFocusedTime=342401] null]
+12-05 14:45:48.011   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.011   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.011   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.011   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.011  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] -[state_transition_active]
+12-05 14:45:48.011   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.011   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.011  1638  1638 D LauncherStateManager: StateManager.onStateTransitionEnd: state: Normal
+12-05 14:45:48.011  1638  1638 D RecentsView: reset - mEnableDrawingLiveTile: false, mRecentsAnimationController: null
+12-05 14:45:48.011  1638  1638 D ActivityAllAppsContainerView: rebindAdapters: force: false
+12-05 14:45:48.011  1638  1638 D ActivityAllAppsContainerView: rebindAdapters: Not needed.
+12-05 14:45:48.012  1638  1638 D ConnectorStatusChecker: Connector disabled by search config flag.
+12-05 14:45:48.012  1638  1638 D ConnectorStatusChecker: Connector disabled by search config flag.
+12-05 14:45:48.018  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] +[state_window_focused]
+12-05 14:45:48.025  1638  1638 D ExtendedEditText: onWindowFocusChanged: hasWindowFocus=true
+12-05 14:45:48.026   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.026   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.026   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.026   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.026   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.027   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.027   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.029 10335 10389 I DialerLoggingTelephonyCache: com.google.android.callingshared.logging.telephony.LoggingTelephonyCache.setUpNetworkMemoize:122 getNetworkOperatorName
+12-05 14:45:48.039   686  1738 E ConsumerBase: [ImageReader-864x1920f1m1-686-24] abandonLocked: ConsumerBase is abandoned!
+12-05 14:45:48.043 10008 10008 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-05 14:45:48.044   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.044   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.044   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.044   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.044   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.048   686  1285 I Surface : Creating surface for consumer unnamed-686-25 with slotExpansion=1 for 64 slots
+12-05 14:45:48.048   686  1285 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-686-25 with slotExpansion=1 for 64 slots
+12-05 14:45:48.048   686  1285 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-05 14:45:48.054   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.054   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.060   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.060   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.060   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.060   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.063 10335 10335 I DialerFlags: com.android.dialer.phenotype.Flags.registerDialerMendelConfigPackage:147 phenotype register status: true
+12-05 14:45:48.063 10335 10335 I DialerMainActivityStartupMonitor: com.android.dialer.startup.mainactivitystartup.MainActivityStartupMonitor.onApplicationCreated$<anonymous>:32 mainActivityCreated: false
+12-05 14:45:48.068 10335 10389 I DialerLoggingTelephonyCache: com.google.android.callingshared.logging.telephony.LoggingTelephonyCache.setUpNetworkMemoize:131 getNetworkCountryIso
+12-05 14:45:48.072 10335 10389 I DialerLoggingTelephonyCache: com.google.android.callingshared.logging.telephony.LoggingTelephonyCache.setUpNetworkMemoize:140 getNetworkOperator
+12-05 14:45:48.075 10012 10012 I SubtypeOperator: SubtypeOperator$1.onUnbindInput():43 
+12-05 14:45:48.076 10335 10384 I DialerLocaleProvider: com.android.dialer.callrecording.impl.localeprovider.LocaleProvider.getNetworkCountryMatchesSimCountryInternal:163 NetworkCountryCode: US, SimCountryIso: US
+12-05 14:45:48.077   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.077   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.077   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.077   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.077   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.077   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.080 10335 10384 I DialerLegacyCountryDetector: com.android.dialer.location.LegacyCountryDetector.getCurrentPhysicalCountryIso:143 returning Redacted-2-chars
+12-05 14:45:48.081 10335 10384 I DialerLocaleProvider: com.android.dialer.callrecording.impl.localeprovider.LocaleProvider.getSupportedLocaleFromCountryCode:174 checking whether country US is supported by builtInAudio for start/end audio
+12-05 14:45:48.081 10335 10384 I DialerLocaleProvider: com.android.dialer.callrecording.impl.localeprovider.LocaleProvider.getSupportedLocaleFromCountryCode:185 country US not supported by builtInAudio
+12-05 14:45:48.082 10335 10384 I DialerLegacyCountryDetector: com.android.dialer.location.LegacyCountryDetector.getCurrentPhysicalCountryIso:143 returning Redacted-2-chars
+12-05 14:45:48.082 10335 10384 I DialerTtsLocaleProvider: com.android.dialer.audio.audioinjector.localeprovider.TtsLocaleProvider$Companion.getSupportedLocaleFromCountryCode:78 checking whether country US is supported by TTS for start/end audio
+12-05 14:45:48.082 10335 10384 I DialerTtsLocaleProvider: com.android.dialer.audio.audioinjector.localeprovider.TtsLocaleProvider$Companion.getSupportedLocaleFromCountryCode:89 country US not supported by TTS
+12-05 14:45:48.082 10335 10384 I DialerCanRecord: com.android.dialer.callrecording.impl.canrecord.CanRecord.canRecordCall:87 Call recording is disabled in the current country
+12-05 14:45:48.082 10335 10384 I DialerCallRecordingStartupListener: com.android.dialer.callrecording.startup.CallRecordingStartupListener.onApplicationStartup:71 not prewarming TTS
+12-05 14:45:48.086 10335 10335 I DialerInternalSemanticEventLogger: com.android.dialer.cui.impl.InternalSemanticEventLogger.handleEvent$<anonymous>:140 CUI event: APP_ON_CREATE_RUNNABLE_COMPLETED_BEFORE_MAIN_ACTIVITY_CREATED; uniqueCallId: null
+12-05 14:45:48.091   686   894 W InputChannel-JNI: Channel already disposed.
+12-05 14:45:48.093 10012 10012 I SubtypeOperator: SubtypeOperator$1.onBindInput():33 
+12-05 14:45:48.100 10012 10012 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2361 
+12-05 14:45:48.101 10008 10008 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-05 14:45:48.102 10012 10012 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1532 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-05 14:45:48.102 10012 10068 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-05 14:45:48.102 10012 10012 W LatinIMEBase: LatinIMEBase.updateInputViewCoverNavigation():321 Null input view, cannot update padding!
+12-05 14:45:48.103 10008 10047 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: null
+12-05 14:45:48.106 10008 10008 D ViewRootImpl: Skipping stats log for color mode
+12-05 14:45:48.107 10012 10074 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-05 14:45:48.113  1706  5894 I GetConfigSnapshotOp: (REDACTED) Succeeded but not registered: %s
+12-05 14:45:48.114   686  1285 E ConsumerBase: [ImageReader-864x1920f1m1-686-25] abandonLocked: ConsumerBase is abandoned!
+12-05 14:45:48.115  1638  1638 D RecentsView: onTaskRemoved: 26, not handling task stack changes
+12-05 14:45:48.115  1638  1638 D TopTaskTracker: onTaskRemoved: 26
+12-05 14:45:48.115  1638  1638 D RecentsView: onTaskRemoved: 26, not handling task stack changes
+12-05 14:45:48.119  9119  9119 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-05 14:45:48.120  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:45:48.120  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@60d8083 in: DESTROYED
+12-05 14:45:48.120  9119  9119 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-05 14:45:48.123 10335 10335 I DialerDefaultProcessValidator: com.google.apps.tiktok.contrib.work.impl.DefaultProcessValidator.validateAsynchronouslyAndMaybeCrash:68 Validating WorkManager process
+12-05 14:45:48.124  9119  9119 D ViewRootImpl: Skipping stats log for color mode
+12-05 14:45:48.124  9119  9176 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@dd527f6]
+12-05 14:45:48.125 10335 10389 I DialerLoggingTelephonyCache: com.google.android.callingshared.logging.telephony.LoggingTelephonyCache.setUpNetworkMemoize:176 getSimCarrierIdName
+12-05 14:45:48.125 10335 10383 I DialerDefaultProcessValidator: com.google.apps.tiktok.contrib.work.impl.DefaultProcessValidator.validateInternal:99 Processes: NONE, true, com.google.android.dialer, com.google.android.dialer
+12-05 14:45:48.126 10335 10389 I DialerLoggingTelephonyCache: com.google.android.callingshared.logging.telephony.LoggingTelephonyCache.setUpNetworkMemoize:186 getSimCountryIso
+12-05 14:45:48.126   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.126   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.126   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.126   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:45:48.126 10335 10335 D WM-PackageManagerHelper: Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+12-05 14:45:48.127 10335 10335 D WM-Schedulers: Created SystemJobScheduler and enabled SystemJobService
+12-05 14:45:48.128 10335 10383 D WM-ForceStopRunnable: The default process name was not specified.
+12-05 14:45:48.128 10335 10383 D WM-ForceStopRunnable: Performing cleanup operations.
+12-05 14:45:48.130 10335 10384 I DialerInternalSemanticEventLogger: com.android.dialer.cui.impl.InternalSemanticEventLogger.processPotentialCancelEvent:226 Cancelled logging CUI AppStartToMainActivity to GIL due to cancelEvent
+12-05 14:45:48.133 10335 10390 I DialerShortcutsJobScheduler: com.android.dialer.shortcuts.ShortcutsJobScheduler.scheduleJobInternal:82 job already scheduled.
+12-05 14:45:48.136  9119  9176 I TestRunner: finished: cancelledOcrDoesNotInstallStaleResultAfterLogout(com.example.doan24_thu7.AutomaticAiDeviceTest)

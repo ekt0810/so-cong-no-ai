@@ -8,14 +8,13 @@ object VietQr {
     }
     fun payload(settings: BankSettings, amount: Long, reference: String): String {
         require(settings.validationError() == null) { settings.validationError() ?: "Invalid bank" }
-        // Zero means an open amount QR for a customer who has no outstanding order yet.
-        require(amount in 0..MoneyInput.MAX)
+        require(amount in 1..MoneyInput.MAX)
         val memo = normalizeText(reference).uppercase(java.util.Locale.ROOT)
             .replace(Regex("[^A-Z0-9 ]"), " ").replace(Regex(" +"), " ").trim().take(50)
         val account = tlv("00", settings.bankBin) + tlv("01", settings.accountNumber)
         val merchant = tlv("00", "A000000727") + tlv("01", account) + tlv("02", "QRIBFTTA")
-        val body = tlv("00", "01") + tlv("01", if(amount == 0L) "11" else "12") + tlv("38", merchant) +
-            tlv("53", "704") + (if(amount > 0) tlv("54", amount.toString()) else "") + tlv("58", "VN") +
+        val body = tlv("00", "01") + tlv("01", "12") + tlv("38", merchant) +
+            tlv("53", "704") + tlv("54", amount.toString()) + tlv("58", "VN") +
             tlv("62", tlv("08", memo)) + "6304"
         return body + crc16(body)
     }

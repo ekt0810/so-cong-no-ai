@@ -1,0 +1,25 @@
+{
+  "version": "7.0-AI",
+  "versionCode": 8,
+  "backupSchema": 4,
+  "verifiedOn": "2026-12-05",
+  "unitTests": 119,
+  "androidDistinctTests": 52,
+  "totalDistinctTests": 171,
+  "finalUiRerun": 7,
+  "lintErrors": 0,
+  "lintWarnings": 49,
+  "lintHints": 1,
+  "device": "Android 17 API 37.2 x86_64 16KB emulator; no physical ARM64 phone tested",
+  "firmware": "unchanged from compiled v6; protocol tested with mock; no physical ESP32 tested",
+  "statement": {
+    "rows": 7,
+    "total": 22000000,
+    "paid": 13500000,
+    "remaining": 8500000
+  },
+  "receiptVnd": 2000000,
+  "voidedReceiptVnd": 1500000,
+  "recovery": "validated previous file + corrupt fixture preservation + UI confirmation tested",
+  "postFullSuiteChanges": "recovery screen text and hiding unreadable dashboard; build/lint and 7 UI tests rerun"
+}

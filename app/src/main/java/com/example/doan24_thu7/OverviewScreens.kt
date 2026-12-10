@@ -37,20 +37,21 @@ fun TopBar(vm:DebtViewModel) {
     TopAppBar(
         title={Column {
             Text(if(vm.screen==Screen.HOME) "Sổ Công Nợ" else titleOf(vm.screen),fontSize=19.sp,fontWeight=FontWeight.Bold)
-
+            if(vm.screen==Screen.HOME) Text("Quản lý rõ ràng. Kinh doanh an tâm.",fontSize=11.sp,color=TextMuted)
         }},
         navigationIcon={
             if(vm.canGoBack) IconButton(onClick={vm.back()}) { Icon(Icons.Default.ArrowBack,"Quay lại") }
             else Box(Modifier.padding(start=20.dp,end=10.dp)) { BrandMark(Modifier.size(36.dp)) }
         },
         actions={
-            if(vm.screen!=Screen.SEARCH) IconButton(onClick={vm.open(Screen.SEARCH)}) { Icon(Icons.Default.Search,"Tìm trong sổ",tint=Teal) }
             IconButton(onClick={vm.reminderTab=2;vm.open(Screen.AI_REMINDER)}) { Icon(Icons.Default.Settings,"Cài đặt ứng dụng",tint=TextMuted) }
             Box {
                 IconButton(onClick={menu=true}) { Icon(Icons.Default.AccountCircle,"Tài khoản",tint=Teal) }
                 DropdownMenu(expanded=menu,onDismissRequest={menu=false}) {
                     DropdownMenuItem(text={Column { Text(vm.currentUser?.name.orEmpty(),fontWeight=FontWeight.Bold);Text(if(vm.isAdmin) "Quản lý" else "Nhân viên",fontSize=12.sp,color=TextMuted) }},onClick={menu=false})
                     HorizontalDivider(color=Line)
+                    DropdownMenuItem(text={Text("Danh mục mặt hàng")},onClick={menu=false;vm.open(Screen.CATALOG)})
+                    if(vm.isAdmin) DropdownMenuItem(text={Text("Nhật ký hoạt động")},onClick={menu=false;vm.open(Screen.AUDIT)})
                     DropdownMenuItem(text={Text("Đăng xuất",color=Rose)},onClick={menu=false;vm.logout()})
                 }
             }
@@ -59,11 +60,11 @@ fun TopBar(vm:DebtViewModel) {
 }
 
 private fun navigationGroup(screen:Screen)=when(screen) {
-    Screen.CUSTOMER_FORM,Screen.CUSTOMER_DEBT,Screen.CUSTOMER_QR->Screen.CUSTOMERS
+    Screen.CUSTOMER_FORM,Screen.CUSTOMER_DEBT->Screen.CUSTOMERS
     Screen.ORDER_FORM,Screen.PAYMENT,Screen.PAYMENT_DONE->Screen.ORDERS
     Screen.ALERT_DETAIL->Screen.ALERTS
     Screen.AI_SCORING,Screen.AI_REMINDER->Screen.AI_TODAY
-    Screen.CASHBOOK,Screen.RECEIPT,Screen.SEARCH,Screen.STATS,Screen.DEVICE,Screen.DEVICE_OFFLINE->Screen.HOME
+    Screen.STATS,Screen.DEVICE,Screen.DEVICE_OFFLINE,Screen.CATALOG,Screen.AUDIT->Screen.HOME
     else->screen
 }
 
@@ -127,7 +128,7 @@ fun LoginScreen(vm:DebtViewModel) {
         Button(onClick={focus.clearFocus();vm.login()},modifier=Modifier.fillMaxWidth().height(54.dp)) {
             Text("Đăng nhập",fontSize=16.sp);Spacer(Modifier.width(12.dp));Icon(Icons.Default.ArrowForward,null,Modifier.size(18.dp))
         }
-        Text("Quản lý Công nợ · Phiên bản 4.4 OCR & VietQR",color=TextMuted,fontSize=11.sp,textAlign=TextAlign.Center,modifier=Modifier.fillMaxWidth().padding(top=8.dp))
+        Text("Quản lý Công nợ · Phiên bản 7.0 AI",color=TextMuted,fontSize=11.sp,textAlign=TextAlign.Center,modifier=Modifier.fillMaxWidth().padding(top=8.dp))
     }
 }
 
@@ -145,9 +146,12 @@ fun HomeScreen(vm:DebtViewModel) {
     val overdue=vm.overdueOrders()
     val upcoming=vm.upcomingOrders()
     val total=vm.orders.sumOf { it.remaining }
-    val dueToday = overdue.filter { it.daysOverdue == 0 }
-    val late = overdue.filter { it.daysOverdue > 0 }
     Page {
+        if(vm.storageError!=null) {
+            InfoBanner(vm.storageError!!,Rose)
+            if(vm.isAdmin) BackupPanel(vm) else Text("Cần quản lý đăng nhập để phục hồi sổ; chưa thể hiển thị số dư.",color=TextMuted)
+            return@Page
+        }
         Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween,verticalAlignment=Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text("Xin chào, ${vm.currentUser?.name.orEmpty()}",fontWeight=FontWeight.Bold,fontSize=20.sp)
@@ -164,39 +168,15 @@ fun HomeScreen(vm:DebtViewModel) {
             }
             Text(vnd(total),color=Color.White,fontSize=32.sp,lineHeight=40.sp,fontWeight=FontWeight.Bold,letterSpacing=(-1).sp)
             Text("${vm.customers.size} khách hàng · ${vm.orders.count { it.remaining>0 }} đơn còn dư nợ",color=Color(0xFFC3DFD9),fontSize=12.sp)
-            if (total > 0) {
-                Row(Modifier.fillMaxWidth().height(6.dp).clip(RoundedCornerShape(8.dp))) {
-                    listOf(late to Color(0xFFFF9C97), dueToday to Color(0xFFFFD683), upcoming to Color(0xFF8DD8C6)).forEach { (rows, tint) ->
-                        val amount = rows.sumOf { it.remaining }
-                        if (amount > 0) Spacer(Modifier.weight(amount.toFloat()/total.toFloat()).fillMaxHeight().background(tint))
-                    }
-                }
-                Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(12.dp)) {
-                    Text("Trễ hạn · ${late.size}",color=Color(0xFFFFB8AD),fontSize=12.sp,modifier=Modifier.clickable { vm.openOrders(5) })
-                    Text("Hôm nay · ${dueToday.size}",color=Color(0xFFFFD683),fontSize=12.sp,modifier=Modifier.clickable { vm.openOrders(4) })
-                    Text("Chưa hạn · ${upcoming.size}",color=Color(0xFFB2ECDD),fontSize=12.sp,modifier=Modifier.clickable { vm.openOrders(2) })
-                }
-            }
+            HorizontalDivider(color=Color.White.copy(alpha=.16f),modifier=Modifier.padding(vertical=3.dp))
             Row(Modifier.fillMaxWidth().clickable { vm.open(Screen.STATS) },horizontalArrangement=Arrangement.SpaceBetween) {
                 Text("Xem báo cáo công nợ",color=Color.White,fontSize=13.sp,fontWeight=FontWeight.Medium)
                 Icon(Icons.Default.ArrowForward,null,tint=Color.White,modifier=Modifier.size(18.dp))
             }
         }
         Row(horizontalArrangement=Arrangement.spacedBy(12.dp)) {
-            KpiCard("Đến hạn / quá hạn",vnd(vm.totalOverdue()),"${overdue.size} đơn cần xử lý  ›",Rose,Modifier.weight(1f).clickable { vm.openOrders(1) })
-            KpiCard("Chưa đến hạn",vnd(vm.totalUpcoming()),"${upcoming.size} đơn chờ thu  ›",Amber,Modifier.weight(1f).clickable { vm.openOrders(2) })
-        }
-        AppCard(onClick={vm.open(Screen.CASHBOOK)}) {
-            val receiptsToday = remember(vm.dataRevision,vm.today) { val date = DebtDates.display(vm.today); vm.payments.filter { it.paidOn == date } }
-            Row(verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
-                IconTile(Icons.Default.CheckCircle,Teal)
-                Column(Modifier.weight(1f)) {
-                    Text("Sổ thu tiền",fontWeight=FontWeight.Bold)
-                    Text("Hôm nay · ${receiptsToday.size} phiếu",fontSize=12.sp,color=TextMuted)
-                }
-                Text(vnd(receiptsToday.sumOf { it.amount }),color=Teal,fontWeight=FontWeight.Bold)
-                Icon(Icons.Default.KeyboardArrowRight,null,tint=TextMuted)
-            }
+            KpiCard("Đến hạn / quá hạn",vnd(vm.totalOverdue()),"${overdue.size} đơn cần xử lý",Rose,Modifier.weight(1f))
+            KpiCard("Sắp đến hạn",vnd(vm.totalUpcoming()),"${upcoming.size} đơn chưa đến hạn",Amber,Modifier.weight(1f))
         }
         Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(4.dp)) {
             QuickAction("Tạo đơn",Icons.Default.Add,Teal,Modifier.weight(1f)) { vm.openNewOrder() }
@@ -208,7 +188,7 @@ fun HomeScreen(vm:DebtViewModel) {
             Row(horizontalArrangement=Arrangement.spacedBy(12.dp),verticalAlignment=Alignment.CenterVertically) {
                 IconTile(Icons.Default.Star,Indigo)
                 Column(Modifier.weight(1f)) {
-                    Text("Việc cần làm hôm nay",fontWeight=FontWeight.Bold,fontSize=15.sp)
+                    Text("Một trợ lý, chủ động mỗi ngày",fontWeight=FontWeight.Bold,fontSize=15.sp)
                     Text(if(vm.intelligenceReady) "${vm.intelligence.actions.size} việc đề xuất từ dữ liệu của bạn" else "Đang cập nhật theo giao dịch…",fontSize=12.sp,color=TextMuted)
                 }
             }
@@ -228,12 +208,12 @@ fun HomeScreen(vm:DebtViewModel) {
                 IconTile(Icons.Default.Settings,TextMuted)
                 Column(Modifier.weight(1f)) {
                     Text("Thiết bị ESP32",fontWeight=FontWeight.SemiBold)
-                    Text(if (LocalCounter.current?.paired == true) LocalCounter.current?.host.orEmpty() else "Chưa ghép mạch",fontSize=11.sp,color=TextMuted)
+                    Text("${vm.device.name} · mô phỏng",fontSize=11.sp,color=TextMuted)
                 }
-                val counter = LocalCounter.current
-                StatusPill(if (counter?.paired == true) counter.status else "Minh họa", if(counter?.linked == true) Teal else Amber)
+                StatusPill(if(vm.device.online) "Đã kết nối" else "Ngoại tuyến",if(vm.device.online) Teal else Rose)
             }
         }
+        OperationsSummary(vm)
         if(vm.demoData) Text("Dữ liệu minh họa · giao dịch giả định để trình diễn AI",color=TextMuted,fontSize=11.sp)
     }
 }

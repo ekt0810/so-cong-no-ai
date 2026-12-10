@@ -1,0 +1,906 @@
+12-05 14:46:48.806  9119  9176 I TestRunner: started: nativePdfExportsVietnameseMultiPageAndEmptyReports(com.example.doan24_thu7.UpgradeDeviceTest)
+12-05 14:46:48.808 11845 11988 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-05 14:46:48.814 11845 11988 I NearbyDiscovery: (REDACTED) DiscoveryController, showNotification, itemSize=%s
+12-05 14:46:48.817 11845 11877 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-05 14:46:48.817 11845 11877 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+12-05 14:46:48.830 11845 11988 I NearbyDiscovery: (REDACTED) Show notifications: %d total, no changes since last shown, no-op.
+12-05 14:46:48.831  9119  9176 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@8b51d4f]
+12-05 14:46:48.837  9119  9176 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-05 14:46:48.852   686  1213 D ConnectivityService: NetReassign [no changes] [c 0] [a 1] [i 3]
+12-05 14:46:48.853 11845 11938 I NearbyMediums: Wifi changed new SSID: "AndroidWifi"
+12-05 14:46:48.853 11845 11938 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-05 14:46:48.864   686  1552 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@4127259f does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-05 14:46:48.873  1638  1638 D RecentsView: onTaskDisplayChanged: 49, new displayId = 0
+12-05 14:46:48.877   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.877   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.877   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.877   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.898   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.898   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.906   550  1038 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x786bcdc75930) with descriptor: '(not cached)'
+12-05 14:46:48.910   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.910   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.910   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.910   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.936  1638  1638 D TopTaskTracker: handleTaskMovedToFront: TaskInfo{userId=0 taskId=49 effectiveUid=10230 seqId=0 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=com.example.doan24_thu7/androidx.activity.ComponentActivity } baseActivity=ComponentInfo{com.example.doan24_thu7/androidx.activity.ComponentActivity} topActivity=ComponentInfo{com.example.doan24_thu7/androidx.activity.ComponentActivity} origActivity=null realActivity=ComponentInfo{com.example.doan24_thu7/androidx.activity.ComponentActivity} realActivityIsAppLockEnabled=false numActivities=1 lastActiveTime=403556 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@c8721de} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{18f3fbf androidx.activity.ComponentActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isInteractive=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0 idealTaskOrientation=-1} topActivityMainWindowFrame=null}
+12-05 14:46:48.944  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] -[]
+12-05 14:46:48.946   686  1811 D ConnectivityService: requestNetwork for uid/pid:10228/11845 activeRequest: null callbackRequest: 395 [NetworkRequest [ TRACK_DEFAULT id=396, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ], NetworkRequest [ REQUEST id=397, [ Transports: SATELLITE Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10228 RequestorUid: 10228 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-05 14:46:48.951  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused] -[state_user_active]
+12-05 14:46:48.954  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_window_focused] -[state_resumed|state_deferred_resumed]
+12-05 14:46:48.956   686  3121 W InputChannel-JNI: Channel already disposed.
+12-05 14:46:48.958  1638  1638 W SplitSelectStateCtor: Missing session instanceIds
+12-05 14:46:48.958  1638  1638 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-05 14:46:48.961   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.961   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.961   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.961   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.978   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.978   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.978   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.978   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:48.992  1335  1479 I Surface : Creating surface for consumer unnamed-1335-43 with slotExpansion=1 for 64 slots
+12-05 14:46:48.996  1335  1479 I Surface : Creating surface for consumer VRI[doan24_thu7]#43(BLAST Consumer)43 with slotExpansion=1 for 64 slots
+12-05 14:46:49.001  9119  9364 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-05 14:46:49.004  9119  9364 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-05 14:46:49.029   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.029   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.029   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.029   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.040  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@949b199 in: PRE_ON_CREATE
+12-05 14:46:49.041  9119  9119 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-05 14:46:49.048   686  1213 D ConnectivityService: NetReassign [396 : null → 101] [c 0] [a 46] [i 41]
+12-05 14:46:49.051  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:46:49.055  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:46:49.061  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@949b199 in: CREATED
+12-05 14:46:49.065  9119  9119 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=androidx.activity.ComponentActivity@949b199
+12-05 14:46:49.068  9119  9364 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-05 14:46:49.072   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.073  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@949b199 in: STARTED
+12-05 14:46:49.073  9119  9119 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=androidx.activity.ComponentActivity@949b199
+12-05 14:46:49.080  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@949b199 in: RESUMED
+12-05 14:46:49.080  9119  9119 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=androidx.activity.ComponentActivity@949b199
+12-05 14:46:49.082  9119  9364 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-05 14:46:49.148  1638  1638 D BaseActivity: Launcher flags updated: [state_started] -[state_window_focused]
+12-05 14:46:49.152  1638  1638 D ExtendedEditText: onWindowFocusChanged: hasWindowFocus=false
+12-05 14:46:49.152  1638  1638 D ExtendedEditText: resetConnectionAndPendingStates
+12-05 14:46:49.152  1638  1638 D ExtendedEditText: resetConnectionState
+12-05 14:46:49.161   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.161   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.161   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.162   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.162   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.185   686  1550 W InputChannel-JNI: Channel already disposed.
+12-05 14:46:49.189  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:46:49.198   686   859 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@b01b38d4 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-05 14:46:49.211   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.211   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.211   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.211   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.219  1638  1679 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=48 windowingMode=1 user=0 lastActiveTime=373672 lastFocusedTime=0] null, [id=49 windowingMode=1 user=0 lastActiveTime=403664 lastFocusedTime=0] null]
+12-05 14:46:49.220  9119  9119 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@161a90e
+12-05 14:46:49.220  9119  9119 D VRI[ComponentActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-05 14:46:49.232  9119  9386 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.app.Activity$$ExternalSyntheticLambda0@161a90e
+12-05 14:46:49.236   488   488 D Zygote  : Forked child process 12029
+12-05 14:46:49.237  9119  9119 I Surface : Creating surface for consumer unnamed-9119-22 with slotExpansion=1 for 64 slots
+12-05 14:46:49.240  9119  9119 I Surface : Creating surface for consumer VRI[ComponentActivity]#22(BLAST Consumer)22 with slotExpansion=1 for 64 slots
+12-05 14:46:49.244 12029 12029 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10145/pid_12029
+12-05 14:46:49.262   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:46:49.269   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.269   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.269   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.269   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.269   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.276 12029 12029 I Zygote  : Process 12029 created for com.google.android.partnersetup
+12-05 14:46:49.277 12029 12029 I id.partnersetup: Using generational CollectorTypeCMC GC.
+12-05 14:46:49.300   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.300   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.300   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.300   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.305  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:46:49.313  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:46:49.314  1638  1638 D TopTaskTracker: handleTaskMovedToFront: TaskInfo{userId=0 taskId=49 effectiveUid=10230 seqId=0 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=com.example.doan24_thu7/androidx.activity.ComponentActivity } baseActivity=ComponentInfo{com.example.doan24_thu7/androidx.activity.ComponentActivity} topActivity=ComponentInfo{com.example.doan24_thu7/androidx.activity.ComponentActivity} origActivity=null realActivity=ComponentInfo{com.example.doan24_thu7/androidx.activity.ComponentActivity} realActivityIsAppLockEnabled=false numActivities=1 lastActiveTime=403664 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@c8721de} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{a420651 androidx.activity.ComponentActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isInteractive=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0 idealTaskOrientation=-1} topActivityMainWindowFrame=null}
+12-05 14:46:49.319   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.319 12029 12029 W id.partnersetup: Unexpected CPU variant for x86: x86_64.
+12-05 14:46:49.319 12029 12029 W id.partnersetup: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-05 14:46:49.319   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.323   322 12031 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:49.332   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.345   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.345   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.345   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.345   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.345   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.377 12029 12029 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-05 14:46:49.392 11845 11887 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-05 14:46:49.410   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.445   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.445   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.445   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.445   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.445   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:49.447 12029 12029 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+12-05 14:46:49.456 12029 12029 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libavf.so:libbinder_ndk.so:libc.so:libcamera_metadata.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libnpumanager.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so:libwrapfd.so
+12-05 14:46:49.456 12029 12029 D nativeloader: Configuring product-clns-9 for unbundled product apk /product/priv-app/PartnerSetupPrebuilt/PartnerSetupPrebuilt.apk. target_sdk_version=36, uses_libraries=, library_path=/product/priv-app/PartnerSetupPrebuilt/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.partnersetup:/product/lib64:/system/product/lib64
+12-05 14:46:49.461 12029 12029 D nativeloader: InitVndkspLibrariesProduct: VNDK is deprecated with product
+12-05 14:46:49.492  1638  1678 D LauncherAmbientCueVM: recalculateStates: isRootAttached=false (isTestMode=false, hasActions=false, isAmbientCueEnabled=true, isNotDeactivated=true, isTaskFocused=false [focusedId=49, targetId=-1])
+12-05 14:46:49.496  1335  1636 D WallpaperService: onVisibilityChanged(false): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@4bc14ff
+12-05 14:46:49.500  1638  1638 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-05 14:46:49.512  1638  1638 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-05 14:46:49.522 12029 12029 V GraphicsEnvironment: Currently set values for:
+12-05 14:46:49.522 12029 12029 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-05 14:46:49.522 12029 12029 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-05 14:46:49.522 12029 12029 V GraphicsEnvironment: com.google.android.partnersetup is not listed in per-application setting
+12-05 14:46:49.523 12029 12029 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-05 14:46:49.549 12029 12029 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-05 14:46:49.662 12029 12029 W JobInfo : Job 'com.google.android.partnersetup/.PhenotypeJobService#1' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:46:49.668   686  3121 W JobInfo : Job 'com.google.android.partnersetup/.PhenotypeJobService#1' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:46:49.794 11991 12014 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.nfc.INfc/default (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+12-05 14:46:49.804   322 12047 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:49.939 11845 11968 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-05 14:46:50.013   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.032   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.032   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.032   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.053   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.053   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.053  9119  9362 I HWUI    : Davey! duration=852ms; Flags=1, FrameTimelineVsyncId=40754, IntendedVsync=403845302266, Vsync=403895302261, InputEventId=0, HandleInputStart=403906303300, AnimationStart=403906329500, PerformTraversalsStart=403906367800, DrawStart=403979636800, FrameDeadline=403861968932, FrameStartTime=403906281300, FrameInterval=16666665, WorkloadTarget=16666666, AnimationTime=403895302261, AnimationCounter=-1, SyncQueued=403980767200, SyncStart=403982113600, IssueDrawCommandsStart=403982231200, SwapBuffers=404072926500, FrameCompleted=404699396900, DequeueBufferDuration=39100, QueueBufferDuration=513600, GpuCompleted=404699396900, SwapBuffersCompleted=404690025600, DisplayPresentTime=1224065679644, CommandSubmissionCompleted=404072926500, 
+12-05 14:46:50.053   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.053   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.068   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.081   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.081   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.081   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.124 11845 11853 I GservicesProvider: Gservices pushing to system: true; secure/global: true
+12-05 14:46:50.134   686   708 I ActivityTaskManager: Displayed com.example.doan24_thu7/androidx.activity.ComponentActivity for user 0: +1s276ms
+12-05 14:46:50.162   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.199   686  1550 W ApplicationInfo: Large ApplicationInfo parcel: size=16440 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-05 14:46:50.199   686  1550 W PackageInfo: Large parcel: size=16704 pkg=com.google.android.googlequicksearchbox uid=10156 prevAllowSquashing=false
+12-05 14:46:50.210   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.210   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.210   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.210   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.244   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.244   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.244   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.244   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.246  1638  1638 D BaseActivity: Launcher flags updated: [] -[state_started]
+12-05 14:46:50.246  1638  1638 D BaseDepthController: setSurface:
+12-05 14:46:50.246  1638  1638 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-05 14:46:50.246  1638  1638 D BaseDepthController: 	mBaseSurface: null
+12-05 14:46:50.246  1638  1638 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-05 14:46:50.248  1638  1638 D LauncherStateManager: StateManager.goToState: fromState: Normal, toState: Normal, partial trace:
+12-05 14:46:50.248  1638  1638 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:26)
+12-05 14:46:50.248  1638  1638 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:35)
+12-05 14:46:50.248  1638  1638 D LauncherStateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 27a598f2914f3177f1fa84de7e2b1581f1c63e610e884b594a57bc1d76c4a32b:31)
+12-05 14:46:50.248  1638  1638 D LauncherStateManager: StateManager.onRepeatStateSetAborted: state: Normal
+12-05 14:46:50.248  1638  1638 D KeyboardStateManager: hideKeyboard
+12-05 14:46:50.248  1638  1638 D KeyboardStateManager: isImeShown: false
+12-05 14:46:50.248  1638  1638 D StatsLog: LAUNCHER_ONSTOP
+12-05 14:46:50.268   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.271  1638  1638 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-05 14:46:50.278   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.279   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.279   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.279   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.295   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.295   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.296   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.296   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.323   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:46:50.331   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.336 11374 11374 I SubtypeOperator: SubtypeOperator$1.onUnbindInput():43 
+12-05 14:46:50.345 11845 11988 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-05 14:46:50.346 11374 11374 I SubtypeOperator: SubtypeOperator$1.onBindInput():33 
+12-05 14:46:50.350   686  1393 W InputChannel-JNI: Channel already disposed.
+12-05 14:46:50.353   322 12049 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:50.354 11845 11988 I NearbyDiscovery: (REDACTED) DiscoveryController, showNotification, itemSize=%s
+12-05 14:46:50.355 11845 11988 I NearbyDiscovery: (REDACTED) Show notifications: %d total, no changes since last shown, no-op.
+12-05 14:46:50.358 11374 11374 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2361 
+12-05 14:46:50.365 11374 11374 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1532 onStartInput(EditorInfo{EditorInfo{packageName=com.example.doan24_thu7, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-05 14:46:50.368 11374 11374 W LatinIMEBase: LatinIMEBase.updateInputViewCoverNavigation():321 Null input view, cannot update padding!
+12-05 14:46:50.373 11374 11409 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-05 14:46:50.377   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.378   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.378   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.378   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.378   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.382 11374 11409 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-05 14:46:50.394   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.394   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.394   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.462 11845 11973 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-05 14:46:50.474   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:50.505   686  1393 W ApplicationInfo: Large ApplicationInfo parcel: size=19968 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-05 14:46:50.515  1514  1788 E SatelliteController: isSatelliteEnabled: mIsSatelliteEnabled=null
+12-05 14:46:50.515  1514  1788 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+12-05 14:46:50.515  1514  1788 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-05 14:46:50.515  1514  1788 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-05 14:46:50.515  1514  1788 V SatelliteController: satelliteConfigParser is not ready
+12-05 14:46:50.516  1514  1788 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-05 14:46:50.525   686  2108 W ApplicationInfo: Large ApplicationInfo parcel: size=19968 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-05 14:46:50.535 11845 11968 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-05 14:46:50.536  1514  1788 D SatelliteController: getConfigForSubId: subId= 1, config= PersistableBundle[{satellite_esos_supported_bool=false, satellite_connection_hysteresis_sec_int=180, satellite_supported_disaster_plmn_string_array=[], regional_satellite_earfcn_bundle=PersistableBundle[{}], satellite_entitlement_supported_bool=true, satellite_supported_emergency_plmn_string_array=[], satellite_configs_per_plmn_bundle=PersistableBundle[{}], satellite_sos_max_datagram_size_bytes_int=255, satellite_supported_msg_apps_string_array=[com.google.android.apps.messaging], satellite_connected_notification_throttle_millis_int=604800000, override_satellite_as_unconstrained_bool=false, satellite_display_name_string=, satellite_roaming_p2p_sms_inactivity_timeout_sec_int=180, satellite_roaming_turn_off_session_for_emergency_call_bool=true, emergency_messaging_supported_bool=true, carrier_roaming_satellite_emergency_messaging_provider_per_country_bundle=PersistableBundle[{}], satellite_data_support_mode_int=0, carrier_roaming_ntn_connect_type_int=0, satellite_attach_supported_bool=false, carrier_roaming_satellite_emergency_messaging_redirection_destination_string=911, satellite_nidd_apn_name_string=, carrier_supported_satellite_services_per_provider_bundle=PersistableBundle[{310830=[2, 3, 6]}], satellite_roaming_esos_inactivity_timeout_sec_int=300, carrier_supported_satellite_notification_hysteresis_sec_int=180, carrier_config_applied_bool=true, carrier_roaming_ntn_emergency_call_to_satellite_handover_type_int=2, carrier_roaming_satellite_default_services_int_array=[2, 3, 6], imsserviceentitlement.entitlement_server_url_string=https://ts43.eas3.msg.t-mobile.com/google?, emergency_call_to_satellite_t911_handover_timeout_millis_int=30000, satellite_roaming_p2p_sms_supported_bool=false, carrier_config_version_string=, satellite_roaming_screen_off_inactivity_timeout_sec_int=30}]
+12-05 14:46:50.536  1514  1788 D SatelliteController: isSatelliteSupportedViaCarrier: using CarrierConfig for subId=1, isAttachSupported=false
+12-05 14:46:50.536  1514  1788 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-05 14:46:50.536  1514  1788 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-05 14:46:50.536  1514  1788 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-05 14:46:50.536  1514  1788 V SatelliteController: satelliteConfigParser is not ready
+12-05 14:46:50.536  1514  1788 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-05 14:46:50.538  1514  1788 D SatelliteController: getConfigForSubId: subId= 1, config= PersistableBundle[{satellite_esos_supported_bool=false, satellite_connection_hysteresis_sec_int=180, satellite_supported_disaster_plmn_string_array=[], regional_satellite_earfcn_bundle=PersistableBundle[{}], satellite_entitlement_supported_bool=true, satellite_supported_emergency_plmn_string_array=[], satellite_configs_per_plmn_bundle=PersistableBundle[{}], satellite_sos_max_datagram_size_bytes_int=255, satellite_supported_msg_apps_string_array=[com.google.android.apps.messaging], satellite_connected_notification_throttle_millis_int=604800000, override_satellite_as_unconstrained_bool=false, satellite_display_name_string=, satellite_roaming_p2p_sms_inactivity_timeout_sec_int=180, satellite_roaming_turn_off_session_for_emergency_call_bool=true, emergency_messaging_supported_bool=true, carrier_roaming_satellite_emergency_messaging_provider_per_country_bundle=PersistableBundle[{}], satellite_data_support_mode_int=0, carrier_roaming_ntn_connect_type_int=0, satellite_attach_supported_bool=false, carrier_roaming_satellite_emergency_messaging_redirection_destination_string=911, satellite_nidd_apn_name_string=, carrier_supported_satellite_services_per_provider_bundle=PersistableBundle[{310830=[2, 3, 6]}], satellite_roaming_esos_inactivity_timeout_sec_int=300, carrier_supported_satellite_notification_hysteresis_sec_int=180, carrier_config_applied_bool=true, carrier_roaming_ntn_emergency_call_to_satellite_handover_type_int=2, carrier_roaming_satellite_default_services_int_array=[2, 3, 6], imsserviceentitlement.entitlement_server_url_string=https://ts43.eas3.msg.t-mobile.com/google?, emergency_call_to_satellite_t911_handover_timeout_millis_int=30000, satellite_roaming_p2p_sms_supported_bool=false, carrier_config_version_string=, satellite_roaming_screen_off_inactivity_timeout_sec_int=30}]
+12-05 14:46:50.538  1514  1788 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-05 14:46:50.538  1514  1788 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-05 14:46:50.538  1514  1788 V SatelliteController: satelliteConfigParser is not ready
+12-05 14:46:50.538  1514  1788 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-05 14:46:50.538  1514  1788 D SatelliteController: getConfigForSubId: subId= 1, config= PersistableBundle[{satellite_esos_supported_bool=false, satellite_connection_hysteresis_sec_int=180, satellite_supported_disaster_plmn_string_array=[], regional_satellite_earfcn_bundle=PersistableBundle[{}], satellite_entitlement_supported_bool=true, satellite_supported_emergency_plmn_string_array=[], satellite_configs_per_plmn_bundle=PersistableBundle[{}], satellite_sos_max_datagram_size_bytes_int=255, satellite_supported_msg_apps_string_array=[com.google.android.apps.messaging], satellite_connected_notification_throttle_millis_int=604800000, override_satellite_as_unconstrained_bool=false, satellite_display_name_string=, satellite_roaming_p2p_sms_inactivity_timeout_sec_int=180, satellite_roaming_turn_off_session_for_emergency_call_bool=true, emergency_messaging_supported_bool=true, carrier_roaming_satellite_emergency_messaging_provider_per_country_bundle=PersistableBundle[{}], satellite_data_support_mode_int=0, carrier_roaming_ntn_connect_type_int=0, satellite_attach_supported_bool=false, carrier_roaming_satellite_emergency_messaging_redirection_destination_string=911, satellite_nidd_apn_name_string=, carrier_supported_satellite_services_per_provider_bundle=PersistableBundle[{310830=[2, 3, 6]}], satellite_roaming_esos_inactivity_timeout_sec_int=300, carrier_supported_satellite_notification_hysteresis_sec_int=180, carrier_config_applied_bool=true, carrier_roaming_ntn_emergency_call_to_satellite_handover_type_int=2, carrier_roaming_satellite_default_services_int_array=[2, 3, 6], imsserviceentitlement.entitlement_server_url_string=https://ts43.eas3.msg.t-mobile.com/google?, emergency_call_to_satellite_t911_handover_timeout_millis_int=30000, satellite_roaming_p2p_sms_supported_bool=false, carrier_config_version_string=, satellite_roaming_screen_off_inactivity_timeout_sec_int=30}]
+12-05 14:46:50.538  1514  1788 D SatelliteController: isSatelliteSupportedViaCarrier: using CarrierConfig for subId=1, isAttachSupported=false
+12-05 14:46:50.539  1514  1788 D SatelliteController: isInSatelliteModeForCarrierRoaming: subId=1, connectType=0, result=false
+12-05 14:46:50.539  1514  1788 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-05 14:46:50.539  1514  1788 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-05 14:46:50.539  1514  1788 V SatelliteController: satelliteConfigParser is not ready
+12-05 14:46:50.539  1514  1788 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-05 14:46:50.544  1514  1788 D SatelliteController: getConfigForSubId: subId= 1, config= PersistableBundle[{satellite_esos_supported_bool=false, satellite_connection_hysteresis_sec_int=180, satellite_supported_disaster_plmn_string_array=[], regional_satellite_earfcn_bundle=PersistableBundle[{}], satellite_entitlement_supported_bool=true, satellite_supported_emergency_plmn_string_array=[], satellite_configs_per_plmn_bundle=PersistableBundle[{}], satellite_sos_max_datagram_size_bytes_int=255, satellite_supported_msg_apps_string_array=[com.google.android.apps.messaging], satellite_connected_notification_throttle_millis_int=604800000, override_satellite_as_unconstrained_bool=false, satellite_display_name_string=, satellite_roaming_p2p_sms_inactivity_timeout_sec_int=180, satellite_roaming_turn_off_session_for_emergency_call_bool=true, emergency_messaging_supported_bool=true, carrier_roaming_satellite_emergency_messaging_provider_per_country_bundle=PersistableBundle[{}], satellite_data_support_mode_int=0, carrier_roaming_ntn_connect_type_int=0, satellite_attach_supported_bool=false, carrier_roaming_satellite_emergency_messaging_redirection_destination_string=911, satellite_nidd_apn_name_string=, carrier_supported_satellite_services_per_provider_bundle=PersistableBundle[{310830=[2, 3, 6]}], satellite_roaming_esos_inactivity_timeout_sec_int=300, carrier_supported_satellite_notification_hysteresis_sec_int=180, carrier_config_applied_bool=true, carrier_roaming_ntn_emergency_call_to_satellite_handover_type_int=2, carrier_roaming_satellite_default_services_int_array=[2, 3, 6], imsserviceentitlement.entitlement_server_url_string=https://ts43.eas3.msg.t-mobile.com/google?, emergency_call_to_satellite_t911_handover_timeout_millis_int=30000, satellite_roaming_p2p_sms_supported_bool=false, carrier_config_version_string=, satellite_roaming_screen_off_inactivity_timeout_sec_int=30}]
+12-05 14:46:50.544  1514  1788 D SatelliteController: isSatelliteSupportedViaCarrier: using CarrierConfig for subId=1, isAttachSupported=false
+12-05 14:46:50.544  1514  1788 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-05 14:46:50.544  1514  1788 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-05 14:46:50.544  1514  1788 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-05 14:46:50.544  1514  1788 V SatelliteController: satelliteConfigParser is not ready
+12-05 14:46:50.544  1514  1788 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-05 14:46:50.546  1514  1788 D SatelliteController: getConfigForSubId: subId= 1, config= PersistableBundle[{satellite_esos_supported_bool=false, satellite_connection_hysteresis_sec_int=180, satellite_supported_disaster_plmn_string_array=[], regional_satellite_earfcn_bundle=PersistableBundle[{}], satellite_entitlement_supported_bool=true, satellite_supported_emergency_plmn_string_array=[], satellite_configs_per_plmn_bundle=PersistableBundle[{}], satellite_sos_max_datagram_size_bytes_int=255, satellite_supported_msg_apps_string_array=[com.google.android.apps.messaging], satellite_connected_notification_throttle_millis_int=604800000, override_satellite_as_unconstrained_bool=false, satellite_display_name_string=, satellite_roaming_p2p_sms_inactivity_timeout_sec_int=180, satellite_roaming_turn_off_session_for_emergency_call_bool=true, emergency_messaging_supported_bool=true, carrier_roaming_satellite_emergency_messaging_provider_per_country_bundle=PersistableBundle[{}], satellite_data_support_mode_int=0, carrier_roaming_ntn_connect_type_int=0, satellite_attach_supported_bool=false, carrier_roaming_satellite_emergency_messaging_redirection_destination_string=911, satellite_nidd_apn_name_string=, carrier_supported_satellite_services_per_provider_bundle=PersistableBundle[{310830=[2, 3, 6]}], satellite_roaming_esos_inactivity_timeout_sec_int=300, carrier_supported_satellite_notification_hysteresis_sec_int=180, carrier_config_applied_bool=true, carrier_roaming_ntn_emergency_call_to_satellite_handover_type_int=2, carrier_roaming_satellite_default_services_int_array=[2, 3, 6], imsserviceentitlement.entitlement_server_url_string=https://ts43.eas3.msg.t-mobile.com/google?, emergency_call_to_satellite_t911_handover_timeout_millis_int=30000, satellite_roaming_p2p_sms_supported_bool=false, carrier_config_version_string=, satellite_roaming_screen_off_inactivity_timeout_sec_int=30}]
+12-05 14:46:50.546  1514  1788 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-05 14:46:50.546  1514  1788 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-05 14:46:50.546  1514  1788 V SatelliteController: satelliteConfigParser is not ready
+12-05 14:46:50.546  1514  1788 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-05 14:46:50.546  1514  1788 D SatelliteController: getConfigForSubId: subId= 1, config= PersistableBundle[{satellite_esos_supported_bool=false, satellite_connection_hysteresis_sec_int=180, satellite_supported_disaster_plmn_string_array=[], regional_satellite_earfcn_bundle=PersistableBundle[{}], satellite_entitlement_supported_bool=true, satellite_supported_emergency_plmn_string_array=[], satellite_configs_per_plmn_bundle=PersistableBundle[{}], satellite_sos_max_datagram_size_bytes_int=255, satellite_supported_msg_apps_string_array=[com.google.android.apps.messaging], satellite_connected_notification_throttle_millis_int=604800000, override_satellite_as_unconstrained_bool=false, satellite_display_name_string=, satellite_roaming_p2p_sms_inactivity_timeout_sec_int=180, satellite_roaming_turn_off_session_for_emergency_call_bool=true, emergency_messaging_supported_bool=true, carrier_roaming_satellite_emergency_messaging_provider_per_country_bundle=PersistableBundle[{}], satellite_data_support_mode_int=0, carrier_roaming_ntn_connect_type_int=0, satellite_attach_supported_bool=false, carrier_roaming_satellite_emergency_messaging_redirection_destination_string=911, satellite_nidd_apn_name_string=, carrier_supported_satellite_services_per_provider_bundle=PersistableBundle[{310830=[2, 3, 6]}], satellite_roaming_esos_inactivity_timeout_sec_int=300, carrier_supported_satellite_notification_hysteresis_sec_int=180, carrier_config_applied_bool=true, carrier_roaming_ntn_emergency_call_to_satellite_handover_type_int=2, carrier_roaming_satellite_default_services_int_array=[2, 3, 6], imsserviceentitlement.entitlement_server_url_string=https://ts43.eas3.msg.t-mobile.com/google?, emergency_call_to_satellite_t911_handover_timeout_millis_int=30000, satellite_roaming_p2p_sms_supported_bool=false, carrier_config_version_string=, satellite_roaming_screen_off_inactivity_timeout_sec_int=30}]
+12-05 14:46:50.547  1514  1788 D SatelliteController: isSatelliteSupportedViaCarrier: using CarrierConfig for subId=1, isAttachSupported=false
+12-05 14:46:50.547  1514  1788 D SatelliteController: isInSatelliteModeForCarrierRoaming: subId=1, connectType=0, result=false
+12-05 14:46:50.574 12029 12029 I GooglePartnerSetup: Phenotype client.register successes
+12-05 14:46:50.575 12029 12029 W JobInfo : Job 'com.google.android.partnersetup/.PhenotypeJobService#2' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:46:50.575   686  1393 W JobInfo : Job 'com.google.android.partnersetup/.PhenotypeJobService#2' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:46:50.696 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.notifications.registration.service.NotificationsRegistrationTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-05 14:46:50.697 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.notifications.registration.service.NotificationsRegistrationTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-05 14:46:50.731 11845 11845 I GmsCoreXrpcWrapper: (REDACTED) Creating a custom channel provider with trafficStatsTag=%d trafficStatsUid=%d
+12-05 14:46:50.776 11991 11991 E libnfc_nci: Timeout waiting for NFC AIDL service (future).
+12-05 14:46:50.776 11991 11991 I libnfc_nci: NfcAdaptation::InitializeHalDeviceContext: Failed to retrieve the NFC AIDL!
+12-05 14:46:50.776 11991 11991 E libnfc_nci: Exit current process to recover.
+12-05 14:46:50.779 11845 11973 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-05 14:46:50.804   488   488 I Zygote  : Process 11991 exited cleanly (0)
+12-05 14:46:50.804   686   719 I libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1027/pid_11991
+12-05 14:46:50.816   686  1393 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@e8dfc9b2 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-05 14:46:50.829   488   488 D Zygote  : Forked child process 12053
+12-05 14:46:50.834 12053 12053 I libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1027/pid_12053
+12-05 14:46:50.841 12029 12052 I GooglePartnerSetup: Phenotype commit successes
+12-05 14:46:50.842 12029 12052 W JobInfo : Job 'com.google.android.partnersetup/.ClientIdJobService#8192' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:46:50.844   686  1550 W JobInfo : Job 'com.google.android.partnersetup/.ClientIdJobService#8192' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-05 14:46:50.855 12053 12053 I Zygote  : Process 12053 created for com.google.android.nfc
+12-05 14:46:50.855 12053 12053 I gle.android.nfc: Using generational CollectorTypeCMC GC.
+12-05 14:46:50.861 12053 12053 W gle.android.nfc: Unexpected CPU variant for x86: x86_64.
+12-05 14:46:50.861 12053 12053 W gle.android.nfc: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-05 14:46:50.868 12053 12053 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-05 14:46:50.905 12053 12053 D CompatChangeReporter: Compat change id reported: 333566037; UID 1027; state: ENABLED
+12-05 14:46:50.918 12053 12053 D nativeloader: Configuring clns-shared-9 for other apk /apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7/NfcNciApexGoogle.apk. target_sdk_version=37, uses_libraries=, library_path=/apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user_de/0/com.google.android.nfc:/apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7:/system/lib64:/system_ext/lib64
+12-05 14:46:50.919 12053 12053 D nativeloader: InitApexLibraries:
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_appsearch: libappsearchservice.so:libicing_anywhere.so
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_art: libartservice.so
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_bt: libbluetooth_jni.so
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_conscrypt: libjavacrypto.so
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_extservices: libtflite_support_classifiers_native.so
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_mediaprovider: libpdfclient.so
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_nfcservices: libnfc_nci_jni.so:libnfc_rust_jni.so
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_npumanager: libnpumanager_service_jni.so
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_ondevicepersonalization: libfcp_cpp_dep_jni.so:libfcp_hpke_jni.so
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_os_statsd: libstats_jni.so
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_profiling: libanomaly_detector_service_jni.so
+12-05 14:46:50.919 12053 12053 D nativeloader:   com_android_tethering: libandroid_net_connectivity_com_android_net_module_util_jni.so:libandroid_net_connectivity_com_android_net_module_util_jni_CommonConnectivityJni.so:libcrypto_httpengine.so:libframework-connectivity-jni.so:libframework-connectivity-tiramisu-jni.so:libhttpengine.so:libservice-connectivity.so:libservice
+12-05 14:46:50.929 12053 12053 V GraphicsEnvironment: Currently set values for:
+12-05 14:46:50.929 12053 12053 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-05 14:46:50.929 12053 12053 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-05 14:46:50.929 12053 12053 V GraphicsEnvironment: com.google.android.nfc is not listed in per-application setting
+12-05 14:46:50.929 12053 12053 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-05 14:46:50.931 12053 12053 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-05 14:46:50.933 12053 12053 D CompatChangeReporter: Compat change id reported: 407952621; UID 1027; state: ENABLED
+12-05 14:46:50.933 12053 12053 D CompatChangeReporter: Compat change id reported: 419020719; UID 1027; state: ENABLED
+12-05 14:46:51.005 11845 11874 I Checkin : [CheckinApiChimeraService] onGetService
+12-05 14:46:51.012 12053 12053 I RegisteredComponentCache: generateComponentsList: New Components => 
+12-05 14:46:51.012 12053 12053 I RegisteredComponentCache: ComponentInfo: ResolveInfo{b01c642 com.google.android.tag/com.android.apps.tag.TagViewer m=0x108000 userHandle=UserHandle{0}}, techs: android.nfc.tech.Ndef, 
+12-05 14:46:51.012 12053 12053 I RegisteredComponentCache: generateComponentsList: Removed Components => 
+12-05 14:46:51.013 12053 12065 D CompatChangeReporter: Compat change id reported: 458413887; UID 1027; state: ENABLED
+12-05 14:46:51.045 12053 12066 I NfcEventLog: readListFromLogFile: No NFC events found in log file
+12-05 14:46:51.052 11845 11870 I NotificationsModuleTask: (REDACTED) Registered accounts to Chime successfully. registration reason = %s
+12-05 14:46:51.122   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:46:51.123   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:46:51.125   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={10157} in 4ms
+12-05 14:46:51.130   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:46:51.133 11845 11845 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.notifications.registration.service.NotificationsRegistrationTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-05 14:46:51.138   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:46:51.138   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={20157} in 13ms
+12-05 14:46:51.145   686   698 I system_server: Background young concurrent mark compact GC freed 20MB AllocSpace bytes, 14(592KB) LOS objects, 37% free, 36MB/58MB, paused 7.418ms,77.525ms total 198.963ms
+12-05 14:46:51.148 11845 11870 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-05 14:46:51.150   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-05 14:46:51.150   686  1213 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-05 14:46:51.150   686  1213 D InetDiagMessage: Destroyed live tcp sockets for uids={10148} in 12ms
+12-05 14:46:51.161 12053 12053 I NfcService: Starting NFC service
+12-05 14:46:51.161 12053 12053 I NativeNfcManager: Loading C NFC Support
+12-05 14:46:51.176 12053 12053 D nativeloader: Load libnfc_nci_jni.so using class loader ns clns-shared-9 (caller=/apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7/NfcNciApexGoogle.apk): ok
+12-05 14:46:51.176 12053 12053 I libnfc_nci: JNI_OnLoad: NFC Service: loading nci JNI
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - Parsing file '/etc/libnfc-nci.conf'
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [NFC_DEBUG_ENABLED] = 0
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [NFA_STORAGE] = "/data/nfc"
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [PRESERVE_STORAGE] = 0x01
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [POLLING_TECH_MASK] = 0x0F
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [UICC_LISTEN_TECH_MASK] = 0x07
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [NFA_MAX_EE_SUPPORTED] = 0x02
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [AID_FOR_EMPTY_SELECT] = {08:A0:00:00:01:51:00:00:00}
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [AID_MATCHING_MODE] = 0x01
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [NCI_RESET_TYPE] = 0x00
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [PRESENCE_CHECK_RETRY_COUNT] = 0
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [EUICC_MEP_MODE] = 0x03
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [NFCEE_EVENT_RF_DISCOVERY_OPTION] = 0x00
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [OPTIMIZE_ROUTING_TABLE_UPDATE] = 0x00
+12-05 14:46:51.177 12053 12053 I libnfc_nci: ConfigFile - [NFA_EE_ROUTE_DEBOUNCE_TIMER] = 0x01
+12-05 14:46:51.178 12053 12053 I libnfc_nci: ConfigFile - [KOVIO_PRESENCE_CHECK_TYPE] = 0x00
+12-05 14:46:51.178 12053 12053 I libnfc_nci: ConfigFile - [RECOVERY_OPTION] = 1
+12-05 14:46:51.178 12053 12053 I libnfc_nci: NfcAdaptation:440
+12-05 14:46:51.178 12053 12053 I libnfc_nci: NfcAdaptation::InitializeHalDeviceContext: INfc::getService()
+12-05 14:46:51.179   323   323 I hwservicemanager: getTransport: Cannot find entry android.hardware.nfc@1.2::INfc/default in either framework or device VINTF manifest.
+12-05 14:46:51.180   323   323 I hwservicemanager: getTransport: Cannot find entry android.hardware.nfc@1.1::INfc/default in either framework or device VINTF manifest.
+12-05 14:46:51.180   323   323 I hwservicemanager: getTransport: Cannot find entry android.hardware.nfc@1.0::INfc/default in either framework or device VINTF manifest.
+12-05 14:46:51.190   322 12068 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:51.235 11845 11845 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.dtdi.identity.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:51.300  1595  1595 I wpa_supplicant: wlan0: CTRL-EVENT-BEACON-LOSS 
+12-05 14:46:51.319 11845 11973 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-05 14:46:51.338   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:46:51.353   322 12069 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:51.358 10473 10493 I Finsky:background: [47] Stats for Executor: bgExecutor ysn@6e8da43[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 950]
+12-05 14:46:51.360 10473 10493 I Finsky:background: [47] Stats for Executor: LightweightExecutor ysn@185f6a1[Running, pool size = 3, active threads = 0, queued tasks = 0, completed tasks = 797]
+12-05 14:46:51.381 10473 10493 I Finsky:background: [47] Stats for Executor: BlockingExecutor ysn@522447[Running, pool size = 2, active threads = 0, queued tasks = 0, completed tasks = 41]
+12-05 14:46:51.396  9119  9176 D nativeloader: Load libpdfclient.so using APEX ns com_android_mediaprovider for caller /apex/com.android.mediaprovider/javalib/framework-pdf.jar: ok
+12-05 14:46:51.553  2203  2203 I adbd    : adbd service requested 'shell,v2,TERM=dumb:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-t' '3000' '-s' 'TestRunner:I' 'AndroidJUnitRunner:I' 'AndroidRuntime:E''
+12-05 14:46:51.565 11845 11973 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-05 14:46:51.597 11845 11943 I GmsDebugLogger: [110] 5
+12-05 14:46:51.729 10473 10555 I PlayCommon: [82] Preparing logs for uploading
+12-05 14:46:51.748 10473 10555 I PlayCommon: [82] Connecting to server for timestamp: https://play.googleapis.com/play/log/timestamp
+12-05 14:46:51.789   686  1207 E WifiDataStall: Ignore this poll. newStats: null txLinkSpeedMbps: 1 rxLinkSpeedMbps: 2 rssi: -50 connectionCapabilities: com.android.server.wifi.WifiNative$ConnectionCapabilities@74292f0
+12-05 14:46:51.793 10106 10106 I Finsky  : [2] Memory trim requested to level 40
+12-05 14:46:51.793 10106 10106 I Finsky  : [2] Flushing in-memory image cache
+12-05 14:46:51.796 10473 10473 I Finsky:background: [2] Memory trim requested to level 40
+12-05 14:46:51.803   686  1207 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-05 14:46:51.804   686  1207 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-05 14:46:51.804   686  1207 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-05 14:46:51.810 11845 11895 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-05 14:46:51.810 11845 11895 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+12-05 14:46:51.814   686  1213 D TcpMetricsLogger: connect: uid=10160 netId=101 dst=[172.217.113.4]:443 latencyMs=36 err=0
+12-05 14:46:51.827   686  1213 D ConnectivityService: NetReassign [no changes] [c 0] [a 2] [i 0]
+12-05 14:46:51.831 11845 11887 I NearbyMediums: Wifi changed new SSID: "AndroidWifi"
+12-05 14:46:51.831 11845 11887 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-05 14:46:51.849 11845 11943 I GmsDebugLogger: [20] [TfliteDynamiteDynamite.integ:264010405100800]
+12-05 14:46:51.920 10473 10555 W PlayCommon: [82] No account for auth token provided
+12-05 14:46:51.920 10473 10555 I PlayCommon: [82] Connecting to server: https://play.googleapis.com/play/log?format=raw&proto_v2=true
+12-05 14:46:51.935 10106 10119 I Finsky  : [43] Module info request for [{MlkitBarcodeUi.optional:264633100800:263234100800},{VisionBarcode.optional:264633100800:263234100800}] modules from package com.google.android.gms v=264633038 hasAccount:false authEnabled:false
+12-05 14:46:51.972 10473 10555 I PlayCommon: [82] Successfully uploaded logs.
+12-05 14:46:52.002 10473 10555 I PlayCommon: [82] Preparing logs for uploading
+12-05 14:46:52.004 10473 10555 W PlayCommon: [82] No account for auth token provided
+12-05 14:46:52.004 10473 10555 I PlayCommon: [82] Connecting to server: https://play.googleapis.com/play/log?format=raw&proto_v2=true
+12-05 14:46:52.042 10106 10106 I Finsky  : [2] Received response for moduleDelivery with status=1
+12-05 14:46:52.043   686  1213 D TcpMetricsLogger: connect: uid=10160 netId=101 dst=[172.217.113.4]:443 latencyMs=35 err=0
+12-05 14:46:52.076 10106 10106 I Finsky  : [2] Memory trim requested to level 40
+12-05 14:46:52.076 10106 10106 I Finsky  : [2] Flushing in-memory image cache
+12-05 14:46:52.078 10473 10473 I Finsky:background: [2] Memory trim requested to level 40
+12-05 14:46:52.092 11845 11943 I ChimeraConfigurator: Update complete: success
+12-05 14:46:52.144 11845 11943 I GmsModuleFndr: Beginning GMS chimera module scan
+12-05 14:46:52.155 11845 11943 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:263500502100000], [Appsearch.optional:263234100800], [Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:263234100800], [IdentityCredentialsPlatform.optional:264633100800], [MapsCoreDynamite.integ:260830204100800], [MlkitBarcodeUi.optional:263234100800], [MlkitOcrCommon.optional:263234100800], [TfliteDynamiteDynamite.integ:260580502100800], [TfliteDynamiteDynamite.integ:264010405100800], [VisionBarcode.optional:263234100800], [VisionOcr.optional:263234100000], [VisionOcr.optional:264633100000], [Cronetdynamite:264633260800], [Dynamiteloader:264633260000], [Dynamitemodulesa:264633260000], [Dynamitemodulesc:264633260000], [Googlecertificates:264633260000], [Mapsdynamite:264633260000], [Measurementdynamite:264633260000]]
+12-05 14:46:52.169 11845 11943 I ModuleSetResolution: Pending container module APKs: [[Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:264633100800], [TfliteDynamiteDynamite.integ:264010405100800]]
+12-05 14:46:52.170 11845 11943 I ModuleSetResolution: Pending non-container module APKs: [[AdsFdrDynamite.integ:263500502100000]]
+12-05 14:46:52.191 12053 12067 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.nfc.INfc/default (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+12-05 14:46:52.197 10473 10555 I PlayCommon: [82] Successfully uploaded logs.
+12-05 14:46:52.204   322 12079 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:52.212 11845 11911 I GmsDebugLogger: [56] VisionBarcode.optional_264633100800_3.apk
+12-05 14:46:52.225 11845 11911 I DynamicModuleDownloader: Using base module file stored externally.
+12-05 14:46:52.233 11845 11943 I ChimeraCfgMgr: APKs changed, regenerating config
+12-05 14:46:52.335 11845 11938 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-05 14:46:52.349   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:46:52.357   322 12080 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:52.472 11845 11848 I gle.android.gms: Compiler allocated 5681KB to compile agbr aftp.b(agbr, agbr, java.util.Map, agbr, agbr, aftl)
+12-05 14:46:52.477 11845 11848 W gle.android.gms: Missing inline cache for void aftp.m(java.util.SortedMap)
+12-05 14:46:52.477 11845 11848 W gle.android.gms: Missing inline cache for void aftp.m(java.util.SortedMap)
+12-05 14:46:52.477 11845 11848 W gle.android.gms: Missing inline cache for void aftp.m(java.util.SortedMap)
+12-05 14:46:52.517 11845 11943 I ChimeraCfgMgr: Updating module config: ads_fdr:2635005025100000,container:2646339260800+appsearch_impl+identity_credentials_platform -> ads_fdr:2635005025100000,container:2646339260800+appsearch_impl+identity_credentials_platform+tflite_dynamite
+12-05 14:46:52.519 11845 11943 E DowngradeHelper: isModuleDowngradeRequired false
+12-05 14:46:52.555 11845 11943 I GmsDebugLogger: [46] ads_fdr:2635005025100000,container:2646339260800+appsearch_impl+identity_credentials_platform
+12-05 14:46:52.565 11845 11943 I ChimeraConfigurator: Checking 1 listeners. All downloaded: false
+12-05 14:46:52.570 11845 11943 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: tflite_dynamite:-1
+12-05 14:46:52.595 11845 11943 W FeatureMgr: Attempted to request and unrequest the same feature: appsearch_impl. Ignoring unrequest.
+12-05 14:46:52.596 11845 11943 W FeatureMgr: Attempted to request and unrequest the same feature: identity_credentials_platform. Ignoring unrequest.
+12-05 14:46:52.648 11845 11943 I ChimeraConfigurator: Detected pending changes for urgent request: [tflite_dynamite]. Pending module sets: container:2646339260800+tflite_dynamite
+12-05 14:46:52.658 11845 11943 I ChimeraConfigurator: Update complete: success
+12-05 14:46:52.670 11845 11943 I GmsModuleFndr: Beginning GMS chimera module scan
+12-05 14:46:52.673 11845 11943 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:263500502100000], [Appsearch.optional:263234100800], [Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:263234100800], [IdentityCredentialsPlatform.optional:264633100800], [MapsCoreDynamite.integ:260830204100800], [MlkitBarcodeUi.optional:263234100800], [MlkitOcrCommon.optional:263234100800], [TfliteDynamiteDynamite.integ:260580502100800], [TfliteDynamiteDynamite.integ:264010405100800], [VisionBarcode.optional:263234100800], [VisionOcr.optional:263234100000], [VisionOcr.optional:264633100000], [Cronetdynamite:264633260800], [Dynamiteloader:264633260000], [Dynamitemodulesa:264633260000], [Dynamitemodulesc:264633260000], [Googlecertificates:264633260000], [Mapsdynamite:264633260000], [Measurementdynamite:264633260000]]
+12-05 14:46:52.680 11845 11943 I ModuleSetResolution: Pending container module APKs: [[Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:264633100800], [TfliteDynamiteDynamite.integ:264010405100800]]
+12-05 14:46:52.680 11845 11943 I ModuleSetResolution: Pending non-container module APKs: [[AdsFdrDynamite.integ:263500502100000]]
+12-05 14:46:52.689 11845 11943 I ChimeraConfigurator: Checking 2 listeners. All downloaded: false
+12-05 14:46:52.689 11845 11943 I GmsDebugLogger: [83] 0 [tflite_dynamite]
+12-05 14:46:52.694 11845 11943 E libbinder.IPCThreadState: Binder transaction failure. id: 585736, cmd: BR_DEAD_REPLY (29189), error: -22 (Invalid argument)
+12-05 14:46:52.696 11845 11943 E ChimeraUPLUtils: Failed to invoke updateComplete: android.os.DeadObjectException
+12-05 14:46:52.703 11845 11943 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: appsearch_impl:1, identity_credentials_platform:1, maps_core:1, mlkit.barcode.ui:0, tflite_dynamite:-1, vision.ocr:-1, mlkit.ocr.common:1, play_cloud_search:0
+12-05 14:46:52.792 11845 11943 W FeatureMgr: Attempted to request and unrequest the same feature: appsearch_impl. Ignoring unrequest.
+12-05 14:46:52.794 11845 11943 W FeatureMgr: Attempted to request and unrequest the same feature: identity_credentials_platform. Ignoring unrequest.
+12-05 14:46:52.801 12082 12082 I android.hardware.uwb: uwb_default_hal: UWB HAL starting up
+12-05 14:46:52.812 12082 12082 E android.hardware.uwb: uwb_default_hal: panicked at hardware/interfaces/uwb/aidl/default/src/uwb_chip.rs:56:14:
+12-05 14:46:52.812 12082 12082 E android.hardware.uwb: failed to open the serial device: Os { code: 6, kind: Uncategorized, message: "No such device or address" }
+12-05 14:46:52.812 12082 12082 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 12082 (android.hardwar), pid 12082 (android.hardwar)
+12-05 14:46:52.832 11845 11943 I ChimeraConfigurator: Detected pending changes for urgent request: [appsearch_impl, identity_credentials_platform, maps_core, mlkit.barcode.ui, tflite_dynamite, vision.ocr, mlkit.ocr.common, play_cloud_search]. Pending module sets: container:2646339260800+appsearch_impl+identity_credentials_platform+maps_core+mlkit.barcode.ui+mlkit.ocr.common+play_cloud_search+tflite_dynamite+vision.barcode+vision.ocr
+12-05 14:46:52.843 12090 12090 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+12-05 14:46:52.844   390   390 I tombstoned: received crash request for pid 12082
+12-05 14:46:52.844 12090 12090 I crash_dump64: performing dump of process 12082 (target tid = 12082)
+12-05 14:46:52.856 12090 12090 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-05 14:46:52.856 12090 12090 F DEBUG   : Build fingerprint: 'google/sdk_gphone16k_x86_64/emu64xa16k:17/CP41.260828.004.A7/16296984:user/dev-keys'
+12-05 14:46:52.856 12090 12090 F DEBUG   : Kernel Release: '6.12.81-android16-6-g4f69fc7b210c-ab16167562'
+12-05 14:46:52.856 12090 12090 F DEBUG   : Revision: '0'
+12-05 14:46:52.856 12090 12090 F DEBUG   : ABI: 'x86_64'
+12-05 14:46:52.856 12090 12090 F DEBUG   : Timestamp: 2026-12-05 14:46:52.845148200+0700
+12-05 14:46:52.856 12090 12090 F DEBUG   : Process uptime: 1s
+12-05 14:46:52.856 12090 12090 F DEBUG   : Page size: 16384 bytes
+12-05 14:46:52.856 12090 12090 F DEBUG   : Executable: /vendor/bin/hw/android.hardware.uwb-service
+12-05 14:46:52.856 12090 12090 F DEBUG   : Cmdline: /vendor/bin/hw/android.hardware.uwb-service /dev/uwb0
+12-05 14:46:52.856 12090 12090 F DEBUG   : pid: 12082, ppid: 1, tid: 12082, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.uwb-service <<<
+12-05 14:46:52.856 12090 12090 F DEBUG   : uid: 1083
+12-05 14:46:52.856 12090 12090 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-05 14:46:52.856 12090 12090 F DEBUG   : Abort message: 'failed to open the serial device: Os { code: 6, kind: Uncategorized, message: "No such device or address" }'
+12-05 14:46:52.856 12090 12090 F DEBUG   : 
+12-05 14:46:52.856 12090 12090 F DEBUG   :     rax 0000000000000000  rbx 0000000000002f32  rcx 0000739f0333706d  rdx 0000000000000006
+12-05 14:46:52.856 12090 12090 F DEBUG   :     r8  00007ff0dfeea870  r9  00007ff0dfeea870  r10 00007ff0dfeea630  r11 0000000000000207
+12-05 14:46:52.856 12090 12090 F DEBUG   :     r12 0000000000000000  r13 00007ff0dfeea7d0  r14 0000000000002f32  r15 00007ff0dfeea630
+12-05 14:46:52.856 12090 12090 F DEBUG   :     rdi 0000000000002f32  rsi 0000000000002f32
+12-05 14:46:52.856 12090 12090 F DEBUG   :     rbp 00007ff0dfeea6e0  rsp 00007ff0dfeea630  rip 0000739f0333706d  err 0000000000000000
+12-05 14:46:52.856 12090 12090 F DEBUG   : 
+12-05 14:46:52.856 12090 12090 F DEBUG   : 18 total frames
+12-05 14:46:52.856 12090 12090 F DEBUG   : backtrace:
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #00 pc 000000000005b06d  /apex/com.android.runtime/lib64/bionic/libc.so (abort+189) (BuildId: 6a12fb8c62f84cd3689f4044ef042df1)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #01 pc 000000000003ed09  /vendor/bin/hw/android.hardware.uwb-service (std::sys::pal::unix::abort_internal+9) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #02 pc 000000000003c488  /vendor/bin/hw/android.hardware.uwb-service (std::process::abort+8) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #03 pc 0000000000038e89  /vendor/bin/hw/android.hardware.uwb-service (__rustc::__rust_abort+9) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #04 pc 000000000002d262  /vendor/bin/hw/android.hardware.uwb-service (__rustc::__rust_start_panic+18) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #05 pc 0000000000038e79  /vendor/bin/hw/android.hardware.uwb-service (__rustc::rust_panic+9) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #06 pc 000000000003c72f  /vendor/bin/hw/android.hardware.uwb-service (std::panicking::panic_with_hook+260) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #07 pc 0000000000038516  /vendor/bin/hw/android.hardware.uwb-service (std::panicking::panic_handler::{closure#0}+70) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #08 pc 0000000000038eab  /vendor/bin/hw/android.hardware.uwb-service (__rustc::rust_begin_unwind+27) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #09 pc 00000000000253db  /vendor/bin/hw/android.hardware.uwb-service (core::panicking::panic_fmt+43) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #10 pc 0000000000025261  /vendor/bin/hw/android.hardware.uwb-service (core::result::unwrap_failed+81) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #11 pc 00000000000641af  /vendor/bin/hw/android.hardware.uwb-service (<uwb_default_hal::uwb_chip::UwbChip>::new::{closure#0}+7999) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #12 pc 000000000006865a  /vendor/bin/hw/android.hardware.uwb-service (<core::iter::adapters::map::Map<core::iter::adapters::map::Map<core::iter::adapters::enumerate::Enumerate<core::iter::adapters::skip::Skip<std::env::Args>>, uwb_default_hal::main::{closure#1}>, <uwb_default_hal::uwb::Uwb>::from_chips<core::iter::adapters::map::Map<core::iter::adapters::enumerate::Enumerate<core::iter::adapters::skip::Skip<std::env::Args>>, uwb_default_hal::main::{closure#1}>>::{closure#0}> as core::iter::traits::iterator::Iterator>::next+3434) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #13 pc 0000000000065c77  /vendor/bin/hw/android.hardware.uwb-service (uwb_default_hal::main+791) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #14 pc 00000000000619fb  /vendor/bin/hw/android.hardware.uwb-service (std::rt::lang_start::<core::result::Result<(), anyhow::Error>>::{closure#0}+27) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #15 pc 000000000003bce6  /vendor/bin/hw/android.hardware.uwb-service (std::rt::lang_start_internal+534) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #16 pc 000000000006b193  /vendor/bin/hw/android.hardware.uwb-service (main+51) (BuildId: b8f3093f355d6b415637c050fb6e8cf4)
+12-05 14:46:52.856 12090 12090 F DEBUG   :       #17 pc 00000000000c3c10  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+112) (BuildId: 6a12fb8c62f84cd3689f4044ef042df1)
+12-05 14:46:52.856 12090 12090 F DEBUG   : 
+12-05 14:46:52.856 12090 12090 F DEBUG   : Note: To display stack pointer information, use the pbtombstone tool:
+12-05 14:46:52.856 12090 12090 F DEBUG   :         pbtombstone --display-sp tombstone_XX.pb
+12-05 14:46:52.859   390   390 E tombstoned: Tombstone written to: tombstone_11
+12-05 14:46:52.875 11845 11911 I GmsDebugLogger: [110] 5
+12-05 14:46:52.910 10106 10106 I Finsky  : [2] Memory trim requested to level 40
+12-05 14:46:52.910 10106 10106 I Finsky  : [2] Flushing in-memory image cache
+12-05 14:46:52.910 10473 10473 I Finsky:background: [2] Memory trim requested to level 40
+12-05 14:46:52.916 12093 12093 I flags_health_check: ServerConfigurableFlagsReset reset_mode value: 1
+12-05 14:46:52.916 12093 12093 I flags_health_check: ServerConfigurableFlagsReset updatable crashing detected, resetting flags.
+12-05 14:46:52.962 11845 11911 I GmsDebugLogger: [20] [VisionBarcode.optional:264633100800]
+12-05 14:46:52.977 11845 11911 I ChimeraConfigurator: Update complete: success
+12-05 14:46:52.994 11845 11911 I GmsModuleFndr: Beginning GMS chimera module scan
+12-05 14:46:52.997 11845 11911 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:263500502100000], [Appsearch.optional:263234100800], [Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:263234100800], [IdentityCredentialsPlatform.optional:264633100800], [MapsCoreDynamite.integ:260830204100800], [MlkitBarcodeUi.optional:263234100800], [MlkitOcrCommon.optional:263234100800], [TfliteDynamiteDynamite.integ:260580502100800], [TfliteDynamiteDynamite.integ:264010405100800], [VisionBarcode.optional:263234100800], [VisionBarcode.optional:264633100800], [VisionOcr.optional:263234100000], [VisionOcr.optional:264633100000], [Cronetdynamite:264633260800], [Dynamiteloader:264633260000], [Dynamitemodulesa:264633260000], [Dynamitemodulesc:264633260000], [Googlecertificates:264633260000], [Mapsdynamite:264633260000], [Measurementdynamite:264633260000]]
+12-05 14:46:53.009 11845 11911 I ModuleSetResolution: Pending container module APKs: [[Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:264633100800], [TfliteDynamiteDynamite.integ:264010405100800]]
+12-05 14:46:53.010 11845 11911 I ModuleSetResolution: Pending non-container module APKs: [[AdsFdrDynamite.integ:263500502100000]]
+12-05 14:46:53.055 11845 11911 I ChimeraConfigurator: Checking 2 listeners. All downloaded: false
+12-05 14:46:53.087 10106 10119 I Finsky  : [43] Module info request for [{MapsCoreDynamite.integ:264320700100800:260830204100800},{MlkitOcrCommon.optional:264633100800:263234100800},{PlayCloudSearch.optional:264633100000:}] modules from package com.google.android.gms v=264633038 hasAccount:false authEnabled:false
+12-05 14:46:53.174 10106 10106 I Finsky  : [2] Received response for moduleDelivery with status=1
+12-05 14:46:53.181 10106 10106 I Finsky  : [2] Memory trim requested to level 40
+12-05 14:46:53.181 10106 10106 I Finsky  : [2] Flushing in-memory image cache
+12-05 14:46:53.183 10473 10473 I Finsky:background: [2] Memory trim requested to level 40
+12-05 14:46:53.192 11845 11943 I GmsDebugLogger: [54] VisionBarcode.optional_264633100800_3.apk
+12-05 14:46:53.210 12053 12067 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.nfc.INfc/default (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+12-05 14:46:53.216   322 12099 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:53.237 10106 10106 I Finsky  : [2] Memory trim requested to level 40
+12-05 14:46:53.237 10106 10106 I Finsky  : [2] Flushing in-memory image cache
+12-05 14:46:53.239 10473 10473 I Finsky:background: [2] Memory trim requested to level 40
+12-05 14:46:53.242 11845 11943 I ChimeraConfigurator: Update complete: success
+12-05 14:46:53.260 11845 11943 I GmsModuleFndr: Beginning GMS chimera module scan
+12-05 14:46:53.266 11845 11943 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:263500502100000], [Appsearch.optional:263234100800], [Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:263234100800], [IdentityCredentialsPlatform.optional:264633100800], [MapsCoreDynamite.integ:260830204100800], [MlkitBarcodeUi.optional:263234100800], [MlkitOcrCommon.optional:263234100800], [TfliteDynamiteDynamite.integ:260580502100800], [TfliteDynamiteDynamite.integ:264010405100800], [VisionBarcode.optional:263234100800], [VisionBarcode.optional:264633100800], [VisionOcr.optional:263234100000], [VisionOcr.optional:264633100000], [Cronetdynamite:264633260800], [Dynamiteloader:264633260000], [Dynamitemodulesa:264633260000], [Dynamitemodulesc:264633260000], [Googlecertificates:264633260000], [Mapsdynamite:264633260000], [Measurementdynamite:264633260000]]
+12-05 14:46:53.281 11845 11943 I ModuleSetResolution: Pending container module APKs: [[Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:264633100800], [TfliteDynamiteDynamite.integ:264010405100800]]
+12-05 14:46:53.281 11845 11943 I ModuleSetResolution: Pending non-container module APKs: [[AdsFdrDynamite.integ:263500502100000]]
+12-05 14:46:53.302 11845 11943 I ChimeraConfigurator: Checking 2 listeners. All downloaded: false
+12-05 14:46:53.331 11845 11943 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: tflite_dynamite:3
+12-05 14:46:53.336 11845 11943 W FeatureMgr: Attempted to request and unrequest the same feature: appsearch_impl. Ignoring unrequest.
+12-05 14:46:53.336 11845 11943 W FeatureMgr: Attempted to request and unrequest the same feature: identity_credentials_platform. Ignoring unrequest.
+12-05 14:46:53.355   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:46:53.359 11845 11943 I ChimeraConfigurator: Detected pending changes for urgent request: [tflite_dynamite]. Pending module sets: container:2646339260800+tflite_dynamite
+12-05 14:46:53.365   322 12100 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:53.373 11845 11943 I ChimeraConfigurator: Update complete: success
+12-05 14:46:53.394 11845 11943 I GmsModuleFndr: Beginning GMS chimera module scan
+12-05 14:46:53.397 11845 11943 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:263500502100000], [Appsearch.optional:263234100800], [Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:263234100800], [IdentityCredentialsPlatform.optional:264633100800], [MapsCoreDynamite.integ:260830204100800], [MlkitBarcodeUi.optional:263234100800], [MlkitOcrCommon.optional:263234100800], [TfliteDynamiteDynamite.integ:260580502100800], [TfliteDynamiteDynamite.integ:264010405100800], [VisionBarcode.optional:263234100800], [VisionBarcode.optional:264633100800], [VisionOcr.optional:263234100000], [VisionOcr.optional:264633100000], [Cronetdynamite:264633260800], [Dynamiteloader:264633260000], [Dynamitemodulesa:264633260000], [Dynamitemodulesc:264633260000], [Googlecertificates:264633260000], [Mapsdynamite:264633260000], [Measurementdynamite:264633260000]]
+12-05 14:46:53.405 11845 11943 I ModuleSetResolution: Pending container module APKs: [[Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:264633100800], [TfliteDynamiteDynamite.integ:264010405100800]]
+12-05 14:46:53.405 11845 11943 I ModuleSetResolution: Pending non-container module APKs: [[AdsFdrDynamite.integ:263500502100000]]
+12-05 14:46:53.418 11845 11943 I ChimeraConfigurator: Checking 3 listeners. All downloaded: false
+12-05 14:46:53.418 11845 11943 I GmsDebugLogger: [83] 0 [tflite_dynamite]
+12-05 14:46:53.427 11845 11943 E libbinder.IPCThreadState: Binder transaction failure. id: 586428, cmd: BR_DEAD_REPLY (29189), error: -22 (Invalid argument)
+12-05 14:46:53.427 11845 11943 E ChimeraUPLUtils: Failed to invoke updateComplete: android.os.DeadObjectException
+12-05 14:46:53.431 11845 11945 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: tflite_dynamite:3
+12-05 14:46:53.438 11845 11945 W FeatureMgr: Attempted to request and unrequest the same feature: appsearch_impl. Ignoring unrequest.
+12-05 14:46:53.438 11845 11945 W FeatureMgr: Attempted to request and unrequest the same feature: identity_credentials_platform. Ignoring unrequest.
+12-05 14:46:53.454 11845 11848 W gle.android.gms: Missing inline cache for void com.google.android.gms.chimera.debug.ModuleSetJournalUpdate$ModuleSetJournalIntentOperation.a(android.content.Context, byte[], boolean)
+12-05 14:46:53.480 11845 11938 I gle.android.gms: IncrementDisableThreadFlip blocked for 20.637ms
+12-05 14:46:53.481 11845 11945 I ChimeraConfigurator: Detected pending changes for urgent request: [tflite_dynamite]. Pending module sets: container:2646339260800+tflite_dynamite
+12-05 14:46:53.495 11845 11945 I ChimeraConfigurator: Update complete: success
+12-05 14:46:53.509 11845 11945 I GmsModuleFndr: Beginning GMS chimera module scan
+12-05 14:46:53.509 11845 11938 I HeterodyneSyncScheduler: (REDACTED) Scheduling Phenotype for a %s(%d, %s) one off with window [%d, %d] in seconds
+12-05 14:46:53.511 11845 11945 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:263500502100000], [Appsearch.optional:263234100800], [Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:263234100800], [IdentityCredentialsPlatform.optional:264633100800], [MapsCoreDynamite.integ:260830204100800], [MlkitBarcodeUi.optional:263234100800], [MlkitOcrCommon.optional:263234100800], [TfliteDynamiteDynamite.integ:260580502100800], [TfliteDynamiteDynamite.integ:264010405100800], [VisionBarcode.optional:263234100800], [VisionBarcode.optional:264633100800], [VisionOcr.optional:263234100000], [VisionOcr.optional:264633100000], [Cronetdynamite:264633260800], [Dynamiteloader:264633260000], [Dynamitemodulesa:264633260000], [Dynamitemodulesc:264633260000], [Googlecertificates:264633260000], [Mapsdynamite:264633260000], [Measurementdynamite:264633260000]]
+12-05 14:46:53.517 11845 11945 I ModuleSetResolution: Pending container module APKs: [[Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:264633100800], [TfliteDynamiteDynamite.integ:264010405100800]]
+12-05 14:46:53.517 11845 11945 I ModuleSetResolution: Pending non-container module APKs: [[AdsFdrDynamite.integ:263500502100000]]
+12-05 14:46:53.528 11845 11945 I ChimeraConfigurator: Checking 3 listeners. All downloaded: false
+12-05 14:46:53.528 11845 11945 I GmsDebugLogger: [83] 0 [tflite_dynamite]
+12-05 14:46:53.533 11845 11893 I GmsDebugLogger: [56] MlkitBarcodeUi.optional_264633100800_3.apk
+12-05 14:46:53.546 11845 11893 I DynamicModuleDownloader: Using base module file stored externally.
+12-05 14:46:53.555 11845 11938 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=ContactsIndexer serviceId=33
+12-05 14:46:53.600 11845 11973 W DynamiteModule: Local module descriptor class for com.google.android.gms.tflite_dynamite not found.
+12-05 14:46:53.601 11845 11973 I DynamiteModule: Considering local module com.google.android.gms.tflite_dynamite:0 and remote module com.google.android.gms.tflite_dynamite:264010405
+12-05 14:46:53.601 11845 11973 I DynamiteModule: Selected remote version of com.google.android.gms.tflite_dynamite, version >= 264010405
+12-05 14:46:53.601 11845 11973 W System  : ClassLoader referenced unknown path: 
+12-05 14:46:53.602 11845 11973 D nativeloader: Configuring clns-10 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/lib/x86_64:/data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-05 14:46:53.634 11845 11976 I Icing   : Storage manager: low false usage 1.82MB avail 3.46GB capacity 5.80GB
+12-05 14:46:53.667 11845 11976 D nativeloader: Load /data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk!/lib/x86_64/libAppDataSearch.so using class loader ns clns-9 (caller=/data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk!1): ok
+12-05 14:46:53.670 11845 11976 W native  : W0000 00:00:1796456813.670771   11976 model-utils.cc:17] No CRC32, most likely an old model; skip CRC32 check
+12-05 14:46:53.672 11845 11976 I native  : I0000 00:00:1796456813.672222   11976 permission-checker.cc:82] Creating PermissionChecker based on ACL with config_version 1 having 9 permissions defined.
+12-05 14:46:53.674 11845 11976 W native  : W0000 00:00:1796456813.674039   11976 words-map.cc:34] INVALID_ARGUMENT: Empty URI
+12-05 14:46:53.674 11845 11976 W native  : W0000 00:00:1796456813.674390   11976 words-map.cc:38] WordsMap was not properly initialized
+12-05 14:46:53.692 11845 11845 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.advancedprotection.api.AdvancedProtectionSettingsApiChimeraService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsSingleUserInternalApiService }
+12-05 14:46:53.696 11845 11845 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:53.714 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:53.714 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 14:46:53.726 11845 11973 I DynamiteModule: Considering local module com.google.android.gms.googlecertificates:7 and remote module com.google.android.gms.googlecertificates:7
+12-05 14:46:53.726 11845 11973 I DynamiteModule: Selected local version of com.google.android.gms.googlecertificates
+12-05 14:46:53.737 11845 11845 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-05 14:46:53.737 11845 11845 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-05 14:46:53.753 11845 11937 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-05 14:46:53.755   686  1552 W ApplicationInfo: Large ApplicationInfo parcel: size=19968 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-05 14:46:53.755   686  1552 W PackageInfo: Large parcel: size=20228 pkg=com.google.android.googlequicksearchbox uid=10156 prevAllowSquashing=false
+12-05 14:46:53.756 11845 11976 W Icing   : Package com.google.android.googlequicksearchbox targets Android P and isn't allowed to use AppDataSearch indexing API
+12-05 14:46:53.763 11845 11976 I Icing   : updateResources: need to parse czax{com.google.android.gms}
+12-05 14:46:53.858  1335  1335 I SharedConnectivityManager: scheduleConnect: shouldRebind=true
+12-05 14:46:53.861  1335  1630 I SharedConnectivityManager: bindService success
+12-05 14:46:54.055 11845 11845 I MagicTether: [TetherService] onBind [CONTEXT service_id=276 ]
+12-05 14:46:54.056 11845 11973 W gle.android.gms: Verification of void m204.awy.C(int) took 216.989ms (894.05 bytecodes/s) (0B arena alloc)
+12-05 14:46:54.058  1335  1335 I SharedConnectivityManager: onServiceConnected
+12-05 14:46:54.059  1335  1335 I SharedConnectivityManager: onServiceConnected: binder received, service=android.net.wifi.sharedconnectivity.service.ISharedConnectivityService$Stub$Proxy@96cb4c1
+12-05 14:46:54.062 11845 11976 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.gms/shared_prefs/AppDataSearch-main-config.xml: [<1: 0, <2: 0, <4: 0, <8: 0, <16: 0, <32: 0, <64: 0, <128: 0, <256: 0, <512: 1, <1024: 0, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-05 14:46:54.184 12053 12053 E libnfc_nci: Timeout waiting for NFC AIDL service (future).
+12-05 14:46:54.184 12053 12053 I libnfc_nci: NfcAdaptation::InitializeHalDeviceContext: Failed to retrieve the NFC AIDL!
+12-05 14:46:54.184 12053 12053 E libnfc_nci: Exit current process to recover.
+12-05 14:46:54.202   488   488 I Zygote  : Process 12053 exited cleanly (0)
+12-05 14:46:54.204   686  1552 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@e8dfc9b2 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-05 14:46:54.212   488   488 D Zygote  : Forked child process 12107
+12-05 14:46:54.218   686   719 I libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1027/pid_12053
+12-05 14:46:54.219 12107 12107 I libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1027/pid_12107
+12-05 14:46:54.251 12107 12107 I Zygote  : Process 12107 created for com.google.android.nfc
+12-05 14:46:54.252 12107 12107 I gle.android.nfc: Using generational CollectorTypeCMC GC.
+12-05 14:46:54.254 12107 12107 W gle.android.nfc: Unexpected CPU variant for x86: x86_64.
+12-05 14:46:54.254 12107 12107 W gle.android.nfc: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-05 14:46:54.264 12107 12107 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-05 14:46:54.284 12107 12107 D CompatChangeReporter: Compat change id reported: 333566037; UID 1027; state: ENABLED
+12-05 14:46:54.291 12107 12107 D nativeloader: Configuring clns-shared-9 for other apk /apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7/NfcNciApexGoogle.apk. target_sdk_version=37, uses_libraries=, library_path=/apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user_de/0/com.google.android.nfc:/apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7:/system/lib64:/system_ext/lib64
+12-05 14:46:54.293 12107 12107 D nativeloader: InitApexLibraries:
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_appsearch: libappsearchservice.so:libicing_anywhere.so
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_art: libartservice.so
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_bt: libbluetooth_jni.so
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_conscrypt: libjavacrypto.so
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_extservices: libtflite_support_classifiers_native.so
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_mediaprovider: libpdfclient.so
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_nfcservices: libnfc_nci_jni.so:libnfc_rust_jni.so
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_npumanager: libnpumanager_service_jni.so
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_ondevicepersonalization: libfcp_cpp_dep_jni.so:libfcp_hpke_jni.so
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_os_statsd: libstats_jni.so
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_profiling: libanomaly_detector_service_jni.so
+12-05 14:46:54.293 12107 12107 D nativeloader:   com_android_tethering: libandroid_net_connectivity_com_android_net_module_util_jni.so:libandroid_net_connectivity_com_android_net_module_util_jni_CommonConnectivityJni.so:libcrypto_httpengine.so:libframework-connectivity-jni.so:libframework-connectivity-tiramisu-jni.so:libhttpengine.so:libservice-connectivity.so:libservice
+12-05 14:46:54.300 12107 12107 V GraphicsEnvironment: Currently set values for:
+12-05 14:46:54.301 12107 12107 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-05 14:46:54.302 12107 12107 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-05 14:46:54.303 12107 12107 V GraphicsEnvironment: com.google.android.nfc is not listed in per-application setting
+12-05 14:46:54.304 12107 12107 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-05 14:46:54.306 12107 12107 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-05 14:46:54.312 12107 12107 D CompatChangeReporter: Compat change id reported: 407952621; UID 1027; state: ENABLED
+12-05 14:46:54.313 12107 12107 D CompatChangeReporter: Compat change id reported: 419020719; UID 1027; state: ENABLED
+12-05 14:46:54.332 11845 11976 I Icing   : Internal init done: storage state 0
+12-05 14:46:54.343 12107 12107 I RegisteredComponentCache: generateComponentsList: New Components => 
+12-05 14:46:54.344 11845 11973 D nativeloader: Configuring clns-11 for other apk . target_sdk_version=37, uses_libraries=ALL, library_path=/data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-TfliteDynamiteDynamite.integ_264010405100800.apk!/lib/x86_64:/data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-TfliteDynamiteDynamite.integ_264010405100800.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+12-05 14:46:54.345 12107 12107 I RegisteredComponentCache: ComponentInfo: ResolveInfo{b01c642 com.google.android.tag/com.android.apps.tag.TagViewer m=0x108000 userHandle=UserHandle{0}}, techs: android.nfc.tech.Ndef, 
+12-05 14:46:54.346 12107 12107 I RegisteredComponentCache: generateComponentsList: Removed Components => 
+12-05 14:46:54.349 12107 12118 D CompatChangeReporter: Compat change id reported: 458413887; UID 1027; state: ENABLED
+12-05 14:46:54.360 12107 12119 I NfcEventLog: readListFromLogFile: No NFC events found in log file
+12-05 14:46:54.361   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:46:54.370   322 12120 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:54.384 12107 12107 I NfcService: Starting NFC service
+12-05 14:46:54.385 12107 12107 I NativeNfcManager: Loading C NFC Support
+12-05 14:46:54.391 12107 12107 D nativeloader: Load libnfc_nci_jni.so using class loader ns clns-shared-9 (caller=/apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@CP41.260828.004.A7/NfcNciApexGoogle.apk): ok
+12-05 14:46:54.392 12107 12107 I libnfc_nci: JNI_OnLoad: NFC Service: loading nci JNI
+12-05 14:46:54.393 12107 12107 I libnfc_nci: ConfigFile - Parsing file '/etc/libnfc-nci.conf'
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [NFC_DEBUG_ENABLED] = 0
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [NFA_STORAGE] = "/data/nfc"
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [PRESERVE_STORAGE] = 0x01
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [POLLING_TECH_MASK] = 0x0F
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [UICC_LISTEN_TECH_MASK] = 0x07
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [NFA_MAX_EE_SUPPORTED] = 0x02
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [AID_FOR_EMPTY_SELECT] = {08:A0:00:00:01:51:00:00:00}
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [AID_MATCHING_MODE] = 0x01
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [NCI_RESET_TYPE] = 0x00
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [PRESENCE_CHECK_RETRY_COUNT] = 0
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [EUICC_MEP_MODE] = 0x03
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [NFCEE_EVENT_RF_DISCOVERY_OPTION] = 0x00
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [OPTIMIZE_ROUTING_TABLE_UPDATE] = 0x00
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [NFA_EE_ROUTE_DEBOUNCE_TIMER] = 0x01
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [KOVIO_PRESENCE_CHECK_TYPE] = 0x00
+12-05 14:46:54.394 12107 12107 I libnfc_nci: ConfigFile - [RECOVERY_OPTION] = 1
+12-05 14:46:54.394 12107 12107 I libnfc_nci: NfcAdaptation:440
+12-05 14:46:54.394 12107 12107 I libnfc_nci: NfcAdaptation::InitializeHalDeviceContext: INfc::getService()
+12-05 14:46:54.397   323   323 I hwservicemanager: getTransport: Cannot find entry android.hardware.nfc@1.2::INfc/default in either framework or device VINTF manifest.
+12-05 14:46:54.400   323   323 I hwservicemanager: getTransport: Cannot find entry android.hardware.nfc@1.1::INfc/default in either framework or device VINTF manifest.
+12-05 14:46:54.400   323   323 I hwservicemanager: getTransport: Cannot find entry android.hardware.nfc@1.0::INfc/default in either framework or device VINTF manifest.
+12-05 14:46:54.405   322 12122 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:54.453 11845 11973 D nativeloader: Load /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-TfliteDynamiteDynamite.integ_264010405100800.apk!/lib/x86_64/libtflite_gmscore_jni.so using isolated ns clns-11 (caller=/data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-TfliteDynamiteDynamite.integ_264010405100800.apk!1): ok
+12-05 14:46:54.471 11845 11968 I Icing   : Post-init done
+12-05 14:46:54.473 11845 11845 I TfLite  : Usage reporting not opted in -- dropping log event 1 status code 1
+12-05 14:46:54.481 11845 11938 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=36
+12-05 14:46:54.510 11845 11968 I Icing   : Using regular flags by method 2
+12-05 14:46:54.599 11845 11973 D nativeloader: Load /data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk!/lib/x86_64/libtensorflowlite_jni.so using class loader ns clns-9 (caller=/data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk!3): ok
+12-05 14:46:54.599 11845 11968 E native  : E0000 00:00:1796456814.599704   11968 document-store.cc:1359] Failed to update per-doc-data with usage report
+12-05 14:46:54.600 11845 11973 I TensorFlowLite: Loaded native library: tensorflowlite_jni
+12-05 14:46:54.600 11845 11968 I Icing   : Usage reports ok 0, Failed Usage reports 1, indexed 0, rejected 0
+12-05 14:46:54.683 11845 11968 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-05 14:46:54.734 11845 11968 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-05 14:46:54.783 11845 11973 D nativeloader: Load /data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk!/lib/x86_64/libtensorflowlite_jni_gms_client.so using class loader ns clns-9 (caller=/data/app/~~MF1GVMzZ0PaYkgwDkzLVBg==/com.google.android.gms-gHseZdeI9C1GG5vtiq1Oag==/base.apk!3): ok
+12-05 14:46:54.784 11845 11973 I TensorFlowLite: Loaded native library: tensorflowlite_jni_gms_client
+12-05 14:46:54.787 11845 11973 I TFLite-in-PlayServices: Initialized module.
+12-05 14:46:54.787 11845 11845 I TfLite  : Usage reporting not opted in -- dropping log event 2 status code 1
+12-05 14:46:54.789 11845 11845 I SndPersonalSafety: TFLite initialized. [CONTEXT service_id=310 ]
+12-05 14:46:54.809   686  1207 E WifiDataStall: Ignore this poll. newStats: null txLinkSpeedMbps: 1 rxLinkSpeedMbps: 2 rssi: -50 connectionCapabilities: com.android.server.wifi.WifiNative$ConnectionCapabilities@74292f0
+12-05 14:46:54.811   686  1207 I MlConnectedScorer: 1. stats.getStatusDataStall()=0
+12-05 14:46:54.811   686  1207 I MlConnectedScorer: 2. stats.getStatusDataStall()=0
+12-05 14:46:54.811   686  1207 I MlConnectedScorer: handleL2DataStallInMlScorer is true, shouldBlockBssid=false mBlockCurrentBssid=false
+12-05 14:46:54.831 11845 11893 I GmsDebugLogger: [110] 5
+12-05 14:46:54.921 10106 10106 I Finsky  : [2] Memory trim requested to level 40
+12-05 14:46:54.921 10106 10106 I Finsky  : [2] Flushing in-memory image cache
+12-05 14:46:54.923 10473 10473 I Finsky:background: [2] Memory trim requested to level 40
+12-05 14:46:54.967 11845 11893 I GmsDebugLogger: [20] [MlkitBarcodeUi.optional:264633100800]
+12-05 14:46:54.980 11845 11893 I ChimeraConfigurator: Update complete: success
+12-05 14:46:54.989 11845 11893 I GmsModuleFndr: Beginning GMS chimera module scan
+12-05 14:46:55.004 11845 11893 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:263500502100000], [Appsearch.optional:263234100800], [Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:263234100800], [IdentityCredentialsPlatform.optional:264633100800], [MapsCoreDynamite.integ:260830204100800], [MlkitBarcodeUi.optional:263234100800], [MlkitBarcodeUi.optional:264633100800], [MlkitOcrCommon.optional:263234100800], [TfliteDynamiteDynamite.integ:260580502100800], [TfliteDynamiteDynamite.integ:264010405100800], [VisionBarcode.optional:263234100800], [VisionBarcode.optional:264633100800], [VisionOcr.optional:263234100000], [VisionOcr.optional:264633100000], [Cronetdynamite:264633260800], [Dynamiteloader:264633260000], [Dynamitemodulesa:264633260000], [Dynamitemodulesc:264633260000], [Googlecertificates:264633260000], [Mapsdynamite:264633260000], [Measurementdynamite:264633260000]]
+12-05 14:46:55.012 11845 11893 I ModuleSetResolution: Pending container module APKs: [[Appsearch.optional:264633100800], [IdentityCredentialsPlatform.optional:264633100800], [MlkitBarcodeUi.optional:264633100800], [TfliteDynamiteDynamite.integ:264010405100800], [VisionBarcode.optional:264633100800]]
+12-05 14:46:55.012 11845 11893 I ModuleSetResolution: Pending non-container module APKs: [[AdsFdrDynamite.integ:263500502100000]]
+12-05 14:46:55.028 11845 11893 I ChimeraCfgMgr: APKs changed, regenerating config
+12-05 14:46:55.160 11845 11893 I ChimeraCfgMgr: Updating module config: ads_fdr:2635005025100000,container:2646339260800+appsearch_impl+identity_credentials_platform+tflite_dynamite -> ads_fdr:2635005025100000,container:2646339260800+appsearch_impl+identity_credentials_platform+mlkit.barcode.ui+tflite_dynamite+vision.barcode
+12-05 14:46:55.161 11845 11893 E DowngradeHelper: isModuleDowngradeRequired false
+12-05 14:46:55.223  9119  9176 D pdf_document_jni: Creating FPDF_DOCUMENT from fd: 141
+12-05 14:46:55.239 11845 11893 I NewModuleHelper: Sending com.google.android.chimera.IntentOperation.NEW_MODULE Container service: com.google.android.gms.chimera.GmsIntentOperationService Intents: 1,false,true
+12-05 14:46:55.251 11845 11893 I GmsDebugLogger: [46] ads_fdr:2635005025100000,container:2646339260800+appsearch_impl+identity_credentials_platform+tflite_dynamite
+12-05 14:46:55.270 11845 11893 I ChimeraConfigurator: Checking 2 listeners. All downloaded: false
+12-05 14:46:55.273 11845 11893 I GmsDebugLogger: [83] 0 [mlkit.barcode.ui]
+12-05 14:46:55.326 11845 11888 I GmsDebugLogger: [56] MapsCoreDynamite.integ_264320700100800_3.apk
+12-05 14:46:55.338 11845 11888 I DynamicModuleDownloader: Using base module file stored externally.
+12-05 14:46:55.370   686  2024 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.uwb.IUwb/default (is service started? Number of threads started in the threadpool: 32. Are binder threads started and available?)
+12-05 14:46:55.376   322 12126 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.uwb.IUwb/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:55.413 12107 12121 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.nfc.INfc/default (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+12-05 14:46:55.421   322 12127 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.nfc.INfc/default": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-05 14:46:55.558 11845 11943 I GmsModuleInitializer: Using ContainerGservicesDelegate
+12-05 14:46:55.696  9119  9176 D pdf_document_jni: Deleting Document: 0x7e1b92d7aed0
+12-05 14:46:55.717  9119  9176 D pdf_document_jni: Destroyed Document: 0x7e1b92d7aed0
+12-05 14:46:55.772 11845 12005 I NewModuleComplete: Received com.google.android.chimera.IntentOperation.NEW_MODULE(com.google.android.gms.chimera.GmsIntentOperationService,1,false)
+12-05 14:46:55.792 11845 11874 I NearbyConnections: Client (143745030) 0p:com.google.android.gms.magictether.nearby disconnecting
+12-05 14:46:55.794 11845 11874 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-05 14:46:55.795 11845 12005 I NewModuleHelper: Received com.google.android.chimera.container.NEW_MODULE_FINALIZE(1/0): com.google.android.gms.chimera.GmsIntentOperationService,1,false
+12-05 14:46:55.796  9119  9176 D pdf_document_jni: Creating FPDF_DOCUMENT from fd: 141
+12-05 14:46:55.796  9119  9176 D pdf_document_jni: Deleting Document: 0x7e1b92c63410
+12-05 14:46:55.796  9119  9176 D pdf_document_jni: Destroyed Document: 0x7e1b92c63410
+12-05 14:46:55.796 11845 12005 I NewModuleHelper: Completed all new module init intents for all processes.
+12-05 14:46:55.797 11845 11937 I NearbyConnections: Because they unbound from our service, all state for client 143745030 will now be cleaned up.
+12-05 14:46:55.804   686  1550 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@42dbfe3e does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-05 14:46:55.804 11845 11937 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-05 14:46:55.808 11845 11937 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-05 14:46:55.813 11845 11937 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-05 14:46:55.815   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.815   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.815   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.818  1638  1638 D RecentsView: onTaskDisplayChanged: 50, new displayId = 0
+12-05 14:46:55.820   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.822  1638  1638 D TopTaskTracker: handleTaskMovedToFront: TaskInfo{userId=0 taskId=50 effectiveUid=10231 seqId=0 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity } baseActivity=ComponentInfo{com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} topActivity=ComponentInfo{com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} origActivity=null realActivity=ComponentInfo{com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} realActivityIsAppLockEnabled=false numActivities=1 lastActiveTime=410493 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@9cfb68d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{51de042 androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isInteractive=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0 idealTaskOrientation=-1} topActivityMainWindowFrame=null}
+12-05 14:46:55.822 11845 11937 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-05 14:46:55.822 11845 11937 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-05 14:46:55.823 11845 11937 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-05 14:46:55.824 11845 11937 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-05 14:46:55.825  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:46:55.825  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:46:55.825 11845 11937 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-05 14:46:55.826   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.826   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.826   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.827   550   756 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x786bcdc743e0) with descriptor: '(not cached)'
+12-05 14:46:55.831  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@949b199 in: PAUSED
+12-05 14:46:55.831  9119  9119 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=androidx.activity.ComponentActivity@949b199
+12-05 14:46:55.834 11845 11937 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-05 14:46:55.837   686  1550 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-05 14:46:55.838 11845 11937 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-05 14:46:55.843   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.843   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.843   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.857   686  1552 W InputChannel-JNI: Channel already disposed.
+12-05 14:46:55.861   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.861   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.861   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.872  1335  1479 I Surface : Creating surface for consumer unnamed-1335-44 with slotExpansion=1 for 64 slots
+12-05 14:46:55.871 11845 11911 I GmsDebugLogger: [56] MlkitOcrCommon.optional_264633100800_3.apk
+12-05 14:46:55.873  1335  1479 I Surface : Creating surface for consumer VRI[test]#44(BLAST Consumer)44 with slotExpansion=1 for 64 slots
+12-05 14:46:55.876   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.876   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.876   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.894   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.894   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.894   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.901 10800 10818 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-05 14:46:55.903 10800 10818 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-05 14:46:55.904 10800 10818 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-05 14:46:55.909 10800 10817 I oan24_thu7.test: Waiting for a blocking GC ProfileSaver
+12-05 14:46:55.911   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.911   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.911   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.911   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.920 10800 10818 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-05 14:46:55.927   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.927   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.927   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.936  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:46:55.941  1638  1638 D TopTaskTracker: handleTaskMovedToFront: TaskInfo{userId=0 taskId=50 effectiveUid=10231 seqId=0 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity } baseActivity=ComponentInfo{com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} topActivity=ComponentInfo{com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} origActivity=null realActivity=ComponentInfo{com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} realActivityIsAppLockEnabled=false numActivities=1 lastActiveTime=410523 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@9cfb68d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{d18c853 androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isInteractive=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0 idealTaskOrientation=-1} topActivityMainWindowFrame=null}
+12-05 14:46:55.944   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.944   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.944   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.944   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.944   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.944   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.944   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.945   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.945   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.945   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.945   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.945   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.945   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.945   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.947   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.950  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:46:55.959  1638  1679 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=49 windowingMode=1 user=0 lastActiveTime=410499 lastFocusedTime=403996] null, [id=50 windowingMode=1 user=0 lastActiveTime=410523 lastFocusedTime=410621] null]
+12-05 14:46:55.960   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.960   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.960   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.960   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.969  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:46:55.970   686  1393 I Surface : Creating surface for consumer unnamed-686-59 with slotExpansion=1 for 64 slots
+12-05 14:46:55.970   686  1393 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-686-59 with slotExpansion=1 for 64 slots
+12-05 14:46:55.972   686  1393 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-05 14:46:55.976   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.976   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.976   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.987  9119  9119 D VRI[ComponentActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-05 14:46:55.994   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.994   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.994   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:55.995   686  1285 I Surface : Creating surface for consumer unnamed-686-60 with slotExpansion=1 for 64 slots
+12-05 14:46:55.995   686  1285 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-686-60 with slotExpansion=1 for 64 slots
+12-05 14:46:55.995   686  1285 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-05 14:46:56.011   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.011   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.011   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.019   686  1393 E ConsumerBase: [ImageReader-864x1920f1m1-686-59] abandonLocked: ConsumerBase is abandoned!
+12-05 14:46:56.027   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.027   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.027   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.034   550   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.043   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.043   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.043   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.049 10800 10806 I oan24_thu7.test: Background concurrent mark compact GC freed 1636KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 2706KB/5413KB, paused 1.827ms,5.333ms total 204.293ms
+12-05 14:46:56.049 10800 10817 I oan24_thu7.test: WaitForGcToComplete blocked ProfileSaver on Background for 139.556ms
+12-05 14:46:56.061   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.061   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.061   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.068   686  1285 E ConsumerBase: [ImageReader-864x1920f1m1-686-60] abandonLocked: ConsumerBase is abandoned!
+12-05 14:46:56.076   686  1811 W InputChannel-JNI: Channel already disposed.
+12-05 14:46:56.076   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.076   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.076   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.085  1638  1647 W System  : A resource failed to call release. 
+12-05 14:46:56.085 10800 10800 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@5fce3b
+12-05 14:46:56.086  1638  1647 W System  : A resource failed to call release. 
+12-05 14:46:56.086  1638  1647 W System  : A resource failed to call release. 
+12-05 14:46:56.087 10800 10800 D VRI[InstrumentationActivityInvoker$EmptyActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-05 14:46:56.091 10800 10800 I Surface : Creating surface for consumer unnamed-10800-5 with slotExpansion=1 for 64 slots
+12-05 14:46:56.093   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.093   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.093   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.094   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.092 10800 10800 I Surface : Creating surface for consumer VRI[InstrumentationActivityInvoker$EmptyActivity]#5(BLAST Consumer)5 with slotExpansion=1 for 64 slots
+12-05 14:46:56.097   686  1393 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-05 14:46:56.092   686   686 W binder:686_7: type=1400 audit(0.0:50): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=413 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+12-05 14:46:56.107   550   756 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x786bcdc68a40) with descriptor: '(not cached)'
+12-05 14:46:56.108 10800 10833 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.app.Activity$$ExternalSyntheticLambda0@5fce3b
+12-05 14:46:56.109   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.110   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.110   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.110   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.128   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.128   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.128   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.176 11845 11874 I SharingClientImpl: client com.google.android.gms disconnecting
+12-05 14:46:56.177 11845 11874 I NearbySharing: Package com.google.android.gms has requested to unsuspend Quick Share
+12-05 14:46:56.177 11845 11874 E SharingClientImpl: Unsuspend failed: null
+12-05 14:46:56.195 11845 11874 I NearbyUWB: (REDACTED) Client %s (%s) disconnecting %s
+12-05 14:46:56.203  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:46:56.225 11845 11937 I NearbyUWB: stop ranging called. [CONTEXT service_id=49 ]
+12-05 14:46:56.249   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.249   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.250   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.250   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.253 11845 11935 I NearbyUWB: (REDACTED) User opted in for analytics reporting: %s.
+12-05 14:46:56.254 11845 11935 I NearbyUWB: AnalyticsLogger is shutdown. [CONTEXT service_id=49 ]
+12-05 14:46:56.260   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.260   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.260   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.264   550  1037 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x786bcdc71890) with descriptor: '(not cached)'
+12-05 14:46:56.270   686   708 I ActivityTaskManager: Displayed com.example.doan24_thu7.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +468ms
+12-05 14:46:56.271  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@949b199 in: STOPPED
+12-05 14:46:56.273  9119  9119 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=androidx.activity.ComponentActivity@949b199
+12-05 14:46:56.274  9119  9119 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-05 14:46:56.275  9119  9119 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@949b199 in: DESTROYED
+12-05 14:46:56.275  9119  9386 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: null
+12-05 14:46:56.275  9119  9119 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-05 14:46:56.276   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.276   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.276   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.285  9119  9119 D ViewRootImpl: Skipping stats log for color mode
+12-05 14:46:56.290  1638  1638 D RecentsView: onTaskRemoved: 49, not handling task stack changes
+12-05 14:46:56.291  1638  1638 D TopTaskTracker: onTaskRemoved: 49
+12-05 14:46:56.301  9119  9176 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@8b51d4f]
+12-05 14:46:56.303 11845 11874 I SharingClientImpl: client com.google.android.gms disconnecting
+12-05 14:46:56.303 11845 11874 I NearbySharing: Package com.google.android.gms has requested to unsuspend Quick Share
+12-05 14:46:56.303 11845 11874 E SharingClientImpl: Unsuspend failed: null
+12-05 14:46:56.304  1638  1638 D RecentsView: onTaskRemoved: 49, not handling task stack changes
+12-05 14:46:56.306  1638  1638 D ViewRootImpl: Skipping stats log for color mode
+12-05 14:46:56.307  1638  1638 D BaseActivity: Launcher flags updated: [state_started] +[state_started]
+12-05 14:46:56.308  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[state_resumed|state_user_active]
+12-05 14:46:56.309  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[]
+12-05 14:46:56.309  1638  1638 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-05 14:46:56.309  1638  1638 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] +[state_deferred_resumed]
+12-05 14:46:56.309  1638  1638 D StatsLog: LAUNCHER_ONRESUME
+12-05 14:46:56.313  1638  1638 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-05 14:46:56.314  2133  2445 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-05 14:46:56.314  2133  2445 I AiAiEcho: EchoTargets: 
+12-05 14:46:56.314  2133  2445 I AiAiEcho: Filtered by AiAi flag check: 
+12-05 14:46:56.314  2133  2445 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-05 14:46:56.314  1638  1678 D LauncherAmbientCueVM: recalculateStates: isRootAttached=false (isTestMode=false, hasActions=false, isAmbientCueEnabled=true, isNotDeactivated=true, isTaskFocused=false [focusedId=50, targetId=-1])
+12-05 14:46:56.314  2133  2445 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-05 14:46:56.316  1638  1638 I Surface : Creating surface for consumer unnamed-1638-66 with slotExpansion=1 for 64 slots
+12-05 14:46:56.317  1638  1638 I Surface : Creating surface for consumer VRI[NexusLauncherActivity]#27(BLAST Consumer)27 with slotExpansion=1 for 64 slots
+12-05 14:46:56.321  1638  1638 D BaseDepthController: setSurface:
+12-05 14:46:56.321  1638  1638 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-05 14:46:56.321  1638  1638 D BaseDepthController: 	mBaseSurface: Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#898)/@0x9f40e27
+12-05 14:46:56.321  1638  1638 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#898)/@0x9f40e27 applyImmediately: false
+12-05 14:46:56.323  1638  1638 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{26418d4 V.ED..... .......D 0,0-1080,2400 #7f0a0499 app:id/workspace}, com.android.launcher3.Hotseat{c275a7d V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-05 14:46:56.327   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.327   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.327   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.327   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.328  2133  2445 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-05 14:46:56.330  1638  1681 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-05 14:46:56.343   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.343   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.343   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.343   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.360   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.360   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.360   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.360   550   550 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-05 14:46:56.368  1335  1636 D WallpaperService: onVisibilityChanged(true): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@4bc14ff
+12-05 14:46:56.373  9119  9176 I TestRunner: finished: nativePdfExportsVietnameseMultiPageAndEmptyReports(com.example.doan24_thu7.UpgradeDeviceTest)

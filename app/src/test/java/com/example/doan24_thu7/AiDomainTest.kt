@@ -106,7 +106,7 @@ class AiDomainTest {
         assertEquals(q.length,pos)
     }
     @Test(expected=IllegalArgumentException::class) fun qrRejectsUnconfiguredAccount() { VietQr.payload(BankSettings(),1000,"TEST") }
-    @Test(expected=IllegalArgumentException::class) fun qrRejectsNegativeAmount() { VietQr.payload(BankSettings("970436","0","TEST"),-1,"TEST") }
+    @Test(expected=IllegalArgumentException::class) fun qrRejectsZeroAmount() { VietQr.payload(BankSettings("970436","0","TEST"),0,"TEST") }
     @Test fun persistenceRoundTripPreservesLedgerAndBank() {
         val data=DemoData.create(today).copy(bank=BankSettings("970436","000000000","TEST"))
         val restored=SnapshotCodec.decode(SnapshotCodec.encode(data))
