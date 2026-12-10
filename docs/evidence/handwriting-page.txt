@@ -1,0 +1,2 @@
+DocumentOcrResult(text=Sản chất của thành công
+Cách giảm dự đến bất ngờ, lineCount=2, lowConfidenceCount=0, elapsedMs=3075)

@@ -1,0 +1,42 @@
+{
+  "data": "SYNTHETIC ONLY; NOT real customer validation",
+  "seed": 24016,
+  "split": {
+    "train": 6000,
+    "validation": 1500,
+    "test": 1500
+  },
+  "validation": {
+    "count": 1500,
+    "accuracy": 0.694,
+    "precision": 0.609254498714653,
+    "recall": 0.43566176470588236,
+    "brier": 0.19858831956352613,
+    "roc_auc": 0.7222534149643121,
+    "confusion_matrix": {
+      "tn": 804,
+      "fp": 152,
+      "fn": 307,
+      "tp": 237
+    }
+  },
+  "test": {
+    "count": 1500,
+    "accuracy": 0.694,
+    "precision": 0.6222222222222222,
+    "recall": 0.45161290322580644,
+    "brier": 0.19777247859374417,
+    "roc_auc": 0.7291776057956456,
+    "confusion_matrix": {
+      "tn": 789,
+      "fp": 153,
+      "fn": 306,
+      "tp": 252
+    }
+  },
+  "limitations": [
+    "Generated labels reflect a designed policy.",
+    "Metrics cannot estimate real-world credit performance.",
+    "Before real use: collect consented, dated payments; split by customer/time; calibrate; audit bias."
+  ]
+}

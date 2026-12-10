@@ -1,0 +1,13 @@
+{
+  "version": "4.1-AI",
+  "versionCode": 5,
+  "jvm": 66,
+  "android": 28,
+  "gateway": 14,
+  "history": 9,
+  "total": 117,
+  "failures": 0,
+  "lint_errors": 0,
+  "lint_warnings": 45,
+  "device_ledger_unchanged": true
+}

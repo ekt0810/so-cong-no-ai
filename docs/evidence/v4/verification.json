@@ -1,0 +1,45 @@
+{
+  "unit": [
+    {
+      "name": "com.example.doan24_thu7.AiDomainTest",
+      "tests": "25",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "com.example.doan24_thu7.AiWorkflowTest",
+      "tests": "10",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "com.example.doan24_thu7.AutoIntelligenceTest",
+      "tests": "10",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "com.example.doan24_thu7.BackupTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "com.example.doan24_thu7.ExampleUnitTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0"
+    }
+  ],
+  "unit_total": 51,
+  "lint_errors": 0,
+  "lint_warnings": 45,
+  "android_design_and_main_flow": 4,
+  "android_ai_regression": 19,
+  "android_total": 23,
+  "android_failures": 0,
+  "total_tests": 74,
+  "installed_ledger_unchanged": true,
+  "device": "Pixel_8 emulator-5554",
+  "version": "4.0-AI"
+}

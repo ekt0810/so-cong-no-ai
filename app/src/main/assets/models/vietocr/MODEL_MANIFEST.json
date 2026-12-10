@@ -1,0 +1,26 @@
+[
+  {
+    "file": "encoder_fp16.onnx",
+    "url": "https://huggingface.co/vudang449/vietocr-vietnamese-handwriting/resolve/f1973b930f907c378f6e3152ce9d8658724b228a/encoder_fp16.onnx",
+    "bytes": 56840986,
+    "sha256": "76d0f32db0b8e2e9fe511fc8f2fabc4714279056446f71e019889252a33cc585"
+  },
+  {
+    "file": "decoder_fp16.onnx",
+    "url": "https://huggingface.co/vudang449/vietocr-vietnamese-handwriting/resolve/f1973b930f907c378f6e3152ce9d8658724b228a/decoder_fp16.onnx",
+    "bytes": 20200927,
+    "sha256": "9074104e8bf7f78da53f5fc003cae1ef4c54b4c811069fa893c41980d13531c1"
+  },
+  {
+    "file": "vocab.txt",
+    "url": "https://huggingface.co/vudang449/vietocr-vietnamese-handwriting/resolve/f1973b930f907c378f6e3152ce9d8658724b228a/vocab.txt",
+    "bytes": 701,
+    "sha256": "17f72cc46a4c2ac47bde547964df342d5b110eb325b3018940df173f43438da1"
+  },
+  {
+    "file": "README.md",
+    "url": "https://huggingface.co/vudang449/vietocr-vietnamese-handwriting/resolve/f1973b930f907c378f6e3152ce9d8658724b228a/README.md",
+    "bytes": 3272,
+    "sha256": "f3331917df742020f19d5ef4d6006a949c8c66d4ba81f595b5d84e0dc358fb51"
+  }
+]

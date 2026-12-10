@@ -1,0 +1,9 @@
+
+com.example.doan24_thu7.AutomaticAiDeviceTest:....
+com.example.doan24_thu7.AiUiTest:.
+
+Time: 22.448
+
+OK (5 tests)
+
+

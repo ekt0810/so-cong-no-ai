@@ -1,0 +1,10 @@
+
+com.example.doan24_thu7.MainFlowTest:.
+com.example.doan24_thu7.OcrQrFlowTest:......
+com.example.doan24_thu7.AiUiTest:.......
+
+Time: 46.629
+
+OK (14 tests)
+
+

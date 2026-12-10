@@ -1,0 +1,38 @@
+{
+  "jvm": {
+    "tests": 51,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "android": {
+    "tests": 20,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "gateway": {
+    "tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "history": {
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "Error": 0,
+    "Warning": 40,
+    "Fatal": 0
+  },
+  "apk_bytes": {
+    "app-arm64-v8a-debug.apk": 174150988,
+    "app-armeabi-v7a-debug.apk": 153783400,
+    "app-universal-debug.apk": 407325681,
+    "app-x86-debug.apk": 199384720,
+    "app-x86_64-debug.apk": 215483970
+  }
+}

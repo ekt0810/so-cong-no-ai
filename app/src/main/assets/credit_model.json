@@ -1,0 +1,25 @@
+{
+  "version": "synthetic-logistic-v1",
+  "seed": 24016,
+  "synthetic": true,
+  "target": "Next credit order is not fully paid by its due date",
+  "features": [
+    "lateRate",
+    "meanDelay",
+    "overdueShare",
+    "utilization",
+    "thinHistory"
+  ],
+  "intercept": -3.1333714957621384,
+  "coefficients": [
+    2.226284198376656,
+    1.3013323748515178,
+    2.0108515242113163,
+    1.1687142316212615,
+    0.36020593366719156
+  ],
+  "thresholds": {
+    "low": 0.25,
+    "high": 0.55
+  }
+}

@@ -1,0 +1,10 @@
+DocumentOcrResult(text=HOA DON MAU - DU LIEU MINH HOA
+Khach hang: nguyen van hung
+SDT:0908412889
+Han tra: 22/11/2026
+Ten hang | SL | Don gia | Thanh tien
+Gao|2|1500000|3000000
+Sua |5|170000|850000
+Tong tien: 3850000
+Da tra: 500000
+Chi dung de thu OCR, khong phai giao dich that., lineCount=10, lowConfidenceCount=0, elapsedMs=645)

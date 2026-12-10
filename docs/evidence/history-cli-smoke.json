@@ -1,0 +1,51 @@
+{
+  "data_kind": "synthetic",
+  "split_method": "chronological; purge labels crossing each boundary",
+  "train_count": 96,
+  "excluded_at_boundaries": 56,
+  "validation": {
+    "count": 84,
+    "accuracy": 0.6666666666666666,
+    "majority_baseline": 0.6666666666666667,
+    "precision": 0.0,
+    "recall": 0.0,
+    "brier": 0.17819534386326705,
+    "roc_auc": 1.0,
+    "confusion_matrix": {
+      "tn": 56,
+      "fp": 0,
+      "fn": 28,
+      "tp": 0
+    }
+  },
+  "test": {
+    "count": 164,
+    "accuracy": 0.6646341463414634,
+    "majority_baseline": 0.6646341463414633,
+    "precision": 0.0,
+    "recall": 0.0,
+    "brier": 0.17878723531641894,
+    "roc_auc": 1.0,
+    "confusion_matrix": {
+      "tn": 109,
+      "fp": 0,
+      "fn": 55,
+      "tp": 0
+    }
+  },
+  "dates": {
+    "validation_from": "2026-02-01",
+    "test_from": "2026-03-01",
+    "observed_through": "2026-04-30"
+  },
+  "input_sha256": {
+    "orders.csv": "82585935723638336f364dec604ea8ef70c81a075469f87c3fb5836d1d240dac",
+    "payments.csv": "3458ab4640c775070fc94315b4eb8acbc55a117e41f621d5ef1dde2610446ce7"
+  },
+  "limitations": [
+    "Candidate only: independent evaluation and calibration required.",
+    "Repeated customers across time are allowed; this is not a cold-start evaluation.",
+    "Credit limit at origination must be historical, never filled from today's limit.",
+    "Only transactions observed by the declared observation date define outcomes."
+  ]
+}

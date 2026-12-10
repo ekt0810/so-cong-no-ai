@@ -1,0 +1,38 @@
+[
+  {
+    "sample": "handwriting-00.png",
+    "expected": "Bản chất của thành công",
+    "recognized": "Bản chất của thành công",
+    "characters": 23,
+    "edits": 0,
+    "cer": 0,
+    "milliseconds": 1566
+  },
+  {
+    "sample": "handwriting-04.png",
+    "expected": "mọi người nể phục? Vậy thì bạn hãy dành chút thời gian để lắng mình suy ngẫm.",
+    "recognized": "mọi người nể phọc? Vậy thừ bạn hãy dành chút thời gian để lặng mình suy ngẫm",
+    "characters": 77,
+    "edits": 4,
+    "cer": 0.05194805194805195,
+    "milliseconds": 2406
+  },
+  {
+    "sample": "handwriting-05.png",
+    "expected": "Cuộc sống sẽ chỉ cho bạn có những người đạt được thành công theo một",
+    "recognized": "Cuộc sống sẽ chỉ cho bạn có những người đạt được thành công theo một",
+    "characters": 68,
+    "edits": 0,
+    "cer": 0,
+    "milliseconds": 2359
+  },
+  {
+    "sample": "handwriting-06.png",
+    "expected": "Cách giản dị đến bất ngờ",
+    "recognized": "Cách giảm dự đến bất ngờ",
+    "characters": 24,
+    "edits": 2,
+    "cer": 0.08333333333333333,
+    "milliseconds": 1624
+  }
+]
