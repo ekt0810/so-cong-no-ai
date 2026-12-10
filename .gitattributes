@@ -14,3 +14,5 @@ gradlew text eol=lf
 *.docx binary
 *.pdf binary
 *.jar binary
+/app/src/main/assets/** -text
+/ocr-engine/src/main/assets/** -text
