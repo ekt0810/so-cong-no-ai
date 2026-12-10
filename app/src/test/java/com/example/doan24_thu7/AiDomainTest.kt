@@ -38,9 +38,9 @@ class AiDomainTest {
         val d=InvoiceParser.parse("Hàng | 2 | 100.000\nTổng tiền: 300.000\nHạn trả: 31/02/2026")
         assertEquals("",d.dueDate);assertTrue(d.warnings.any { it.contains("không bằng") })
     }
-    @Test fun parserTotalFallbackIsExplicit() {
+    @Test fun parserTotalNeverInventsAnItem() {
         val d=InvoiceParser.parse("Tổng tiền: 3850000")
-        assertEquals(1,d.items.size);assertTrue(d.warnings.any { it.contains("tạm dùng") })
+        assertTrue(d.items.isEmpty());assertTrue(d.warnings.any { it.contains("Chưa có mặt hàng") })
     }
     @Test fun emptyOcrNeverProducesSampleOrder() {
         val d=InvoiceParser.parse("");assertTrue(d.items.isEmpty());assertNull(d.total);assertEquals("",d.customerName)

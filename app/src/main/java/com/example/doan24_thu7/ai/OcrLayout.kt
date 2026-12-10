@@ -14,7 +14,7 @@ object OcrLayout {
         }
         return rows.joinToString("\n") { row ->
             val sorted=row.sortedBy { it.x }
-            val isLabel=Regex("^(khach|ten|ho ten|sdt|dien thoai|tong|thanh tien|da tra|da thanh toan|tra truoc|han|hen|ngay)").containsMatchIn(normalizeText(sorted.first().text))
+            val isLabel=Regex("^(khach|ten khach|ho ten|dia chi|cong ty|ma so thue|mst|email|sdt|dien thoai|tong|thanh tien|da tra|da thanh toan|tra truoc|han|hen|ngay)").containsMatchIn(normalizeText(sorted.first().text))
             sorted.joinToString(if(isLabel) " " else " | ") { it.text }
         }
     }

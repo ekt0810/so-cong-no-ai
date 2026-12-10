@@ -60,7 +60,7 @@ class AiUiTest {
     }
     @Test fun ocrReviewPrefillsButOnlyConfirmationWritesOrder() {
         val vm=signedVm();vm.reminderTab=1
-        vm.parseOcr("Khach hang: Nguyen Van Hung\nSDT: 0908412889\nTong tien: 3850000\nDa tra: 500000\nHan tra: 20/11/2026")
+        vm.parseOcr("Khach hang: Nguyen Van Hung\nSDT: 0908412889\nHang | 1 | 3850000\nTong tien: 3850000\nDa tra: 500000\nHan tra: 20/11/2026")
         vm.open(Screen.AI_REMINDER)
         val before=vm.orders.size
         rule.setContent { TestFrame {

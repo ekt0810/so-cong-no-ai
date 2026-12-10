@@ -1,0 +1,8 @@
+
+com.example.doan24_thu7.InvoiceReviewUiTest:.
+
+Time: 7.564
+
+OK (1 test)
+
+

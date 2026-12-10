@@ -8,7 +8,7 @@ import java.security.MessageDigest
 
 enum class OcrMode { AUTO, DOCUMENT, HANDWRITING, FAST, CLOUD }
 data class SmartOcrResult(val text: String, val source: String, val diagnostic: String,
-    val warnings: List<String> = emptyList(), val cached: Boolean = false)
+    val warnings: List<String> = emptyList(), val cached: Boolean = false, val alternativeText:String = "")
 
 /** Bounded, session-only content cache; never persists document text or cloud credentials. */
 object SmartOcr {
@@ -69,7 +69,7 @@ object SmartOcr {
                 OcrMode.AUTO -> {
                     status("Bước 1/2: đọc nhanh và kiểm tra trường dữ liệu…")
                     val fast=AndroidAiServices.recognize(context,uri)
-                    if(score(fast)>=9 || !heavy) SmartOcrResult(fast,"Tự động · ML Kit", "",
+                    if((score(fast)>=9 && InvoiceParser.parse(fast).unresolvedLines.isEmpty()) || !heavy) SmartOcrResult(fast,"Tự động · ML Kit", "",
                         if(!heavy) listOf("Bộ nhớ thấp: đã chọn mô hình nhẹ. Có thể quét lại Hóa đơn khi máy có đủ bộ nhớ.") else emptyList())
                     else {
                         status("Bước 2/2: thiếu trường rõ ràng, phân tích lại bố cục hóa đơn…")
@@ -86,7 +86,7 @@ object SmartOcr {
                             buildList {
                                 if(conflict) add("Hai bộ OCR đọc TỔNG TIỀN khác nhau: ${fastDraft.total} / ${fullDraft.total} đ. Bắt buộc đối chiếu ảnh và sửa đúng số tiền.")
                                 if(score(chosen)<7) add("Chứng từ chưa đủ trường rõ ràng. Nếu là chữ viết tay, chọn Viết tay tiếng Việt; không dùng kết quả như dữ liệu đã xác minh.")
-                            })
+                            },alternativeText=if(chosen==fast) full.text else fast)
                     }
                 }
             }

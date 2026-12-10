@@ -3,6 +3,7 @@
 | Nội dung | Mở tài liệu |
 |---|---|
 | Giải thích code và chuẩn bị bảo vệ | [Giải thích code 7.1](GIAI_THICH_CODE.md) |
+| OCR nhiều mẫu, sửa từng dòng và xác nhận khách | [Nâng cấp 7.2](NANG_CAP_V7_2.md) |
 | OCR ảnh thật, ghép khách, QR và nền kế thừa | [Nâng cấp 7.1](NANG_CAP_V7_1.md) |
 | Kết quả kiểm thử và cập nhật từ 7.0 | [Kiểm chứng 7.1](KIEM_THU_V7_1.md) |
 | Hủy khoản thu, CSV, đối chiếu, phục hồi | [Nền 7.0 ngày 05/12](NANG_CAP_V7.md) |
@@ -12,4 +13,4 @@
 | Gateway OCR tùy chọn | [OCR server](../ocr-server/README.md) |
 | Nguồn mô hình và giấy phép | [Bên thứ ba](../THIRD_PARTY_NOTICES.md) |
 
-Dùng 7.1 làm bản hiện tại. Các tài liệu/commit 4.4 giữ giá trị lịch sử của một nhánh xuất phát từ 4.3, không thay thế chức năng 7.0.
+Dùng 7.2 làm bản hiện tại. Các tài liệu/commit 4.4 giữ giá trị lịch sử của một nhánh xuất phát từ 4.3, không thay thế chức năng 7.0.

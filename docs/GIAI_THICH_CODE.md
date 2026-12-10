@@ -1,4 +1,6 @@
-# Giải thích code Sổ Công Nợ AI 7.1
+# Giải thích code Sổ Công Nợ AI 7.2
+
+**Cập nhật OCR 7.2:** xem [luồng mới](NANG_CAP_V7_2.md). `applyOcrResult()` chạy tác vụ `applyReviewedOcr()`: chặn dòng chưa xử lý, kiểm tra tổng, ghép SĐT hoặc xác nhận tạo khách rồi chỉ điền bản nháp. `editOcr()` hủy xác nhận cũ khi sửa. `OcrDraft` bổ sung thông tin liên hệ, dòng chưa tách, dòng nguồn và xác nhận từng dòng; không tự tạo hàng từ tổng. Các phần nghiệp vụ kế thừa bên dưới vẫn áp dụng.
 
 Tài liệu này mô tả **bản 7.1 kế thừa đúng nền 7.0 ngày 05/12/2026**. Các liên kết mở trực tiếp file nguồn; số tiền trong ví dụ là số nguyên VND.
 
@@ -109,7 +111,7 @@ Tổng tiền: 182.000
 Hạn trả: 20/12/2026
 ```
 
-Hai dòng được chuyển thành `DraftLine("Xi măng PC40", "2", "85000")` và `DraftLine("Gạch ống", "10", "1200")`. Parser kiểm tra số lượng × giá, tổng các dòng và tổng chứng từ. Trường thiếu/khác nhau sinh cảnh báo. Nếu chỉ có tổng tiền, một dòng tổng được tạo với nhãn yêu cầu kiểm tra, không giả định đã đọc đủ các mặt hàng.
+Hai dòng được chuyển thành `DraftLine("Xi măng PC40", "2", "85000")` và `DraftLine("Gạch ống", "10", "1200")`. Parser kiểm tra số lượng × giá, tổng các dòng và tổng chứng từ. Trường thiếu/khác nhau sinh cảnh báo. Từ 7.2, nếu chỉ có tổng tiền thì danh sách hàng để trống; người dùng phải bổ sung từng dòng, không tạo dòng tổng giả. Dòng chưa hiểu được giữ trong `unresolvedLines` để rà soát.
 
 ## 6. Ghép khách và hai bước xác nhận
 

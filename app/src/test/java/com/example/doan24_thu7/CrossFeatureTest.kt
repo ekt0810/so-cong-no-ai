@@ -68,7 +68,7 @@ class CrossFeatureTest {
         val c=Customer("ONLY","Khách kiểm thử","0900000001","",1000000,true)
         val store=Store(DebtSnapshot(listOf(c),emptyList(),emptyList()));val vm=vm(store)
         vm.parseOcr("Khách hàng: Khách kiểm thử\nSĐT: 0900000001\nHàng | 2 | 100000\nTổng tiền: 200000\nĐã trả: 20000\nHạn trả: 18/11/2026")
-        vm.ocrReviewed=true;vm.applyOcrResult();vm.orderReviewed=true;vm.saveOrder()
+        vm.ocrReviewed=true;vm.applyReviewedOcr();vm.orderReviewed=true;vm.saveOrder()
         val order=vm.orders.single();assertEquals(180000L,vm.debtOf(c.id))
         vm.refreshIntelligence();assertTrue(vm.intelligence.actions.any { it.customerId==c.id })
         vm.openPayment(order);vm.paymentText="30000";vm.pay(false)
@@ -121,12 +121,12 @@ class CrossFeatureTest {
     }
     @Test fun changingOcrDraftCustomerKeepsDuplicateDetectionBoundToSavedCustomer()=runBlocking {
         val vm=vm();val target=vm.customers[1].id
-        val text="Khách hàng: Nguyễn Văn Hùng\nTổng tiền: 200000\nĐã trả: 0\nHạn trả: 20/11/2026"
+        val text="Khách hàng: Nguyễn Văn Hùng\nSĐT: 0908412889\nHàng | 1 | 200000\nTổng tiền: 200000\nĐã trả: 0\nHạn trả: 20/11/2026"
         val before=vm.orders.size
-        vm.parseOcr(text);vm.ocrReviewed=true;vm.applyOcrResult()
+        vm.parseOcr(text);vm.ocrReviewed=true;vm.applyReviewedOcr()
         vm.selectOrderCustomer(target);vm.orderReviewed=true;vm.saveOrder()
         assertEquals(target,vm.orders.first().customerId)
-        vm.parseOcr(text);vm.ocrCustomerId=target;vm.ocrReviewed=true;vm.applyOcrResult()
+        vm.parseOcr(text);vm.ocrCustomerId=target;vm.ocrReviewed=true;vm.applyReviewedOcr()
         vm.orderReviewed=true;vm.saveOrder()
         assertEquals(before+1,vm.orders.size);assertTrue(vm.message!!.contains("đã tạo đơn"))
     }

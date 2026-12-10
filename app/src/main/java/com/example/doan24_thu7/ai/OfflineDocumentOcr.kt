@@ -47,7 +47,7 @@ object OfflineDocumentOcr {
                 val text=rows.joinToString("\n") { row ->
                     val sorted=row.sortedBy { it.x }
                     val first=normalizeText(sorted.first().text)
-                    val label=Regex("^(khach|ten|ho ten|sdt|dien thoai|tong|da tra|tra truoc|han|hen|ngay)").containsMatchIn(first)
+                    val label=Regex("^(khach|ten khach|ho ten|dia chi|cong ty|ma so thue|mst|email|sdt|dien thoai|tong|da tra|tra truoc|han|hen|ngay)").containsMatchIn(first)
                     sorted.joinToString(if(label) " " else " | ") { it.text }
                 }
                 DocumentOcrResult(text,result.results.size,result.results.count { it.confidence<.8f },result.totalTimeMs)

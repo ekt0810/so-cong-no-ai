@@ -145,14 +145,15 @@ class OcrQrFlowTest {
         vm.parseOcr("Khách hàng: Khách ảnh thật\nSĐT: 0931104401\nGạch | 2 | 50000\nTổng tiền: 100000\nĐã trả: 0\nHạn trả: 20/12/2026")
         val before=vm.orders.size
         rule.setContent { Frame { when(vm.screen) { Screen.CUSTOMER_FORM->CustomerFormScreen(vm);Screen.ORDER_FORM->OrderFormScreen(vm);else->AiReminderScreen(vm) } } }
-        rule.onNodeWithText("+ Thêm khách hàng từ chứng từ").performScrollTo().performClick()
-        rule.onNodeWithText("Khách ảnh thật").assertExists()
-        rule.onNodeWithText("Lưu",useUnmergedTree=true).performScrollTo().performClick()
-        rule.waitUntil(10_000) { !vm.saving }
-        rule.runOnIdle { assertEquals(Screen.AI_REMINDER,vm.screen);assertTrue(vm.ocrCustomerId.isNotBlank());assertEquals(before,vm.orders.size) }
+        val people=vm.customers.size
         rule.onNodeWithText("Điền vào đơn để kiểm tra").performScrollTo().assertIsNotEnabled()
         rule.onAllNodes(isToggleable()).onLast().performScrollTo().performClick()
         rule.onNodeWithText("Điền vào đơn để kiểm tra").performScrollTo().performClick()
+        rule.waitUntil(10_000) { vm.ocrConfirmNew && !vm.saving }
+        rule.runOnIdle { assertEquals(people,vm.customers.size);assertEquals(before,vm.orders.size) }
+        rule.onNodeWithText("Xác nhận tạo mới").performClick()
+        rule.waitUntil(10_000) { vm.screen==Screen.ORDER_FORM && !vm.saving }
+        rule.runOnIdle { assertEquals(people+1,vm.customers.size);assertEquals(before,vm.orders.size) }
         rule.onNodeWithText("Xác nhận và lưu đơn").performScrollTo().assertIsNotEnabled()
         rule.onAllNodes(isToggleable()).onLast().performScrollTo().performClick()
         rule.onNodeWithText("Xác nhận và lưu đơn").performScrollTo().performClick()

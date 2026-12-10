@@ -116,7 +116,14 @@ data class OcrDraft(
     val total: Long? = null,
     val prepaid: Long? = null,
     val warnings: List<String> = emptyList(),
-    val source: String = "OCR trên thiết bị"
+    val source: String = "OCR trên thiết bị",
+    val address: String = "",
+    val company: String = "",
+    val taxCode: String = "",
+    val email: String = "",
+    val unresolvedLines: List<String> = emptyList(),
+    val acknowledgedLines: Set<String> = emptySet(),
+    val itemEvidence:List<String> = emptyList()
 )
 
 enum class ReminderTone(val label: String) {

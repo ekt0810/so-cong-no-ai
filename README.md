@@ -1,8 +1,10 @@
-# Sổ Công Nợ AI — Đồ án 24, phiên bản 7.1
+# Sổ Công Nợ AI — Đồ án 24, phiên bản 7.2
+
+**Bản hiện tại 7.2-OCR-Review** nâng OCR và màn rà soát từ nền 7.1: sửa từng trường/dòng, giữ dòng chưa tách, không tạo hàng từ tổng và ghép/tạo khách có xác nhận trước khi điền đơn. [Đọc thay đổi và giới hạn 7.2](docs/NANG_CAP_V7_2.md).
 
 ## Tải app và giải thích code
 
-- **[Tải APK 7.1 trong Releases](https://github.com/ekt0810/so-cong-no-ai/releases/tag/v7.1.0)**: chọn `SoCongNo-7.1-arm64.apk` cho điện thoại Android ARM64.
+- **[Tải APK 7.2 trong Releases](https://github.com/ekt0810/so-cong-no-ai/releases/tag/v7.2.0)**: chọn `SoCongNo-7.2-arm64.apk` cho điện thoại Android ARM64.
 - **[Giải thích code bằng tiếng Việt](docs/GIAI_THICH_CODE.md)**: sơ đồ, nhiệm vụ từng file, OCR, lưu đơn, VietQR, danh mục, hủy khoản thu, phục hồi sổ, báo cáo, thông báo và ESP32.
 - **[Nâng cấp 7.1 và cách dùng](docs/NANG_CAP_V7_1.md)** · **[Kiểm chứng 7.1](docs/KIEM_THU_V7_1.md)** · **[Mục lục tài liệu](docs/README.md)**.
 

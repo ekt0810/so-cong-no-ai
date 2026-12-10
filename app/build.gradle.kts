@@ -13,8 +13,8 @@ android {
         applicationId = "com.example.doan24_thu7"
         minSdk = 26
         targetSdk = 37
-        versionCode = 9
-        versionName = "7.1-OCR-VietQR"
+        versionCode = 10
+        versionName = "7.2-OCR-Review"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

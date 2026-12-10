@@ -125,6 +125,10 @@ private fun OcrPanel(vm: DebtViewModel) {
         text={Text("Ảnh đang xem sẽ được gửi đến ${vm.cloudEndpoint} và Google Cloud Vision để nhận diện. Ảnh có thể chứa tên, số điện thoại và công nợ. Chỉ tiếp tục khi được phép xử lý chứng từ này.")},
         confirmButton={TextButton(onClick={consentCloud=false;vm.ocrUri?.let { scan(Uri.parse(it),true) }}){Text("Gửi ảnh để nhận diện")}},
         dismissButton={TextButton(onClick={consentCloud=false}){Text("Hủy")}})
+    if(vm.ocrConfirmNew) AlertDialog(onDismissRequest={vm.ocrConfirmNew=false},title={Text("Xác nhận tạo khách hàng mới")},
+        text={Text("Chưa có hồ sơ khớp SĐT. Tạo ${vm.ocrDraft?.customerName} · ${vm.ocrDraft?.phone}? Chỉ lưu hồ sơ khách và điền bản nháp, chưa ghi đơn/công nợ.")},
+        confirmButton={TextButton(onClick={vm.applyOcrResult()}){Text("Xác nhận tạo mới")}},
+        dismissButton={TextButton(onClick={vm.ocrConfirmNew=false}){Text("Chọn / sửa lại")}})
     Page {
         ScreenIntro("Quét hóa đơn và sổ nợ","Chữ in và viết tay tiếng Việt · dùng ngay trên thiết bị.",Icons.Default.Create)
         InfoBanner("01 Chọn / chụp ảnh → 02 Rà soát & ghép khách → 03 Xác nhận lưu đơn")
@@ -172,28 +176,52 @@ private fun OcrPanel(vm: DebtViewModel) {
             SectionTitle("Bước 2 · Rà soát kết quả OCR")
             AppCard {
                 Text(d.source,color=TextMuted,fontSize=12.sp)
-                Text("Tên đọc được: ${d.customerName.ifBlank { "Chưa rõ" }}")
-                Text("SĐT: ${d.phone.ifBlank { "Chưa rõ" }}")
-                Text("Hạn trả: ${d.dueDate.ifBlank { "Cần nhập" }}")
-                Text("Tổng: ${d.total?.let(::vnd) ?: "Cần đối chiếu"}")
-                Text("Đã trả: ${d.prepaid?.let(::vnd) ?: "Cần nhập"}")
-                d.items.forEach { Text("${it.name} · ${it.quantity} × ${MoneyInput.parse(it.unitPrice)?.let(::vnd) ?: it.unitPrice}",fontSize=13.sp) }
+                AppField("Tên khách hàng OCR",d.customerName) { vm.editOcr(d.copy(customerName=it)) }
+                AppField("Số điện thoại OCR",d.phone) { vm.ocrCustomerId="";vm.editOcr(d.copy(phone=it)) }
+                AppField("Địa chỉ OCR",d.address) { vm.editOcr(d.copy(address=it)) }
+                AppField("Công ty OCR",d.company) { vm.editOcr(d.copy(company=it)) }
+                AppField("Mã số thuế OCR",d.taxCode) { vm.editOcr(d.copy(taxCode=it)) }
+                AppField("Email OCR",d.email) { vm.editOcr(d.copy(email=it)) }
+                AppField("Hạn trả OCR",d.dueDate) { vm.editOcr(d.copy(dueDate=it)) }
+                AppField("Tổng tiền OCR",d.total?.toString().orEmpty()) { vm.editOcr(d.copy(total=MoneyInput.parse(it))) }
+                AppField("Đã trả OCR",d.prepaid?.toString().orEmpty()) { vm.editOcr(d.copy(prepaid=MoneyInput.parse(it))) }
+                Text("Mặt hàng: ${d.items.size} dòng. Đối chiếu số dòng với ảnh gốc.")
+                d.items.forEachIndexed { index,line ->
+                    Text("Dòng ${index+1}",fontWeight=FontWeight.Bold)
+                    d.itemEvidence.getOrNull(index)?.takeIf { it.isNotBlank() }?.let { Text("Dòng gốc (gồm mã/đơn vị/cột khác nếu có): $it",color=TextMuted,fontSize=12.sp) }
+                    fun update(value:DraftLine) { vm.editOcr(d.copy(items=d.items.toMutableList().also { it[index]=value })) }
+                    AppField("Tên hàng OCR ${index+1}",line.name) { update(line.copy(name=it)) }
+                    AppField("Số lượng OCR ${index+1}",line.quantity) { update(line.copy(quantity=it)) }
+                    AppField("Đơn giá OCR ${index+1}",line.unitPrice) { update(line.copy(unitPrice=it)) }
+                    TextButton(onClick={vm.editOcr(d.copy(items=d.items.filterIndexed { i,_->i!=index },itemEvidence=d.itemEvidence.filterIndexed { i,_->i!=index }))}){Text("Xóa dòng ${index+1}")}
+                }
+                OutlinedButton(onClick={vm.editOcr(d.copy(items=d.items+DraftLine(quantity=""),itemEvidence=d.itemEvidence+""))}){Text("+ Bổ sung dòng hàng bị thiếu")}
+                d.unresolvedLines.forEach { raw ->
+                    AppCard {
+                        Text("Dòng chưa tách: $raw",color=Amber)
+                        OutlinedButton(onClick={vm.editOcr(d.copy(items=d.items+DraftLine(raw,"",""),itemEvidence=d.itemEvidence+raw,acknowledgedLines=d.acknowledgedLines+raw))}){Text("Chuyển dòng này thành mặt hàng")}
+                        Row(verticalAlignment=Alignment.CenterVertically) {
+                            Checkbox(checked=raw in d.acknowledgedLines,onCheckedChange={checked->vm.editOcr(d.copy(acknowledgedLines=if(checked)d.acknowledgedLines+raw else d.acknowledgedLines-raw))})
+                            Text("Đã xử lý dòng này / xác nhận đây không phải mặt hàng")
+                        }
+                    }
+                }
                 d.warnings.forEach { Text("• $it",color=Amber,fontSize=13.sp) }
             }
             SectionTitle("Gắn vào hồ sơ khách hàng")
             Text("Xác nhận người nhận nợ theo tên và số điện thoại.",color=TextMuted,fontSize=12.sp)
-            CustomerPicker(vm,vm.ocrCustomerId,showPhone=true) { vm.ocrCustomerId=it;vm.ocrReviewed=false }
-            if(vm.ocrCustomerId.isBlank()) Text("Chưa xác định duy nhất khách hàng. Cần chọn thủ công.",color=Rose)
+            CustomerPicker(vm,vm.ocrCustomerId,showPhone=true) { vm.ocrCustomerId=it;vm.ocrReviewed=false;vm.ocrConfirmNew=false }
+            if(vm.ocrCustomerId.isBlank()) Text("Chưa ghép hồ sơ. Kiểm tra SĐT, chọn khách đã có hoặc xác nhận tạo mới khi điền đơn.",color=Rose)
             vm.customers.find { it.id==vm.ocrCustomerId }?.let { matched ->
                 InfoBanner("Đã ghép: ${matched.name} · ${matched.phone}. Hãy đối chiếu với ảnh gốc.")
             }
-            if(vm.isAdmin) OutlinedButton(onClick={vm.openCustomerFromOcr()},enabled=!vm.ocrBusy,modifier=Modifier.fillMaxWidth()) { Text("+ Thêm khách hàng từ chứng từ") }
-            else Text("Nếu chưa có hồ sơ, nhờ quản lý thêm khách hàng rồi chọn lại.",color=TextMuted,fontSize=12.sp)
+            Text("Khi điền đơn: app ghép SĐT đã có; hồ sơ mới sẽ được xác nhận tạo từ thông tin vừa rà soát.",color=TextMuted,fontSize=12.sp)
+            if(!vm.isAdmin) Text("Nếu chưa có hồ sơ, nhờ quản lý thêm khách hàng rồi chọn lại.",color=TextMuted,fontSize=12.sp)
             Row(verticalAlignment=Alignment.CenterVertically) {
                 Checkbox(checked=vm.ocrReviewed,onCheckedChange={vm.ocrReviewed=it})
-                Text("Tôi đã đối chiếu với chứng từ và chọn đúng khách hàng.")
+                Text("Tôi đã đối chiếu thông tin khách và tất cả dòng với chứng từ.")
             }
-            Button(onClick={vm.applyOcrResult()},enabled=vm.ocrReviewed && vm.ocrCustomerId.isNotBlank() && !vm.ocrBusy,modifier=Modifier.fillMaxWidth()) { Text("Điền vào đơn để kiểm tra") }
+            Button(onClick={vm.applyOcrResult()},enabled=vm.ocrReviewed && !vm.ocrBusy && !vm.saving,modifier=Modifier.fillMaxWidth()) { Text("Điền vào đơn để kiểm tra") }
             Text("Đơn chỉ được lưu sau khi kiểm tra và xác nhận ở màn tiếp theo.",color=TextMuted,fontSize=12.sp)
         }
     }

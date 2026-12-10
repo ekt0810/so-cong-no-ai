@@ -39,17 +39,17 @@ class AiWorkflowTest {
     @Test fun ocrOnlyPrefillsAndNeedsExplicitReviewBeforePersistence() = runBlocking {
         val vm=DebtViewModel(null){today};login(vm);val before=vm.orders.size
         vm.parseOcr("Khách hàng: Nguyễn Văn Hùng\nSĐT: 0908412889\nHàng | 2 | 100000\nTổng tiền: 200000\nĐã trả: 0\nHạn trả: 20/11/2026")
-        vm.applyOcrResult();assertEquals(Screen.HOME,vm.screen)
-        vm.ocrReviewed=true;vm.applyOcrResult();assertEquals(Screen.ORDER_FORM,vm.screen);assertEquals(before,vm.orders.size)
+        vm.applyReviewedOcr();assertEquals(Screen.HOME,vm.screen)
+        vm.ocrReviewed=true;vm.applyReviewedOcr();assertEquals(Screen.ORDER_FORM,vm.screen);assertEquals(before,vm.orders.size)
         vm.saveOrder();assertEquals(before,vm.orders.size)
         vm.orderReviewed=true;vm.saveOrder();assertEquals(before+1,vm.orders.size)
         assertEquals(200_000L,vm.orders.first().total);assertEquals("KH-014",vm.orders.first().customerId)
     }
     @Test fun duplicateOcrCannotCreateTwoDebts() = runBlocking {
         val vm=DebtViewModel(null){today};login(vm)
-        val text="Khách hàng: Nguyễn Văn Hùng\nTổng tiền: 200000\nĐã trả: 0\nHạn trả: 20/11/2026"
+        val text="Khách hàng: Nguyễn Văn Hùng\nSĐT: 0908412889\nHàng | 1 | 200000\nTổng tiền: 200000\nĐã trả: 0\nHạn trả: 20/11/2026"
         val before=vm.orders.size
-        repeat(2) { vm.parseOcr(text);vm.ocrReviewed=true;vm.applyOcrResult();vm.orderReviewed=true;vm.saveOrder() }
+        repeat(2) { vm.parseOcr(text);vm.ocrReviewed=true;vm.applyReviewedOcr();vm.orderReviewed=true;vm.saveOrder() }
         assertEquals(before+1,vm.orders.size);assertTrue(vm.message!!.contains("đã tạo đơn"))
     }
     @Test fun staffCanCreateAnOrderButCannotEditExistingOne() = runBlocking {
@@ -60,7 +60,7 @@ class AiWorkflowTest {
     }
     @Test fun unknownOcrCustomerIsNotSilentlyAssigned() = runBlocking {
         val vm=DebtViewModel(null){today};login(vm);vm.parseOcr("Khách hàng: Người chưa tồn tại\nTổng tiền: 1000")
-        assertEquals("",vm.ocrCustomerId);vm.ocrReviewed=true;vm.applyOcrResult();assertFalse(vm.screen==Screen.ORDER_FORM)
+        assertEquals("",vm.ocrCustomerId);vm.ocrReviewed=true;vm.applyReviewedOcr();assertFalse(vm.screen==Screen.ORDER_FORM)
     }
     @Test fun changingDayRecalculatesDueState() = runBlocking {
         var day=today;val vm=DebtViewModel(null){day};val o=vm.orders.first { it.daysOverdue==0 }

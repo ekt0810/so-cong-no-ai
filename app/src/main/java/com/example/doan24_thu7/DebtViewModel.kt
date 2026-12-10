@@ -191,7 +191,13 @@ class DebtViewModel(private val repository: DebtRepository? = null,
                 }
                 if(generation==ocrGeneration && isLoggedIn) {
                     parseOcr(result.text,result.source)
-                    ocrDraft=ocrDraft?.let { it.copy(warnings=it.warnings+result.warnings) }
+                    ocrDraft=ocrDraft?.let { d ->
+                        val primary=d.rawText.lines().map { normalizeText(it).trim() }.toSet()
+                        val extra=result.alternativeText.lines().mapIndexedNotNull { i,line ->
+                            if(line.isNotBlank() && normalizeText(line).trim() !in primary) "[OCR đối chiếu ${i+1}] $line" else null
+                        }
+                        d.copy(warnings=d.warnings+result.warnings+if(extra.isNotEmpty()) listOf("Có ${extra.size} dòng khác giữa hai bộ OCR. Kiểm tra để tránh bỏ sót/trùng mặt hàng.") else emptyList(),unresolvedLines=d.unresolvedLines+extra)
+                    }
                     ocrDiagnostics=result.diagnostic+if(result.cached) " · dùng lại kết quả ảnh trùng trong phiên" else ""
                     if(result.text.isBlank()) ocrError="Không thấy chữ rõ. Chụp lại đủ sáng hoặc chọn chế độ Viết tay tiếng Việt."
                 }
@@ -289,7 +295,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     }
     private fun clearOcr() {
         ocrGeneration++;ocrJob?.cancel();ocrBusy=false;SmartOcr.clearCache()
-        ocrRaw="";ocrDraft=null;ocrUri=null;ocrReviewed=false;ocrDiagnostics=""
+        ocrRaw="";ocrDraft=null;ocrUri=null;ocrReviewed=false;ocrConfirmNew=false;ocrDiagnostics=""
         ocrOrderFingerprint=null;ocrExpectedTotal=null;ocrOrderText=null
         ocrCustomerId="";ocrError=null;ocrStatus=""
     }
@@ -545,23 +551,56 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     }
     fun parseOcr(text: String, source: String = "OCR trên thiết bị") {
         val limited=text.take(200_000)
-        ocrRaw=limited; ocrDraft=InvoiceParser.parse(limited,source); ocrReviewed=false; ocrError=null
+        ocrRaw=limited; ocrDraft=InvoiceParser.parse(limited,source); ocrReviewed=false; ocrError=null;ocrConfirmNew=false
         val d=ocrDraft!!
         val phone=normalizePhone(d.phone)
-        val matches=customers.filter { (phone.isNotBlank() && normalizePhone(it.phone)==phone) ||
-            (phone.isBlank() && d.customerName.isNotBlank() && normalizeText(it.name)==normalizeText(d.customerName)) }
-        ocrCustomerId=matches.singleOrNull()?.id.orEmpty()
+        val matches=customers.filter { phone.isNotBlank() && normalizePhone(it.phone)==phone }
+        ocrCustomerId=matches.singleOrNull()?.takeIf { d.customerName.isBlank() || normalizeText(it.name)==normalizeText(d.customerName) }?.id.orEmpty()
     }
-    fun applyOcrResult() {
+    var ocrConfirmNew by mutableStateOf(false)
+    fun editOcr(value:OcrDraft) { if(value.customerName!=ocrDraft?.customerName || value.phone!=ocrDraft?.phone) ocrCustomerId="";ocrDraft=value;ocrReviewed=false;ocrConfirmNew=false }
+    fun applyOcrResult() { submit { applyReviewedOcr() } }
+    suspend fun applyReviewedOcr() {
         val d=ocrDraft ?: return
-        if(!ocrReviewed) { toast("Cần đối chiếu kết quả OCR với ảnh gốc"); return }
-        val c=customers.find { it.id==ocrCustomerId }
-        if(c==null) { toast("Chọn hồ sơ khách hàng chính xác trước"); return }
-        openNewOrder(c.id)
-        formItems.clear(); formItems.addAll(d.items.ifEmpty { listOf(DraftLine()) })
-        ordDue=d.dueDate; ordPrepaid=d.prepaid?.toString().orEmpty(); orderReviewed=false
-        ocrExpectedTotal=d.total
-        ocrOrderText=d.rawText;ocrOrderFingerprint=ocrFingerprint(d.rawText,c.id)
+        if(!ocrReviewed) { toast("Cần đối chiếu kết quả OCR với ảnh gốc");return }
+        if(d.unresolvedLines.any { it !in d.acknowledgedLines }) { toast("Cần xử lý hoặc xác nhận từng dòng chưa tách được.");return }
+        if(d.items.isEmpty() || d.items.any { it.name.isBlank() || it.quantity.toIntOrNull()?.let { q -> q>0 }!=true || MoneyInput.parse(it.unitPrice)?.let { p -> p>0 }!=true }) {
+            toast("Kiểm tra đủ tên hàng, số lượng và đơn giá; không tự dùng tổng tiền thay mặt hàng.");return
+        }
+        val totals=d.items.map { row ->
+            val q=row.quantity.toIntOrNull() ?: 0;val price=MoneyInput.parse(row.unitPrice) ?: 0
+            if(q !in 1..100000 || price>MoneyInput.MAX/q.coerceAtLeast(1)) { toast("Số lượng/đơn giá vượt giới hạn hợp lệ");return }
+            q*price
+        }
+        val total=totals.sum()
+        if(total !in 1..MoneyInput.MAX || (d.total!=null && total!=d.total)) {
+            toast("Tổng các dòng khác tổng chứng từ. Sửa/đối chiếu lại mặt hàng và tổng tiền trước khi điền đơn.");return
+        }
+        val phone=normalizePhone(d.phone)
+        val matches=customers.filter { phone.isNotBlank() && normalizePhone(it.phone)==phone }
+        val exact=matches.singleOrNull()
+        if(exact!=null && d.customerName.isNotBlank() && normalizeText(exact.name)!=normalizeText(d.customerName) && ocrCustomerId!=exact.id) {
+            toast("SĐT trùng hồ sơ nhưng tên khác. Chọn và xác nhận đúng khách trước khi tiếp tục.");return
+        }
+        var c=customers.find { it.id==ocrCustomerId } ?: exact
+        if(c==null) {
+            if(!isAdmin) { toast("Nhờ quản lý tạo hồ sơ hoặc chọn khách hàng đã có.");return }
+            if(d.customerName.isBlank() || phone.length !in 9..12) { toast("Chưa đủ tên/SĐT chắc chắn: chọn khách hoặc sửa thông tin trước khi tạo mới.");return }
+            if(!ocrConfirmNew) { ocrConfirmNew=true;return }
+            if(d.email.isNotBlank() && !d.email.matches(Regex("[^\\s@]+@[^\\s@]+\\.[^\\s@]+"))) { toast("Kiểm tra email khách hàng");return }
+            if(d.taxCode.isNotBlank() && !d.taxCode.matches(Regex("[0-9]{10}(-?[0-9]{3})?"))) { toast("Kiểm tra mã số thuế");return }
+            val created=Customer("KH-"+UUID.randomUUID().toString().take(8).uppercase(),d.customerName.trim(),phone,d.address.trim(),1_000_000,false,
+                d.company.trim(),d.taxCode.trim(),d.email.trim())
+            if(!commit(snapshot().copy(customers=listOf(created)+customers),"SAVE_CUSTOMER",created.id)) return
+            c=created
+        }
+        // This action creates only a customer and an editable order draft, never an order/debt.
+        val wasSaving=saving;saving=false
+        try { openNewOrder(c.id) } finally { saving=wasSaving }
+        formItems.clear();formItems.addAll(d.items)
+        ordDue=d.dueDate;ordPrepaid=d.prepaid?.toString().orEmpty();orderReviewed=false
+        ocrExpectedTotal=d.total;ocrOrderText=d.rawText;ocrOrderFingerprint=ocrFingerprint(d.rawText,c.id)
+        ocrConfirmNew=false
     }
     private fun ocrFingerprint(text:String,customerId:String)=MessageDigest.getInstance("SHA-256")
         .digest((normalizeText(text).replace(Regex("\\s+")," ")+";"+customerId).toByteArray())

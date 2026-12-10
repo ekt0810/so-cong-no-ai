@@ -1,0 +1,40 @@
+[
+  {
+    "style": 0,
+    "raw": "HOA DON BAN HANG\nKhach hang: Khach kiem thu\nSDT: 0931104499\nDia chi:12 Duong A\nTen hang | SL| Don gia | Thanh tien\nXi mang |2|85000| 170000\nGach ong | 10|1200| 12000\nTong tien: 182000\nDa tra:20000\nHan tra: 20\/12\/2026",
+    "items": 2,
+    "unresolved": []
+  },
+  {
+    "style": 1,
+    "raw": "HOA DON BAN HANG\nKhach hang: Khach kiem thu\nSDT: 0931104499\nDia chi: 12 DuongA\nSTT | Ten hang | SL | Don gia | Thanh tien\n1 | Xi mang | 2 | 85000 | 170000\n2 | Gach ong | 10 | 1200 | 12000\nTong tien: 182000\nDa tra:20000\nHan tra: 20\/12\/2026",
+    "items": 2,
+    "unresolved": []
+  },
+  {
+    "style": 2,
+    "raw": "HOA DON BAN HANG\nKhach hang: Khach kiem thu\nSDT: 0931104499\nDia chi: 12 DuongA\nSTT | Ten hang | Don gia | SL | Thanh tien\n1 | Xi mang | 85000 | 2 | 170000\n2 | Gach ong | 1200 | 10 | 12000\nTong tien: 182000\nDa tra:20000\nHan tra: 20\/12\/2026",
+    "items": 2,
+    "unresolved": []
+  },
+  {
+    "style": 3,
+    "raw": "HOA DON BAN HANG\nKhach hang: Khach kiem thu\nSDT: 0931104499\nDia chi: 12 Duong A\nTen hang | SL| Don gia | Thanh tien\n1| Xi mang | bao |2|85000|170000\n2| Gach ong | vien | 10|1200| 12000\nTong tien: 182000\nDa tra:20000\nHan tra: 20\/12\/2026",
+    "items": 2,
+    "unresolved": []
+  },
+  {
+    "style": 4,
+    "raw": "HOA DON BAN HANG\nKhach hang: Khach kiem thu\nSDT: 0931104499\nDia chi: 12 Duong A\nTen hang | SL| Don gia | Thanh tien\nXi mang |2|85000 | 170000\nGach ong | 10|1200| 12000\nTong tien: 182000\nDa tra: 20000\nHan tra: 20\/12\/2026",
+    "items": 2,
+    "unresolved": []
+  },
+  {
+    "style": 5,
+    "raw": "HOA DON BAN HANG\nKhach hang: Khach kiem thu\nSDT: 09311 04499\nDia chi: 12 Duong A\nTen hang | SL| Don gia | Thanh tien\nXi mang I2|85000|170000\nGach ong | 10 | 1200 | 12000\nTong tien: 182000\nDa tra: 20000\nHan tra: 20\/12\/2026",
+    "items": 1,
+    "unresolved": [
+      "[Dòng 6] Xi mang I2|85000|170000"
+    ]
+  }
+]

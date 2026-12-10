@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.InvoiceReviewTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-10T16:23:49.567Z" hostname="EKT" time="0.035">
+  <properties/>
+  <testcase name="newCustomerRequiresConfirmationThenOnlyCustomerIsSaved" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.006"/>
+  <testcase name="editingReviewInvalidatesBothConfirmations" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.003"/>
+  <testcase name="nameConflictWithMatchingPhoneRequiresExplicitSelection" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.004"/>
+  <testcase name="totalOnlyNeverCreatesAnInventedItem" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.0"/>
+  <testcase name="identicalUnparsedRowsRemainSeparateReviewTasks" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.001"/>
+  <testcase name="blankSpacingDoesNotBecomeAnUnresolvedItem" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.001"/>
+  <testcase name="tableLayoutsKeepEveryValidItem" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.008"/>
+  <testcase name="failedTableRowsAreRetainedEvenWhenTheirNameLooksLikeALabel" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.0"/>
+  <testcase name="unresolvedRowsBlockCustomerAndOrderCreation" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.003"/>
+  <testcase name="missingOrConflictingPhoneCannotCreateAProfile" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.004"/>
+  <testcase name="malformedRowsAndWrappedNamesAreNeverDiscarded" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.001"/>
+  <testcase name="buyerContactDoesNotUseShopPhone" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.001"/>
+  <testcase name="blankCellsCannotShiftPriceIntoQuantity" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

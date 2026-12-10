@@ -1,0 +1,9 @@
+
+com.example.doan24_thu7.InvoiceImageTest:..
+com.example.doan24_thu7.InvoiceReviewUiTest:.
+
+Time: 12.168
+
+OK (3 tests)
+
+
