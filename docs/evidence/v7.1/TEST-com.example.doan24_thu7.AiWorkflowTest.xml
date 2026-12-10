@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.AiWorkflowTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-10T08:23:26.234Z" hostname="EKT" time="1.448">
+  <properties/>
+  <testcase name="staffCannotApplyCreditLimitOrChangeBank" classname="com.example.doan24_thu7.AiWorkflowTest" time="1.033"/>
+  <testcase name="duplicateOcrCannotCreateTwoDebts" classname="com.example.doan24_thu7.AiWorkflowTest" time="0.104"/>
+  <testcase name="changingDayRecalculatesDueState" classname="com.example.doan24_thu7.AiWorkflowTest" time="0.019"/>
+  <testcase name="staffCanCreateAnOrderButCannotEditExistingOne" classname="com.example.doan24_thu7.AiWorkflowTest" time="0.025"/>
+  <testcase name="unknownOcrCustomerIsNotSilentlyAssigned" classname="com.example.doan24_thu7.AiWorkflowTest" time="0.015"/>
+  <testcase name="storageFailureDoesNotShowSuccessfulPayment" classname="com.example.doan24_thu7.AiWorkflowTest" time="0.204"/>
+  <testcase name="ocrOnlyPrefillsAndNeedsExplicitReviewBeforePersistence" classname="com.example.doan24_thu7.AiWorkflowTest" time="0.015"/>
+  <testcase name="corruptedStorageIsNotOverwrittenByDemoData" classname="com.example.doan24_thu7.AiWorkflowTest" time="0.008"/>
+  <testcase name="overpaymentIsRejectedWithoutChangingLedger" classname="com.example.doan24_thu7.AiWorkflowTest" time="0.009"/>
+  <testcase name="paymentPersistsAndRecomputesDebt" classname="com.example.doan24_thu7.AiWorkflowTest" time="0.014"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

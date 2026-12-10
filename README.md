@@ -1,6 +1,16 @@
-# Sổ Công Nợ AI — Đồ án 24, phiên bản 7.0
+# Sổ Công Nợ AI — Đồ án 24, phiên bản 7.1
 
-**Bản mới nhất: 7.0-AI.** Bổ sung hủy ghi nhận khoản thu có lý do/nhật ký, phiếu thu PDF/CSV, đối chiếu từng khách, nhập/xuất danh mục CSV, bản lưu trước lần ghi và phục hồi sổ hỏng có xác nhận. Đọc [hướng dẫn v7](docs/NANG_CAP_V7.md) và [kết quả kiểm chứng v7](docs/KIEM_THU_V7.md). JSON schema 4 đọc dữ liệu các bản trước; giữ sao lưu trước khi nâng cấp.
+## Tải app và giải thích code
+
+- **[Tải APK 7.1 trong Releases](https://github.com/ekt0810/so-cong-no-ai/releases/tag/v7.1.0)**: chọn `SoCongNo-7.1-arm64.apk` cho điện thoại Android ARM64.
+- **[Giải thích code bằng tiếng Việt](docs/GIAI_THICH_CODE.md)**: sơ đồ, nhiệm vụ từng file, OCR, lưu đơn, VietQR, danh mục, hủy khoản thu, phục hồi sổ, báo cáo, thông báo và ESP32.
+- **[Nâng cấp 7.1 và cách dùng](docs/NANG_CAP_V7_1.md)** · **[Kiểm chứng 7.1](docs/KIEM_THU_V7_1.md)** · **[Mục lục tài liệu](docs/README.md)**.
+
+**7.1-OCR-VietQR kế thừa trực tiếp bản 7.0 ngày 05/12/2026**, giữ schema 4, danh mục CSV, hủy khoản thu, đối chiếu khách, phục hồi sổ, báo cáo, thông báo nền và ESP32 LAN. Bổ sung OCR chọn/chụp ảnh thật, thêm khách từ chứng từ và QR thanh toán có sẵn cho khách cũ/mới. Version code tăng từ 8 lên 9.
+
+Nhánh 4.4 trước đó xuất phát từ 4.3, không phải nền nâng cấp 7.0; dùng **7.1** thay thế. Lịch sử Git giữ riêng commit phục hồi nguyên nền 7.0 để đối chiếu nguồn kế thừa.
+
+**Nền tảng 7.0-AI.** Bổ sung hủy ghi nhận khoản thu có lý do/nhật ký, phiếu thu PDF/CSV, đối chiếu từng khách, nhập/xuất danh mục CSV, bản lưu trước lần ghi và phục hồi sổ hỏng có xác nhận. Đọc [hướng dẫn v7](docs/NANG_CAP_V7.md) và [kết quả kiểm chứng v7](docs/KIEM_THU_V7.md). JSON schema 4 đọc dữ liệu các bản trước; giữ sao lưu trước khi nâng cấp.
 
 **Nền tảng 6.0:** Danh mục SKU/giá/đơn vị, trợ lý mặt hàng từ danh mục/lịch sử, PDF/CSV công nợ/thu tiền, tuổi nợ, bộ lọc, nhật ký, nhắc nợ nền và ESP32 LAN có ACK. [Hướng dẫn v6](docs/NANG_CAP_V6.md), [kiểm chứng v6](docs/KIEM_THU_V6.md), [firmware và đấu nối](firmware/README.md). Đã biên dịch firmware và thử giao tiếp bằng mock; chưa thử mạch vật lý.
 
@@ -20,7 +30,7 @@
 
 **Demo mới:** Tổng quan → **Danh mục mặt hàng**, thêm SKU `XM01`, Xi măng, bao, 90000; tạo đơn → trợ lý mặt hàng → nhập `XM01 | 2`. Báo cáo có thu tiền, tuổi nợ và công nợ PDF/CSV. Bật nhắc hằng ngày trong Cài đặt nếu cần thông báo khi app đóng. AI phân tích và LAN đồng bộ khi app mở. Không tự gửi tin, phê duyệt hạn mức hoặc xác nhận đã nhận tiền.
 
-Bản mở rộng Android từ `CodeApp24.zip`, đối chiếu ảnh đề bài và `DoAn24-V1.docx` được cung cấp. Bản này triển khai năm chức năng AI trong ứng dụng Jetpack Compose, có mã huấn luyện mô hình, OCR trên thiết bị, máy chủ OCR chữ viết tay tùy chọn và bộ kiểm thử. Bản 2.0 chạy cả OCR hóa đơn và OCR chữ viết tay tiếng Việt trên thiết bị, không cần API key hoặc máy chủ. Có nút quét mẫu ngay trong app, sao lưu/khôi phục JSON và quy trình huấn luyện từ CSV có ngày giao dịch.
+Bản mở rộng Android từ `CodeApp24.zip`, đối chiếu ảnh đề bài và `DoAn24-V1.docx` được cung cấp. Bản này triển khai năm chức năng AI trong ứng dụng Jetpack Compose, có mã huấn luyện mô hình, OCR trên thiết bị, máy chủ OCR chữ viết tay tùy chọn và bộ kiểm thử. Bản 2.0 chạy cả OCR hóa đơn và OCR chữ viết tay tiếng Việt trên thiết bị, không cần API key hoặc máy chủ. Dùng chọn/chụp ảnh thật trong app, sao lưu/khôi phục JSON và quy trình huấn luyện từ CSV có ngày giao dịch.
 
 ## Mở và chạy
 
@@ -54,7 +64,7 @@ Trong **Nhắc nợ & OCR → Cài đặt**, quản lý nhập tên cửa hàng,
 
 QR hiển thị trong app được tạo tại chỗ, chứa ngân hàng, tài khoản, số dư nợ và nội dung. Chia sẻ gồm ảnh PNG và bản nháp. Mở SMS chỉ mở ứng dụng nhắn tin, **không gửi tự động**. Bản nháp chứa thêm Quick Link HTTPS đến VietQR. Khi mở liên kết, nhà cung cấp ảnh nhận các tham số thanh toán trong URL; khi dùng chính thức, cấu hình mã mẫu riêng theo tài liệu VietQR. Nếu liên kết ảnh không hoạt động, QR PNG được tạo trên thiết bị vẫn dùng để đối chiếu/đọc.
 
-Không có tài khoản nhận tiền mặc định trong bản bàn giao. Tài khoản toàn số 0 trong kiểm thử chỉ là fixture, **không dùng chuyển tiền**. Kiểm tra người nhận thực tế bằng ứng dụng ngân hàng trước khi dùng. App không tích hợp thông báo giao dịch ngân hàng: tạo/quét QR không có nghĩa đã nhận tiền. Nhân viên phải ghi nhận thanh toán tại màn Thanh toán.
+Bản 7.1 cấu hình tài khoản MB do chủ cửa hàng cung cấp khi sổ chưa có ngân hàng; giữ nguyên tài khoản đã cấu hình. Xem `docs/NANG_CAP_V7_1.md`. Tài khoản toàn số 0 trong kiểm thử chỉ là fixture, **không dùng chuyển tiền**. Kiểm tra người nhận thực tế bằng ứng dụng ngân hàng trước khi dùng. App không tích hợp thông báo giao dịch ngân hàng: tạo/quét QR không có nghĩa đã nhận tiền. Nhân viên phải ghi nhận thanh toán tại màn Thanh toán.
 
 ## OCR
 
@@ -64,7 +74,7 @@ Ba chế độ được đóng gói sẵn:
 - **Viết tay tiếng Việt:** PP-OCRv6 tách dòng; VietOCR Transformer tinh chỉnh cho chữ viết tay tiếng Việt đọc từng dòng. Ảnh một dòng được nhận diện trực tiếp. Cắt lề trắng trước khi đổi kích thước giúp giữ nét và dấu.
 - **Chữ in nhanh:** ML Kit Latin, phù hợp chứng từ chữ in rõ.
 
-Trong bộ demo, bấm **Quét hóa đơn mẫu** để tạo một ảnh có hai mặt hàng, hạn trả sau ngày hiện tại 10 ngày và thực sự chạy OCR trên ảnh đó. Bấm **Thử ảnh chữ viết tay** để chạy mô hình trên ảnh chữ viết tay công khai. Đây là đoạn chữ để thử nhận diện, không phải giao dịch hay sổ nợ thật.
+Bản 7.1 dùng **Chọn ảnh** hoặc **Chụp ảnh** trong luồng chính. Ảnh mẫu và `DemoDocuments.kt` được giữ trong kiểm thử; không còn nút quét mẫu trên màn OCR.
 
 Kết quả luôn hiện cùng ảnh gốc, thời gian và số vùng có độ tin cậy thấp. Độ tin cậy mô hình không phải xác suất đúng đã hiệu chuẩn. Một ký tự/số tiền vẫn có thể sai dù không có cờ cảnh báo. Không tự sửa số tiền bằng suy đoán. Chứng từ chữ nghiêng, ảnh tối, nét dính hoặc nhiều cột có thể cần cắt ảnh và sửa thủ công.
 

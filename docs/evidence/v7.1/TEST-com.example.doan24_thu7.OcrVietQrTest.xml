@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.OcrVietQrTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-10T08:23:31Z" hostname="EKT" time="0.256">
+  <properties/>
+  <testcase name="suppliedMbQrAndGeneratedQrHaveSameReceiverAndValidCrc" classname="com.example.doan24_thu7.OcrVietQrTest" time="0.007"/>
+  <testcase name="addingCustomerFromOcrReturnsToReviewAndRequiresBothConfirmations" classname="com.example.doan24_thu7.OcrVietQrTest" time="0.023"/>
+  <testcase name="newCustomersGetOpenAmountQrWithDistinctReferences" classname="com.example.doan24_thu7.OcrVietQrTest" time="0.001"/>
+  <testcase name="parsesNumberedAndUnitColumnsAndPlainRowsWithoutInventingQuantity" classname="com.example.doan24_thu7.OcrVietQrTest" time="0.008"/>
+  <testcase name="setupPreservesExistingOrPartiallyEnteredBank" classname="com.example.doan24_thu7.OcrVietQrTest" time="0.001"/>
+  <testcase name="normalNewCustomerOpensProfileReadyForQr" classname="com.example.doan24_thu7.OcrVietQrTest" time="0.012"/>
+  <testcase name="reconstructsColumnsInReadingOrderForRealOcr" classname="com.example.doan24_thu7.OcrVietQrTest" time="0.203"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

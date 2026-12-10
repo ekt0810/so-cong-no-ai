@@ -1,0 +1,12 @@
+{
+  "upgrade": "7.0 code 8 -> 7.1 code 9",
+  "schema": 4,
+  "customers": 5,
+  "orders": 34,
+  "payments": 34,
+  "products": 2,
+  "voided_receipts": 1,
+  "all_existing_data_preserved": true,
+  "previous_checkpoint_preserved": true,
+  "bank_configured_only_when_empty": true
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.CrossFeatureTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-12-10T08:23:29.938Z" hostname="EKT" time="0.356">
+  <properties/>
+  <testcase name="resetDemoInvalidatesPendingReviewAndNavigationHistory" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.01"/>
+  <testcase name="savingManualOrderDoesNotDiscardUnrelatedOcrResult" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.027"/>
+  <testcase name="unknownEditedOrderCannotBeSilentlySavedAsNew" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.009"/>
+  <testcase name="aiCustomerSelectionCannotReassignNewOrderDraft" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.006"/>
+  <testcase name="changingOcrDraftCustomerKeepsDuplicateDetectionBoundToSavedCustomer" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.033"/>
+  <testcase name="failedSaveKeepsDraftForRetryWithoutDuplicateDebt" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.013"/>
+  <testcase name="ocrOrderPartialPaymentSettlementAiAndReloadStayConsistent" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.096"/>
+  <testcase name="restoreClosesReviewedDraftAndCannotRecreateItInAnotherLedger" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.021"/>
+  <testcase name="changingAccountCannotReusePreviousUsersConfirmedDraft" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.019"/>
+  <testcase name="staffIsDeniedEveryAdministrativeMutation" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.026"/>
+  <testcase name="aiCustomerSelectionCannotMoveAnExistingOrderOrItsPayments" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.028"/>
+  <testcase name="backupPreviewCannotOverwritePaymentCommittedAfterPreview" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.022"/>
+  <testcase name="successfulSaveConsumesReviewAndCannotBeRepeated" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.008"/>
+  <testcase name="analysisFromPreviousLoginCannotReplaceCurrentSession" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.017"/>
+  <testcase name="restoreStartedBeforeLogoutCannotCommitAfterRelogin" classname="com.example.doan24_thu7.CrossFeatureTest" time="0.019"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -52,6 +52,7 @@ fun CustomersScreen(vm:DebtViewModel) {
                 Text(vnd(debt),color=if(debt>c.creditLimit) Rose else TextMain,fontWeight=FontWeight.Bold,fontSize=17.sp)
             }
             if(debt>c.creditLimit) StatusPill("Vượt hạn mức",Rose)
+            TextButton(onClick={vm.openCustomerQr(c.id)}) { Text("VietQR thanh toán") }
         } }
     }
 }
@@ -76,6 +77,7 @@ fun OrdersScreen(vm:DebtViewModel) {
         } }
         item("search") { SearchField("Tìm mã đơn, tên hoặc điện thoại",query) { query=it.take(120) } }
         item("add") { Button(onClick={vm.openNewOrder()},modifier=Modifier.fillMaxWidth()) { Text("+ Tạo đơn mới") } }
+        item("ocr") { OutlinedButton(onClick={vm.reminderTab=1;vm.open(Screen.AI_REMINDER)},modifier=Modifier.fillMaxWidth()) { Text("Tạo đơn từ ảnh / camera (OCR)") } }
         item("count") { SectionTitle("Giao dịch · ${rows.size}") }
         if(rows.isEmpty()) item("empty") { EmptyText("Không có đơn hàng phù hợp với bộ lọc hiện tại.") }
         items(rows,key={it.id},contentType={"order"}) { o -> OrderRow(o) { vm.openPayment(o) } }

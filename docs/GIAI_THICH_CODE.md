@@ -1,138 +1,103 @@
-# Giải thích code Sổ Công Nợ AI 4.4
+# Giải thích code Sổ Công Nợ AI 7.1
 
-Tài liệu dành cho người muốn đọc, sửa và trình bày đồ án. Các liên kết bên dưới mở đúng file trong kho GitHub. Ví dụ tiền là số nguyên VND; dữ liệu ví dụ không đại diện giao dịch ngân hàng đã xảy ra.
+Tài liệu này mô tả **bản 7.1 kế thừa đúng nền 7.0 ngày 05/12/2026**. Các liên kết mở trực tiếp file nguồn; số tiền trong ví dụ là số nguyên VND.
 
-## 1. App giải quyết việc gì?
-
-App quản lý khách hàng, đơn bán chịu và các lần thu tiền. Từ dữ liệu đó, app tính dư nợ, theo dõi hạn trả, đề xuất việc cần làm, soạn nhắc nợ và tạo VietQR. Người dùng có thể chụp/chọn ảnh chứng từ để OCR điền một bản nháp đơn, rồi kiểm tra trước khi lưu.
-
-Ứng dụng chính viết bằng **Kotlin + Jetpack Compose**. OCR chạy trên thiết bị bằng các thư viện và mô hình đóng gói trong APK. Phần Python dùng huấn luyện mô hình tín nhiệm và cung cấp một máy chủ OCR tùy chọn; app không cần máy chủ này để đọc ảnh trên thiết bị.
-
-## 2. Cấu trúc thư mục và thứ tự đọc
+## 1. Cấu trúc và cách đọc
 
 ```text
-app/
-  src/main/java/com/example/doan24_thu7/
-    MainActivity.kt          Điểm vào Android và chọn màn hình
-    DebtViewModel.kt         Trạng thái, nghiệp vụ, điều phối lưu dữ liệu
-    Models.kt                Khách hàng, đơn hàng, mặt hàng, màn hình
-    OrderFormScreen.kt       Sửa và xác nhận bản nháp đơn
-    AiReminderScreen.kt      Nhắc nợ, OCR, cài đặt tài khoản nhận tiền
-    CustomerQrScreen.kt      QR riêng theo khách, sửa số tiền, lưu/chia sẻ
-    ai/                      OCR, parser, VietQR, tín nhiệm, gợi ý
-    data/                    Sổ JSON, mã hóa/giải mã dữ liệu, dữ liệu minh họa
-  src/test/                  Kiểm thử nghiệp vụ trên máy tính
-  src/androidTest/           Kiểm thử OCR, QR và thao tác trên Android
-ocr-engine/                  Bộ tích hợp PaddleOCR và các mô hình ONNX
-ml/                          Huấn luyện và đánh giá mô hình tín nhiệm
-ocr-server/                  Gateway Google Cloud Vision tùy chọn
-firmware/CounterDesk/         Chương trình ESP32 tại quầy
-docs/                        Hướng dẫn, giải thích và bằng chứng kiểm thử
+app/src/main/java/com/example/doan24_thu7/
+  MainActivity.kt       Khởi động, chọn màn hình, màn khách/đơn/thanh toán
+  Models.kt             Khách, đơn, mặt hàng, vai trò và Screen
+  DebtViewModel.kt      Trạng thái, kiểm tra nghiệp vụ, điều phối lưu sổ
+  AiReminderScreen.kt   Chọn/chụp ảnh, rà soát OCR, nhắc nợ và cài đặt
+  CustomerQrScreen.kt   VietQR theo khách, số tiền, lưu/chia sẻ ảnh
+  OrderFormScreen.kt    Sửa bản nháp và xác nhận lưu đơn
+  catalog/             Danh mục và phân tích CSV
+  ai/                  OCR, parser, QR, tín nhiệm và gợi ý
+  data/                JSON schema 4, kiểm tra dữ liệu, sổ/bản lưu trước
+  reports/             Công nợ, thu tiền, đối chiếu khách, PDF/CSV
+  notifications/       Lịch nhắc công nợ trên điện thoại
+  iot/                 Cấu hình và giao thức ESP32 LAN
+app/src/test/           Kiểm thử nghiệp vụ trên máy tính
+app/src/androidTest/    Kiểm thử UI, OCR, QR, PDF, phục hồi và thiết bị
+ocr-engine/             Tích hợp PaddleOCR và trọng số ONNX
+ml/                     Huấn luyện mô hình tín nhiệm bằng Python
+ocr-server/             Gateway OCR cloud tùy chọn
+firmware/               ESP32 từ nền 7.0
 ```
 
-Nên đọc theo thứ tự: [Models.kt](../app/src/main/java/com/example/doan24_thu7/Models.kt) → [MainActivity.kt](../app/src/main/java/com/example/doan24_thu7/MainActivity.kt) → [DebtViewModel.kt](../app/src/main/java/com/example/doan24_thu7/DebtViewModel.kt), sau đó chọn một luồng bên dưới để lần theo.
+Đọc [Models.kt](../app/src/main/java/com/example/doan24_thu7/Models.kt) trước, rồi [MainActivity.kt](../app/src/main/java/com/example/doan24_thu7/MainActivity.kt) và [DebtViewModel.kt](../app/src/main/java/com/example/doan24_thu7/DebtViewModel.kt). Sau đó chọn một luồng dưới đây để lần theo.
 
-## 3. Kiến trúc: màn hình, nghiệp vụ và nơi lưu
+## 2. Giao diện, trạng thái và lưu dữ liệu
 
 ```mermaid
 flowchart TD
-    A[Người dùng bấm nút trên màn hình Compose] --> B[DebtViewModel]
-    B --> C[Kiểm tra dữ liệu và quyền]
-    C --> D[OCR / parser / tín nhiệm / tạo VietQR]
-    C --> E[commit: ghi sổ JSON an toàn]
-    E --> F[LocalDebtRepository và AtomicFile]
-    F --> G[install: cập nhật trạng thái và chỉ mục]
-    G --> H[Compose vẽ lại giao diện]
+    A[Người dùng thao tác trên Compose] --> B[DebtViewModel]
+    B --> C[Kiểm tra quyền và dữ liệu]
+    C --> D[OCR / parser / tính toán / tạo QR]
+    C --> E[commit snapshot]
+    E --> F[Repository ghi sổ và bản lưu trước]
+    F --> G[install cập nhật trạng thái và chỉ mục]
+    G --> A
 ```
 
-Màn hình nhận `vm: DebtViewModel`, đọc trạng thái và gọi hàm khi có thao tác. `mutableStateOf` và `mutableStateListOf` giúp Compose biết khi nào cần vẽ lại. Ví dụ `ocrBusy=true` làm hiện tiến trình nhận diện; thay `formItems` làm danh sách mặt hàng cập nhật.
+Màn hình đọc các biến `mutableStateOf`/`mutableStateListOf` trong ViewModel. Khi dữ liệu đổi, Compose vẽ lại phần cần cập nhật. ViewModel giữ trạng thái qua xoay màn hình; repository giữ sổ sau khi đóng/mở app.
 
-`DebtViewModel` giữ dữ liệu qua thao tác xoay màn hình khi Activity được tạo lại. Việc tồn tại sau khi đóng/mở app dựa vào tệp lưu của repository, không dựa vào ViewModel.
+`DebtApp()` dùng `when(vm.screen)` để chọn màn hình. `open()`, `back()` và `openTab()` điều hướng. `selectedCustomerId` phục vụ xem hồ sơ, còn `orderCustomerId` giữ khách của đơn đang sửa để việc duyệt màn AI không đổi nhầm người nhận nợ.
 
-## 4. Dữ liệu được biểu diễn thế nào?
+`login()` dùng các tài khoản cố định của đồ án; `isAdmin` chặn những thao tác dành cho quản lý. Đây chưa phải dịch vụ xác thực thương mại.
 
-| Kiểu dữ liệu | Ý nghĩa | Ví dụ trường chính |
-|---|---|---|
-| `Customer` | Hồ sơ khách | `id`, `name`, `phone`, `creditLimit`, `iotAlert` |
-| `OrderItem` | Một dòng hàng đã lưu | `name`, `qty`, `unitPrice` |
-| `Order` | Đơn của một khách | `customerId`, `items`, `total`, `paid`, `dueDate` |
-| `DraftLine` | Dòng đang nhập/chỉnh sửa | Số lượng và đơn giá là chuỗi để cho phép ô đang trống |
-| `OcrDraft` | Kết quả đọc chứng từ | Văn bản, khách đọc được, mặt hàng, tổng, đã trả, cảnh báo |
-| `PaymentRecord` | Một lần thu tiền | Mã đơn, số tiền, ngày thu, hình thức, số dư sau thu |
-| `BankSettings` | Tài khoản cửa hàng nhận tiền | BIN ngân hàng, số tài khoản, tên chủ tài khoản |
-| `DebtSnapshot` | Toàn bộ sổ tại một thời điểm | Khách, đơn, khoản thu, ngân hàng và nhật ký |
+## 3. Các kiểu dữ liệu quan trọng
 
-Các kiểu nghiệp vụ bổ sung nằm trong [AiModels.kt](../app/src/main/java/com/example/doan24_thu7/ai/AiModels.kt), còn `DebtSnapshot` nằm trong [DebtRepository.kt](../app/src/main/java/com/example/doan24_thu7/data/DebtRepository.kt).
+| Kiểu | Ý nghĩa |
+|---|---|
+| `Customer` | Tên/SĐT, hạn mức, công ty, MST, email, người phụ trách |
+| `OrderItem` | Tên hàng, số lượng, đơn giá của một dòng đã lưu |
+| `Order` | Khách, các dòng hàng, tổng, đã trả, hạn trả, ngày tạo |
+| `DraftLine` | Dòng đang nhập; số lượng/giá là chuỗi để ô có thể đang trống |
+| `OcrDraft` | Văn bản OCR, thông tin đọc được, mặt hàng và cảnh báo |
+| `PaymentRecord` | Một lần thu; có thời điểm/người/lý do hủy và `isVoided` |
+| `Product` | SKU, tên, đơn vị, giá, tên gọi khác, trạng thái bán |
+| `BankSettings` | Tài khoản cửa hàng nhận tiền |
+| `DebtSnapshot` | Khách, đơn, khoản thu, danh mục, ngân hàng, nhật ký, cấu hình thiết bị |
 
-`Order.remaining` được tính bằng `(total - paid).coerceAtLeast(0L)`. `Long` dùng lưu tiền nguyên VND. `MoneyInput.parse()` nhận các cách nhập như `100000`, `100.000`, `100k` và từ chối giá trị không hợp lệ; không dùng số thực để cộng tiền.
+`Order.remaining = max(total - paid, 0)`. Tiền dùng `Long`, không dùng số thực để cộng tiền. `MoneyInput.parse()` nhận các định dạng như `100000`, `100.000`, `100k`, kiểm tra giới hạn rồi trả số nguyên.
 
-Ví dụ: 2 bao × 85.000 đ = 170.000 đ; trả trước 20.000 đ thì dư nợ của đơn là 150.000 đ. Dư nợ khách là tổng `remaining` của mọi đơn có cùng `customerId`.
+Ví dụ 2 bao × 85.000 = 170.000 đ; đã trả 20.000 thì còn 150.000 đ. Dư nợ khách là tổng `remaining` của các đơn thuộc khách đó.
 
-## 5. Điểm vào, điều hướng và quyền
-
-[MainActivity.kt](../app/src/main/java/com/example/doan24_thu7/MainActivity.kt) tạo giao diện và ViewModel với `LocalDebtRepository`. Hàm `DebtApp()` dùng `when(vm.screen)` để chọn màn hình. Danh sách màn hình nằm trong enum `Screen` của `Models.kt`; thanh điều hướng nằm trong [OverviewScreens.kt](../app/src/main/java/com/example/doan24_thu7/OverviewScreens.kt).
-
-Các hàm `open()`, `back()` và `openTab()` quản lý lịch sử điều hướng. `selectedCustomerId` phục vụ màn hồ sơ; `orderCustomerId` giữ khách của bản nháp đơn. Hai biến này tách biệt để việc xem khách khác trong phần AI không âm thầm đổi người nhận nợ của đơn đang sửa.
-
-`login()` đối chiếu bốn tài khoản cố định theo đồ án. `isAdmin` giới hạn các thao tác như sửa hồ sơ, thay ngân hàng, áp dụng hạn mức. Đây là cơ chế demo cục bộ, chưa phải dịch vụ đăng nhập thương mại.
-
-## 6. Luồng chọn ảnh/chụp ảnh và OCR
+## 4. Luồng ảnh thật → OCR → bản nháp
 
 ```mermaid
 flowchart TD
-    A[Chọn ảnh hoặc TakePicture] --> B[URI của ảnh]
+    A[GetContent hoặc TakePicture] --> B[URI ảnh]
     B --> C[DebtViewModel.scanOcr]
     C --> D[SmartOcr.recognize]
-    D --> E{Chế độ}
-    E --> F[ML Kit: chữ in nhanh]
-    E --> G[PP-OCRv6: hóa đơn]
-    E --> H[PP-OCRv6 và VietOCR: viết tay]
-    F --> I[Văn bản cùng bố cục hàng]
-    G --> I
-    H --> I
-    I --> J[InvoiceParser.parse]
-    J --> K[OcrDraft: mặt hàng và cảnh báo]
-    K --> L[Người dùng rà soát và ghép khách]
+    D --> E[ML Kit / PP-OCRv6 / VietOCR]
+    E --> F[Ghép vùng chữ theo hàng]
+    F --> G[InvoiceParser.parse]
+    G --> H[OcrDraft và cảnh báo]
+    H --> I[Rà soát và ghép khách]
+    I --> J[applyOcrResult chỉ điền bản nháp]
+    J --> K[Kiểm tra rồi saveOrder]
 ```
 
-### 6.1. Giao diện nhận ảnh
+`OcrPanel()` trong [AiReminderScreen.kt](../app/src/main/java/com/example/doan24_thu7/AiReminderScreen.kt) dùng `GetContent()` để chọn ảnh và `TakePicture()` để camera ghi ảnh. [AndroidAiServices.kt](../app/src/main/java/com/example/doan24_thu7/ai/AndroidAiServices.kt) tạo URI cache qua FileProvider, kiểm tra ảnh, giảm kích thước và xoay theo EXIF. Hủy camera không chạy OCR.
 
-`OcrPanel()` trong [AiReminderScreen.kt](../app/src/main/java/com/example/doan24_thu7/AiReminderScreen.kt) đăng ký hai Android Activity Result:
+`scanOcr()` đặt trạng thái bận, chạy coroutine và nhận văn bản/kết quả lỗi. Mã thế hệ của tác vụ giúp kết quả cũ không cập nhật vào phiên quét mới. [SmartOcr.kt](../app/src/main/java/com/example/doan24_thu7/ai/SmartOcr.kt) chọn chế độ:
 
-- `GetContent()` mở nơi chọn ảnh và trả về URI.
-- `TakePicture()` yêu cầu ứng dụng camera ghi ảnh vào URI do app tạo.
+- `FAST`: ML Kit chữ in.
+- `DOCUMENT`: PP-OCRv6 hóa đơn.
+- `HANDWRITING`: VietOCR tiếng Việt cùng bộ tách vùng chữ.
+- `AUTO`: đọc nhanh, khi thiếu trường và đủ bộ nhớ thì đối chiếu với PP-OCRv6.
+- `CLOUD`: gateway được cấu hình, chỉ gửi ảnh sau xác nhận.
 
-[AndroidAiServices.cameraUri()](../app/src/main/java/com/example/doan24_thu7/ai/AndroidAiServices.kt) tạo file cache và URI qua `FileProvider`. Cấu hình quyền chia sẻ URI nằm trong [AndroidManifest.xml](../app/src/main/AndroidManifest.xml) và [file_paths.xml](../app/src/main/res/xml/file_paths.xml). Khi hủy camera, app không gọi OCR.
+Điểm chọn kết quả tự động dựa trên mức đầy đủ của các trường, không phải xác suất đúng. Cache băm ảnh + chế độ giúp tránh đọc lại cùng ảnh trong phiên. [AiWorkGate.kt](../app/src/main/java/com/example/doan24_thu7/ai/AiWorkGate.kt) giới hạn một tác vụ native và hai tác vụ chờ.
 
-`decodeImage()` kiểm tra ảnh, giảm kích thước trước khi xử lý và đọc EXIF để xoay đúng hướng. Ảnh xem trước giúp đối chiếu kết quả với chứng từ gốc.
+[OcrLayout.kt](../app/src/main/java/com/example/doan24_thu7/ai/OcrLayout.kt) nhóm các vùng chữ gần cùng tọa độ dọc, sắp theo chiều ngang và nối ô hàng bằng `|`. PP-OCRv6 có xử lý cùng mục đích trong [OfflineDocumentOcr.kt](../app/src/main/java/com/example/doan24_thu7/ai/OfflineDocumentOcr.kt). Việc này giúp tên, số lượng và giá không bị nối thành các cột lẫn lộn.
 
-### 6.2. ViewModel điều phối
+## 5. Parser tách mặt hàng thế nào?
 
-`scanOcr()` đặt trạng thái đang đọc, hủy kết quả rà soát cũ, chọn chế độ và chạy coroutine. Khi có kết quả, nó gọi `parseOcr()`; khi lỗi, nó đưa thông báo vào `ocrError`. Mã thế hệ của tác vụ giúp kết quả cũ không cập nhật nhầm vào phiên quét mới.
-
-[SmartOcr.kt](../app/src/main/java/com/example/doan24_thu7/ai/SmartOcr.kt) xử lý các chế độ:
-
-| Chế độ | Hoạt động |
-|---|---|
-| `FAST` | Dùng ML Kit đọc chữ in |
-| `DOCUMENT` | Dùng PP-OCRv6 phát hiện vùng chữ và đọc hóa đơn |
-| `HANDWRITING` | Dùng VietOCR cho chữ viết tay tiếng Việt |
-| `AUTO` | Đọc nhanh trước; khi thiếu trường và đủ bộ nhớ thì thử PP-OCRv6, chọn kết quả theo mức đầy đủ của trường |
-| `CLOUD` | Gửi tới gateway đã cấu hình sau khi người dùng xác nhận; có nhánh dự phòng chữ in trên thiết bị |
-
-Điểm dùng trong chế độ tự động dựa trên sự có mặt của tổng tiền, SĐT, hạn trả, tiền đã trả và số dòng hàng. Điểm này không phải xác suất OCR đúng.
-
-`SmartOcr` còn băm nội dung ảnh và chế độ để tái sử dụng kết quả ảnh trùng trong phiên. [AiWorkGate.kt](../app/src/main/java/com/example/doan24_thu7/ai/AiWorkGate.kt) giới hạn một tác vụ native đang chạy và tối đa hai tác vụ chờ, tránh nhiều mô hình lớn cùng chiếm bộ nhớ.
-
-### 6.3. Vì sao cần ghép chữ theo hàng?
-
-Một bảng có thể được OCR trả về thành ba khối riêng: tên ở bên trái, số lượng ở giữa, giá bên phải. Nếu nối theo thứ tự khối, các cột dễ bị lẫn. [OcrLayout.kt](../app/src/main/java/com/example/doan24_thu7/ai/OcrLayout.kt) nhóm vùng chữ gần cùng tọa độ dọc rồi sắp theo tọa độ ngang. Với dòng hàng, các ô được nối bằng `|` để parser phân biệt cột. PP-OCRv6 có xử lý cùng mục đích trong [OfflineDocumentOcr.kt](../app/src/main/java/com/example/doan24_thu7/ai/OfflineDocumentOcr.kt).
-
-## 7. Từ văn bản OCR thành mặt hàng
-
-[InvoiceParser.kt](../app/src/main/java/com/example/doan24_thu7/ai/InvoiceParser.kt) nhận văn bản và trả về `OcrDraft`. Nó dùng nhãn và biểu thức chính quy để lấy tên khách, SĐT, hạn trả, tổng tiền, đã trả; sau đó tách các dòng mặt hàng.
-
-Ví dụ đầu vào:
+[InvoiceParser.kt](../app/src/main/java/com/example/doan24_thu7/ai/InvoiceParser.kt) tìm nhãn tiếng Việt có/không dấu để lấy khách, SĐT, hạn trả, tổng và tiền đã trả; sau đó tách các dòng hàng.
 
 ```text
 Khách hàng: Khách ví dụ
@@ -144,144 +109,79 @@ Tổng tiền: 182.000
 Hạn trả: 20/12/2026
 ```
 
-Kết quả mặt hàng:
+Hai dòng được chuyển thành `DraftLine("Xi măng PC40", "2", "85000")` và `DraftLine("Gạch ống", "10", "1200")`. Parser kiểm tra số lượng × giá, tổng các dòng và tổng chứng từ. Trường thiếu/khác nhau sinh cảnh báo. Nếu chỉ có tổng tiền, một dòng tổng được tạo với nhãn yêu cầu kiểm tra, không giả định đã đọc đủ các mặt hàng.
 
-```kotlin
-DraftLine("Xi măng PC40", "2", "85000")
-DraftLine("Gạch ống", "10", "1200")
-```
+## 6. Ghép khách và hai bước xác nhận
 
-Parser hỗ trợ dấu phân cột, khoảng trắng rõ ràng, một số cột STT và đơn vị. Nó đối chiếu thành tiền dòng với số lượng × đơn giá, rồi đối chiếu tổng các dòng với tổng chứng từ. Trường thiếu hoặc không khớp sinh cảnh báo. Nếu chỉ đọc được tổng mà chưa tách được hàng, nó tạo một dòng tổng có nhãn cần kiểm tra; người dùng phải tách/sửa khi cần. Parser không tự ghi đơn vào sổ.
+`parseOcr()` ưu tiên SĐT đã chuẩn hóa; khi không có SĐT mới so tên. Chỉ tự chọn khi tìm được duy nhất một khách. Người dùng luôn phải đối chiếu hồ sơ.
 
-## 8. Ghép khách, thêm khách từ OCR và hai bước xác nhận
+`openCustomerFromOcr()` điền tên/SĐT sang form thêm khách. `saveCustomer()` giữ toàn bộ kiểm tra công ty, MST/email, người phụ trách của 7.0; khi lưu xong sẽ quay lại OCR, ghép ID khách vừa tạo và yêu cầu rà soát lại.
 
-`DebtViewModel.parseOcr()` ưu tiên so SĐT đã chuẩn hóa; khi OCR không có SĐT mới tìm tên trùng sau chuẩn hóa dấu/chữ hoa. Chỉ tự chọn khi kết quả khớp duy nhất. Các trường hợp khác yêu cầu người dùng chọn hồ sơ.
+1. `ocrReviewed` xác nhận ảnh và khách. `applyOcrResult()` chỉ chuyển sang bản nháp.
+2. `orderReviewed` xác nhận các dòng, đã trả và hạn trả. [OrderFormScreen.kt](../app/src/main/java/com/example/doan24_thu7/OrderFormScreen.kt) gọi `saveOrder()` mới ghi sổ.
 
-`openCustomerFromOcr()` mở form thêm khách, điền tên và SĐT đọc được, đồng thời đặt cờ `customerFromOcr`. Sau khi `saveCustomer()` lưu thành công, cờ này khiến app quay về màn OCR, chọn ID khách vừa tạo và bỏ đánh dấu đã rà soát để người dùng kiểm tra lại.
+`saveOrder()` kiểm tra quyền, khách, từng dòng, giới hạn tiền, ngày và trả trước. Nội dung OCR chuẩn hóa + ID khách được băm SHA-256, ghi trong nhật ký để chặn cùng nội dung bị tạo nợ hai lần. Đây không phải nhận dạng mọi ảnh trùng khi văn bản OCR thay đổi; người dùng vẫn cần kiểm tra lịch sử.
 
-Hai xác nhận có nhiệm vụ khác nhau:
+## 7. Danh mục và trợ lý mặt hàng của 7.0
 
-1. `ocrReviewed`: đã đối chiếu chứng từ và chọn đúng hồ sơ. `applyOcrResult()` chỉ chuyển dữ liệu sang bản nháp đơn.
-2. `orderReviewed`: đã kiểm tra các dòng hàng, tiền đã trả và hạn trả trên [OrderFormScreen.kt](../app/src/main/java/com/example/doan24_thu7/OrderFormScreen.kt). `saveOrder()` mới được phép ghi sổ.
+[CatalogScreen.kt](../app/src/main/java/com/example/doan24_thu7/CatalogScreen.kt) quản lý SKU/tên/đơn vị/giá. [CatalogTransferPanel.kt](../app/src/main/java/com/example/doan24_thu7/CatalogTransferPanel.kt) và [CatalogCsv.kt](../app/src/main/java/com/example/doan24_thu7/catalog/CatalogCsv.kt) xử lý nhập CSV, xem trước, xung đột và xác nhận; không nhập một phần khi lỗi.
 
-Trước khi lưu, `saveOrder()` kiểm tra quyền, khách hàng, từng mặt hàng, giới hạn tiền, ngày hợp lệ, trả trước không vượt tổng và xác nhận rà soát. Với đơn OCR, SHA-256 từ văn bản chuẩn hóa + ID khách được lưu trong nhật ký `OCR_ORDER` để chặn nhập lại cùng nội dung cho cùng khách. Cơ chế này không phải nhận dạng mọi chứng từ trùng: khi nội dung OCR đổi đáng kể, người dùng vẫn phải kiểm tra lịch sử.
+[ItemAssistantPanel.kt](../app/src/main/java/com/example/doan24_thu7/ItemAssistantPanel.kt) nhận mô tả như `XM01 | 2`, dùng danh mục/lịch sử khi giá không được ghi rõ và chỉ ra nguồn giá. Đây là trích xuất/quy tắc cục bộ, không gọi LLM. Chọn hàng và trợ lý vẫn nằm trong form đơn sau khi điền OCR. Giá danh mục mới không tự đổi đơn đã lưu.
 
-## 9. Sổ được lưu an toàn thế nào?
+## 8. Lưu sổ, bản trước và phục hồi
 
-[DebtRepository.kt](../app/src/main/java/com/example/doan24_thu7/data/DebtRepository.kt) chứa ba thành phần:
+[DebtRepository.kt](../app/src/main/java/com/example/doan24_thu7/data/DebtRepository.kt) định nghĩa snapshot, interface và `SnapshotCodec` schema 4. [LedgerValidator.kt](../app/src/main/java/com/example/doan24_thu7/data/LedgerValidator.kt) kiểm tra liên kết khách/đơn, số tiền, SKU và sổ thanh toán trước khi ghi.
 
-- `DebtRepository`: giao diện `load()` / `save()`; có thể thay cách lưu mà không viết lại màn hình.
-- `LocalDebtRepository`: đọc/ghi `debt-ai-v1.json` trong thư mục riêng của ứng dụng.
-- `SnapshotCodec`: đổi `DebtSnapshot` sang JSON và ngược lại, kiểm tra tính hợp lệ và giới hạn dữ liệu.
+[LocalDebtRepository.kt](../app/src/main/java/com/example/doan24_thu7/data/LocalDebtRepository.kt) dùng AtomicFile và giữ `debt-previous.json` trước lần ghi tiếp theo. Sổ chính hỏng hoặc thiếu khi còn bản trước không được thay bằng demo. Khi phục hồi, bản lỗi được giữ riêng; quản lý xem trước và xác nhận trong [BackupPanel.kt](../app/src/main/java/com/example/doan24_thu7/BackupPanel.kt).
 
-Hàm `commit()` trong ViewModel dùng mutex để tuần tự hóa lưu, kiểm tra phiên đăng nhập và phiên bản dữ liệu, thêm nhật ký, rồi lưu snapshot trên luồng IO. `AtomicFile` giúp hạn chế tệp dở dang nếu ghi lỗi. Chỉ khi ghi thành công, `install()` mới cập nhật trạng thái giao diện và chỉ mục. Khi ghi thất bại, app không báo thành công hoặc cộng tiền vào trạng thái như đã lưu.
+`commit()` trong ViewModel tuần tự hóa việc ghi bằng mutex, kiểm tra phiên/revision, thêm nhật ký, ghi trên IO rồi mới cập nhật giao diện. Ghi lỗi không được thể hiện như đã thu/lưu thành công. Sổ vẫn là dữ liệu cục bộ, chưa đồng bộ nhiều điện thoại.
 
-[BackupPanel.kt](../app/src/main/java/com/example/doan24_thu7/BackupPanel.kt) hỗ trợ quản lý xuất/khôi phục sổ. Đây là lưu cục bộ, chưa phải đồng bộ nhiều điện thoại hoặc cơ sở dữ liệu đám mây.
+## 9. Thu tiền, hủy khoản thu và báo cáo
 
-## 10. VietQR: tài khoản cửa hàng và nội dung riêng cho khách
+[PaymentConfirmation.kt](../app/src/main/java/com/example/doan24_thu7/PaymentConfirmation.kt) chụp số tiền, đơn và revision tại bước kiểm tra. `payAmount()` chỉ ghi khi dữ liệu chưa thay đổi và tiền nằm trong dư nợ.
 
-[ShopPaymentDefaults.kt](../app/src/main/java/com/example/doan24_thu7/ai/ShopPaymentDefaults.kt) chứa tài khoản nhận tiền do chủ cửa hàng cung cấp. Khi mở sổ chưa có tài khoản, nhánh khởi tạo repository cục bộ bổ sung cấu hình này; tài khoản đã nhập được giữ nguyên.
+[PaymentHistoryPanel.kt](../app/src/main/java/com/example/doan24_thu7/PaymentHistoryPanel.kt) cho xem/xuất phiếu và quản lý hủy khoản thu nhập nhầm. `voidPayment()` yêu cầu lý do, giữ bản ghi cũ cùng metadata hủy và tăng lại dư nợ; không thực hiện hoàn tiền ngân hàng. Các khoản hủy không được tính thành tiền thu hoặc lịch sử trả đúng hạn.
 
-[CustomerQrScreen.kt](../app/src/main/java/com/example/doan24_thu7/CustomerQrScreen.kt) lấy khách đang chọn, tính dư nợ và tạo QR. Khách có dư nợ được điền sẵn số tiền; khách mới chưa có đơn được tạo mã không ấn định số tiền. Người dùng cũng có thể nhập số tiền muốn trả hoặc xóa ô tiền để người trả tự nhập.
+[CustomerStatementPanel.kt](../app/src/main/java/com/example/doan24_thu7/CustomerStatementPanel.kt), [CustomerLedgerReports.kt](../app/src/main/java/com/example/doan24_thu7/reports/CustomerLedgerReports.kt), [LedgerAnalytics.kt](../app/src/main/java/com/example/doan24_thu7/reports/LedgerAnalytics.kt) và [TableExporter.kt](../app/src/main/java/com/example/doan24_thu7/reports/TableExporter.kt) dựng đối chiếu khách, phiếu thu, công nợ, tuổi nợ, PDF/CSV. Xem [giới hạn nghiệp vụ v7](NANG_CAP_V7.md): đây là chứng từ nội bộ và báo cáo theo sổ, chưa phải kế toán đóng kỳ bất biến hoặc hóa đơn thuế.
 
-Các bước tạo mã:
+## 10. VietQR thật được tạo thế nào?
 
 ```mermaid
 flowchart LR
-    A[BankSettings, số tiền, mã khách] --> B[VietQr.payload]
-    B --> C[Chuỗi thanh toán có CRC16]
-    C --> D[ZXing QRCodeWriter]
-    D --> E[Bitmap QR trên màn hình]
-    E --> F[Chia sẻ hoặc lưu PNG]
+    A[Ngân hàng, tài khoản, số tiền, mã khách] --> B[VietQr.payload]
+    B --> C[Chuỗi TLV cùng CRC16]
+    C --> D[ZXing tạo Bitmap]
+    D --> E[Hiển thị / chia sẻ / lưu PNG]
 ```
 
-[VietQr.kt](../app/src/main/java/com/example/doan24_thu7/ai/VietQr.kt) xây dựng chuỗi trường theo dạng `ID + độ dài + giá trị`:
+[ShopPaymentDefaults.kt](../app/src/main/java/com/example/doan24_thu7/ai/ShopPaymentDefaults.kt) chứa ngân hàng do chủ cửa hàng cung cấp. Nhánh khởi tạo chỉ bổ sung khi sổ chưa có tài khoản, giữ nguyên danh mục và mọi trường schema 4.
 
-| Trường | Nội dung trong code |
-|---|---|
-| `00` | Phiên bản payload |
-| `01` | `12` khi điền số tiền; `11` khi để người trả nhập |
-| `38` | Định danh NAPAS, BIN, tài khoản nhận, dịch vụ `QRIBFTTA` |
-| `53` | Mã tiền tệ VND `704` |
-| `54` | Số tiền; bỏ trường này khi amount = 0 |
-| `58` | Quốc gia `VN` |
-| `62` | Nội dung chuyển khoản theo mã khách |
-| `63` | CRC16 để kiểm tra chuỗi |
+[VietQr.kt](../app/src/main/java/com/example/doan24_thu7/ai/VietQr.kt) ghép trường `ID + độ dài + giá trị`: thông tin NAPAS/ngân hàng/tài khoản ở tag 38, VND ở tag 53, số tiền ở tag 54, nội dung ở tag 62 và CRC16 ở tag 63. Khi số tiền bằng 0, tag 54 được bỏ để người trả tự nhập.
 
-`ReminderComposer.reference(customer)` tạo nội dung theo ID khách. `AndroidAiServices.qrBitmap()` dùng ZXing để biến payload thành ảnh. Toàn bộ quá trình tạo QR hiển thị diễn ra trên thiết bị.
+[CustomerQrScreen.kt](../app/src/main/java/com/example/doan24_thu7/CustomerQrScreen.kt) lấy tổng dư nợ hoặc số tiền tùy chỉnh. `ReminderComposer.reference()` tạo nội dung theo ID khách; `AndroidAiServices.qrBitmap()` tạo ảnh bằng ZXing. Mọi khách dùng tài khoản cửa hàng nhận tiền, khác nội dung/số tiền. Tên trên màn app là cấu hình, chưa có tra cứu xác minh chủ tài khoản; tên nhận cần được đối chiếu trong ứng dụng ngân hàng.
 
-QR của các khách dùng **cùng tài khoản cửa hàng nhận tiền**; khác nội dung chuyển khoản và số tiền. App không cần tài khoản ngân hàng của từng khách. Tên chủ tài khoản hiển thị lấy từ cấu hình, chưa có tra cứu xác minh ngân hàng. Tạo, quét, lưu hoặc chia sẻ QR không gọi hàm ghi nhận thu tiền.
+Việc tạo/quét/chia sẻ QR không gọi `payAmount()`. Người dùng phải xác nhận riêng sau khi thực nhận tiền.
 
-## 11. Ghi nhận khoản thu, phiếu PDF và CSV
+## 11. AI tín nhiệm và việc hôm nay
 
-[CollectPayment.kt](../app/src/main/java/com/example/doan24_thu7/CollectPayment.kt) cho nhập số tiền, chọn tiền mặt/chuyển khoản, ghi chú, kiểm tra số dư sau thu rồi xác nhận. Nó gọi `DebtViewModel.pay()` với dữ liệu đã rà soát.
+[CreditEngine.kt](../app/src/main/java/com/example/doan24_thu7/ai/CreditEngine.kt) lấy lịch sử trả trễ, tỷ trọng quá hạn, mức dùng hạn mức và độ mỏng dữ liệu. Trọng số logistic nằm trong [CreditModel.kt](../app/src/main/java/com/example/doan24_thu7/ai/CreditModel.kt): `p = 1 / (1 + exp(-z))`, điểm xấp xỉ `(1-p) × 100`.
 
-`pay()` từ chối số tiền không dương hoặc vượt dư nợ. Khi hợp lệ, nó cập nhật `Order.paid` và thêm `PaymentRecord` trong cùng snapshot. Bản ghi khoản thu giữ `balanceAfter` tại thời điểm thu, nên lần thu sau không làm đổi số dư trên phiếu trước.
+Khi chưa đủ ba đơn tất toán có ngày trả, giao diện báo thiếu lịch sử. Hạn mức là chính sách theo tiền thu 90 ngày và rủi ro, có xác nhận quản lý; không phải mô hình học máy riêng. Mã huấn luyện trong [ml/](../ml/README.md) dùng dữ liệu tổng hợp. OCR dùng mô hình pretrained; xem [nguồn và giấy phép](../THIRD_PARTY_NOTICES.md).
 
-[Cashbook.kt](../app/src/main/java/com/example/doan24_thu7/Cashbook.kt) lọc khoản thu theo thời gian, hình thức và từ khóa. [CashbookScreens.kt](../app/src/main/java/com/example/doan24_thu7/CashbookScreens.kt) hiển thị sổ và phiếu; [ReceiptPdf.kt](../app/src/main/java/com/example/doan24_thu7/ReceiptPdf.kt) dựng PDF. CSV xuất đúng các hàng đang lọc và bảo vệ ô văn bản bắt đầu bằng ký tự công thức khi mở bằng phần mềm bảng tính.
+[IntelligenceEngine.kt](../app/src/main/java/com/example/doan24_thu7/ai/IntelligenceEngine.kt) lập chỉ mục và ưu tiên việc theo hạn/rủi ro. [ReminderComposer.kt](../app/src/main/java/com/example/doan24_thu7/ai/ReminderComposer.kt) soạn mẫu văn bản theo dư nợ và giọng văn, không gọi LLM. Không tự gửi SMS/email.
 
-## 12. AI tín nhiệm và đề xuất hạn mức
+## 12. Thông báo điện thoại và ESP32
 
-[CreditEngine.kt](../app/src/main/java/com/example/doan24_thu7/ai/CreditEngine.kt) trích đặc trưng từ đơn và lịch sử thanh toán: tỷ lệ trả trễ, mức trễ trung bình, tỷ trọng nợ quá hạn, mức dùng hạn mức và độ mỏng lịch sử. Các trọng số nằm trong [CreditModel.kt](../app/src/main/java/com/example/doan24_thu7/ai/CreditModel.kt).
+[DebtReminders.kt](../app/src/main/java/com/example/doan24_thu7/notifications/DebtReminders.kt) dùng AlarmManager để nhắc theo lịch hằng ngày và BroadcastReceiver để xử lý sự kiện hệ thống. Nền 7.0 hỗ trợ nhắc khi app không mở; Android tiết kiệm pin/force-stop có thể trì hoãn hoặc ngừng lịch. Quản lý xem toàn cửa hàng, nhân viên theo khách phụ trách.
 
-```text
-z = hệ số chặn + tổng(đặc trưng × trọng số)
-p = 1 / (1 + exp(-z))
-điểm = làm tròn((1 - p) × 100)
-```
+[LanDevicePanel.kt](../app/src/main/java/com/example/doan24_thu7/LanDevicePanel.kt), [Esp32Bridge.kt](../app/src/main/java/com/example/doan24_thu7/iot/Esp32Bridge.kt) và [Esp32Protocol.kt](../app/src/main/java/com/example/doan24_thu7/iot/Esp32Protocol.kt) quản lý LAN và kiểm tra ACK. Trạng thái mô phỏng được phân biệt với đồng bộ thật. Firmware ở [firmware/](../firmware/README.md), giữ nền 7.0. Không coi gửi xong là thiết bị đã nhận nếu ACK không khớp.
 
-`p` là đầu ra thử nghiệm dự báo trễ hạn. Khi chưa đủ ba đơn tất toán có ngày trả hợp lệ, giao diện báo chưa đủ lịch sử. Các đơn thiếu ngày thanh toán không được coi như bằng chứng trả đúng hạn.
+## 13. Kiểm thử và cách trình bày
 
-Hạn mức đề xuất dùng chính sách dựa trên tiền thu 90 ngày và hệ số rủi ro, có điều kiện giảm/dừng khi quá hạn. Nó không phải một mô hình học máy riêng. Quản lý cần xem và xác nhận áp dụng.
+[Kiểm chứng 7.1](KIEM_THU_V7_1.md) lưu kết quả 126 unit + 58 Android và phép thử cập nhật APK 7.0 → 7.1. Các nhóm `FinalizationTest/FinalizationDeviceTest` kiểm tra hủy khoản thu, CSV, đối chiếu và phục hồi. `OcrVietQrTest/OcrQrFlowTest` kiểm tra bổ sung OCR/QR, cả sổ có danh mục và phiếu đã hủy. Các nhóm v5/v6 và OCR cũ tiếp tục nằm trong lượt đầy đủ.
 
-Mã huấn luyện nằm trong [ml/](../ml/README.md). Mô hình tín nhiệm hiện có được huấn luyện bằng dữ liệu tổng hợp; OCR dùng mô hình pretrained bên ngoài. Khi thuyết trình, cần phân biệt phần nhóm tích hợp/viết quy trình với phần mô hình có sẵn.
+Khi trình bày có thể nói:
 
-## 13. AI hôm nay và soạn nhắc nợ
+> App dùng Compose cho giao diện, ViewModel cho nghiệp vụ và repository schema 4 để lưu sổ. OCR đọc ảnh thật rồi parser tạo bản nháp; con người ghép khách và xác nhận trước khi ghi nợ. Danh mục, hủy khoản thu, đối chiếu và phục hồi được giữ từ nền 7.0. VietQR chứa tài khoản cửa hàng, số tiền và mã khách; xác nhận nhận tiền là bước riêng. AI tín nhiệm là mô hình thử nghiệm, còn hạn mức và ưu tiên việc là chính sách có giải thích.
 
-[IntelligenceEngine.kt](../app/src/main/java/com/example/doan24_thu7/ai/IntelligenceEngine.kt) tạo `LedgerIndex` để tra dữ liệu theo khách/đơn, sau đó xếp việc theo mức ưu tiên: quá hạn, vượt hạn mức, sắp đến hạn, rủi ro và thiếu lịch sử. Khi dữ liệu thay đổi, `refreshIntelligence()` tính lại; kết quả cũ không được áp vào phiên/dữ liệu mới.
-
-[ReminderComposer.kt](../app/src/main/java/com/example/doan24_thu7/ai/ReminderComposer.kt) ghép nội dung từ dư nợ thật trong sổ, hạn trả và giọng văn. Đây là mẫu văn bản theo ngữ cảnh, chưa gọi LLM sinh nội dung. Nó có thể kèm Quick Link tới dịch vụ ảnh VietQR; khi mở link này, dịch vụ nhận các tham số trong URL. QR bitmap trong app vẫn được tạo cục bộ.
-
-Mở SMS hoặc bảng chia sẻ chỉ chuẩn bị nội dung; app không tự gửi tin. Phân tích/đồng bộ diễn ra khi app đang hoạt động, không phải một dịch vụ nhắc nợ thường trực sau khi đóng app.
-
-## 14. Kết nối ESP32 tại quầy
-
-[CounterPanel.kt](../app/src/main/java/com/example/doan24_thu7/CounterPanel.kt) giữ cấu hình ghép, trạng thái và đồng bộ khi app ở trạng thái hoạt động. [CounterLink.kt](../app/src/main/java/com/example/doan24_thu7/CounterLink.kt) chọn hàng đợi đơn đến hạn/quá hạn, tạo dữ liệu đèn/còi/số dư, gửi qua mạng nội bộ và chờ phản hồi xác nhận.
-
-Firmware nằm trong [CounterDesk.ino](../firmware/CounterDesk/CounterDesk.ino). Khi thu một phần, số dư gửi xuống giảm; khi tất toán, app chọn đơn cần thu kế tiếp; khi hết đơn thì tắt cảnh báo. Phần cảnh báo mô phỏng trong app và kết nối thật có trạng thái riêng. Xem [hướng dẫn phần cứng](../firmware/CounterDesk/README.md) để nối và thử mạch.
-
-## 15. Muốn sửa tính năng thì mở file nào?
-
-| Việc cần sửa | File bắt đầu |
-|---|---|
-| Thêm màn hình hoặc đổi tuyến điều hướng | `Models.kt`, `MainActivity.kt`, `OverviewScreens.kt` |
-| Tên trường, cách nhập hoặc nút lưu đơn | `OrderFormScreen.kt`, `DebtViewModel.saveOrder()` |
-| Chọn ảnh, camera, bước rà soát | `AiReminderScreen.kt`, `DebtViewModel.scanOcr()` |
-| Cách đọc chứng từ có nhãn/bảng khác | `InvoiceParser.kt`, `OcrLayout.kt` |
-| Chọn mô hình nhận diện và xử lý bộ nhớ | `SmartOcr.kt`, `OfflineDocumentOcr.kt`, `VietnameseHandwritingOcr.kt` |
-| Tài khoản nhận mặc định khi cài mới | `ai/ShopPaymentDefaults.kt` |
-| QR theo khách, số tiền và lưu ảnh | `CustomerQrScreen.kt`, `ai/VietQr.kt` |
-| Cách tính tín nhiệm/hạn mức | `ai/CreditEngine.kt`, `ml/` |
-| Quy tắc ưu tiên việc hôm nay | `ai/IntelligenceEngine.kt` |
-| Nội dung nhắc nợ | `ai/ReminderComposer.kt` |
-| Định dạng sổ và sao lưu | `data/DebtRepository.kt`, `BackupPanel.kt` |
-| Hình thức thu, phiếu PDF và CSV | `CollectPayment.kt`, `ReceiptPdf.kt`, `Cashbook.kt` |
-| Mạng và đồng bộ thiết bị tại quầy | `CounterPanel.kt`, `CounterLink.kt`, `firmware/CounterDesk/` |
-
-## 16. Đọc kiểm thử để hiểu hành vi
-
-| Bộ kiểm thử | Chứng minh điều gì? |
-|---|---|
-| [OcrVietQrTest](../app/src/test/java/com/example/doan24_thu7/OcrVietQrTest.kt) | Parser, bố cục hàng, QR đúng tài khoản, QR chưa ấn định tiền, thêm khách và hai xác nhận |
-| [AiWorkflowTest](../app/src/test/java/com/example/doan24_thu7/AiWorkflowTest.kt) | OCR không tự lưu, chống ghi trùng, phân quyền và lỗi lưu trữ |
-| [OcrQrFlowTest](../app/src/androidTest/java/com/example/doan24_thu7/OcrQrFlowTest.kt) | Camera/hủy camera, QR quét được, lưu PNG, sổ cũ và thêm khách qua giao diện |
-| [AiUiTest](../app/src/androidTest/java/com/example/doan24_thu7/AiUiTest.kt) | Chọn ảnh chạy OCR thật, nhận diện offline, kiểm tra và lưu trên giao diện |
-| [MainFlowTest](../app/src/androidTest/java/com/example/doan24_thu7/MainFlowTest.kt) | Đăng nhập, điều hướng và xoay màn hình |
-
-Bản 4.4 đã đạt 75 kiểm thử đơn vị và 14 kiểm thử Android trong lượt kiểm chứng được lưu tại [evidence/v4.4](evidence/v4.4/). Camera được thử qua hợp đồng Android với ảnh biết trước trên giả lập; chưa phải kiểm chứng ống kính mọi điện thoại hoặc một giao dịch chuyển tiền thật. Chi tiết và giới hạn tại [KIEM_THU_V4_4.md](KIEM_THU_V4_4.md).
-
-## 17. Cách trình bày ngắn khi bảo vệ đồ án
-
-> App chia thành giao diện Compose, ViewModel xử lý nghiệp vụ và repository lưu sổ cục bộ. Với OCR, người dùng đưa ảnh thật vào; mô hình đọc chữ, parser tách trường và mặt hàng, sau đó con người ghép khách và kiểm tra trước khi lưu. VietQR được sinh từ tài khoản cửa hàng, số tiền và mã khách; việc ghi nhận tiền là một bước xác nhận riêng. Phần tín nhiệm dùng mô hình logistic thử nghiệm từ lịch sử thanh toán, còn hạn mức và việc cần làm là các quy tắc có giải thích. Bộ kiểm thử kiểm tra cả nghiệp vụ lẫn thao tác trên Android.
-
-Khi được hỏi về giới hạn, nêu rõ: đăng nhập cố định theo đồ án, dữ liệu cục bộ, mô hình tín nhiệm từ dữ liệu tổng hợp, OCR có thể sai, và chưa có đối soát ngân hàng tự động. Nguồn mô hình và giấy phép nằm trong [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
+Giới hạn cần nêu rõ: tài khoản demo cố định, dữ liệu cục bộ, tín nhiệm từ dữ liệu tổng hợp, OCR có thể sai, chưa đối soát ngân hàng tự động; kiểm thử hiện dùng giả lập và mock LAN, chưa bao phủ mọi điện thoại/mạch thật.

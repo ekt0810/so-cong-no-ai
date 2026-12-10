@@ -30,3 +30,6 @@ local.properties
 *.p12
 **/.env.*
 /.artifacts/
+
+**/.pio/
+tools/*-records.jsonl

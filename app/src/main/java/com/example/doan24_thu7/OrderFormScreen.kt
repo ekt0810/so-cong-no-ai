@@ -18,11 +18,13 @@ import com.example.doan24_thu7.ai.*
 fun OrderFormScreen(vm: DebtViewModel) {
     Page {
         ScreenIntro(if(vm.editingOrderId==null) "Đơn hàng mới" else "Sửa đơn ${vm.editingOrderId}","Kiểm tra thông tin, rồi xác nhận để ghi vào sổ.",Icons.Default.List)
+        if(vm.editingOrderId==null && vm.ocrOrderFingerprint==null) OutlinedButton(onClick={vm.reminderTab=1;vm.open(Screen.AI_REMINDER)},modifier=Modifier.fillMaxWidth()) { Text("Chọn / chụp ảnh để điền đơn bằng OCR") }
         Text("Khách hàng nhận nợ", color=TextMuted)
         if(vm.editingOrderId==null) CustomerPicker(vm,vm.orderCustomerId) { vm.selectOrderCustomer(it) }
         val customer=vm.orderCustomer()
         Text(if(customer!=null) "${customer.name} · ${customer.phone}" else "Chọn khách hàng nhận nợ")
         vm.ocrOrderFingerprint?.let {
+            SectionTitle("Bước 3 · Kiểm tra và xác nhận lưu")
             Text("Đơn điền từ OCR. Đối chiếu lại từng trường; chưa lưu vào sổ nợ.",color=Amber)
             vm.ocrExpectedTotal?.let { Text("Tổng đọc trên chứng từ: ${vnd(it)}",color=TextMuted) }
         }

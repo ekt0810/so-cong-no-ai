@@ -13,9 +13,10 @@ class MainFlowTest {
 
     @Test fun loginNavigatesThroughAiAndKeepsScreenOnRotation() {
         rule.waitUntil(15_000) { rule.onAllNodesWithText("Email").fetchSemanticsNodes().isNotEmpty() }
-        rule.onNodeWithText("Email").performTextInput("admin1@gmail.com")
-        rule.onNodeWithText("Mật khẩu").performTextInput("190305")
+        rule.onNodeWithText("Email").performTextReplacement("admin1@gmail.com")
+        rule.onNodeWithText("Mật khẩu").performTextReplacement("190305")
         rule.onNodeWithText("Đăng nhập",useUnmergedTree=true).performScrollTo().performClick()
+        rule.waitUntil(10_000) { rule.onAllNodesWithText("Mở Trợ lý AI").fetchSemanticsNodes().isNotEmpty() }
         rule.onNodeWithText("Mở Trợ lý AI").performScrollTo().performClick()
         rule.onNodeWithText("Phân tích tín nhiệm").assertIsDisplayed()
         rule.activityRule.scenario.recreate()

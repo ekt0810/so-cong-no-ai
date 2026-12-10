@@ -60,7 +60,7 @@ fun TopBar(vm:DebtViewModel) {
 }
 
 private fun navigationGroup(screen:Screen)=when(screen) {
-    Screen.CUSTOMER_FORM,Screen.CUSTOMER_DEBT->Screen.CUSTOMERS
+    Screen.CUSTOMER_FORM,Screen.CUSTOMER_DEBT,Screen.CUSTOMER_QR->Screen.CUSTOMERS
     Screen.ORDER_FORM,Screen.PAYMENT,Screen.PAYMENT_DONE->Screen.ORDERS
     Screen.ALERT_DETAIL->Screen.ALERTS
     Screen.AI_SCORING,Screen.AI_REMINDER->Screen.AI_TODAY
@@ -128,7 +128,7 @@ fun LoginScreen(vm:DebtViewModel) {
         Button(onClick={focus.clearFocus();vm.login()},modifier=Modifier.fillMaxWidth().height(54.dp)) {
             Text("Đăng nhập",fontSize=16.sp);Spacer(Modifier.width(12.dp));Icon(Icons.Default.ArrowForward,null,Modifier.size(18.dp))
         }
-        Text("Quản lý Công nợ · Phiên bản 7.0 AI",color=TextMuted,fontSize=11.sp,textAlign=TextAlign.Center,modifier=Modifier.fillMaxWidth().padding(top=8.dp))
+        Text("Quản lý Công nợ · Phiên bản 7.1 OCR & VietQR",color=TextMuted,fontSize=11.sp,textAlign=TextAlign.Center,modifier=Modifier.fillMaxWidth().padding(top=8.dp))
     }
 }
 

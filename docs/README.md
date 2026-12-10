@@ -1,14 +1,15 @@
 # Tài liệu Sổ Công Nợ AI
 
-| Bạn muốn làm gì? | Tài liệu |
+| Nội dung | Mở tài liệu |
 |---|---|
-| Hiểu code và chuẩn bị thuyết trình | [Giải thích code](GIAI_THICH_CODE.md) |
-| Cài và dùng OCR, ghép khách, VietQR | [Hướng dẫn bản 4.4](HUONG_DAN_4_4.md) |
-| Xem những gì đã kiểm chứng | [Kiểm thử 4.4](KIEM_THU_V4_4.md) và [bằng chứng](evidence/v4.4/) |
-| Ghép thiết bị tại quầy | [Firmware và hướng dẫn ESP32](../firmware/CounterDesk/README.md) |
-| Hiểu hàng đợi và giới hạn tài nguyên | [Xử lý quá tải](XU_LY_QUA_TAI.md) |
-| Huấn luyện mô hình tín nhiệm | [Thư mục ML](../ml/README.md) |
-| Cấu hình máy chủ OCR tùy chọn | [OCR server](../ocr-server/README.md) |
-| Kiểm tra nguồn mô hình và giấy phép | [Thành phần bên thứ ba](../THIRD_PARTY_NOTICES.md) |
+| Giải thích code và chuẩn bị bảo vệ | [Giải thích code 7.1](GIAI_THICH_CODE.md) |
+| OCR ảnh thật, ghép khách, QR và nền kế thừa | [Nâng cấp 7.1](NANG_CAP_V7_1.md) |
+| Kết quả kiểm thử và cập nhật từ 7.0 | [Kiểm chứng 7.1](KIEM_THU_V7_1.md) |
+| Hủy khoản thu, CSV, đối chiếu, phục hồi | [Nền 7.0 ngày 05/12](NANG_CAP_V7.md) |
+| Danh mục, báo cáo, thông báo và LAN | [Nền 6.0](NANG_CAP_V6.md) |
+| Đấu nối và firmware ESP32 | [Firmware](../firmware/README.md) |
+| Huấn luyện tín nhiệm | [ML](../ml/README.md) |
+| Gateway OCR tùy chọn | [OCR server](../ocr-server/README.md) |
+| Nguồn mô hình và giấy phép | [Bên thứ ba](../THIRD_PARTY_NOTICES.md) |
 
-Các tài liệu v2/v3/v4.1/v4.2/v4.3 lưu trong kho phản ánh lịch sử phát triển. Dùng tài liệu 4.4 và mã nguồn hiện tại để đối chiếu chức năng đang bàn giao.
+Dùng 7.1 làm bản hiện tại. Các tài liệu/commit 4.4 giữ giá trị lịch sử của một nhánh xuất phát từ 4.3, không thay thế chức năng 7.0.

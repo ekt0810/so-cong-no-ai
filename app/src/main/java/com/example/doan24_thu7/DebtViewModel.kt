@@ -70,6 +70,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     var selectedOrderId by mutableStateOf("")
     var paymentText by mutableStateOf("")
     var editingCustomerId: String? = null
+    private var customerFromOcr = false
     var custName by mutableStateOf("")
     var custPhone by mutableStateOf("")
     var custAddress by mutableStateOf("")
@@ -220,7 +221,11 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if(repository is LocalDebtRepository) viewModelScope.launch {
             try {
                 val initial=withContext(Dispatchers.IO) {
-                    repository.load() ?: DemoData.create(today).also { repository.save(it) }
+                    val existing=repository.load()
+                    val initial=existing ?: DemoData.create(today)
+                    val configured=initial.copy(bank=ShopPaymentDefaults.configureIfEmpty(initial.bank))
+                    if(existing==null || configured!=initial) repository.save(configured)
+                    configured
                 }
                 install(initial)
             } catch(e:Exception) { storageError="Không đọc/lưu được dữ liệu. Không ghi đè dữ liệu cũ." }
@@ -377,12 +382,23 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         return ok
     }
     private fun resetCustomerForm(c: Customer?) {
+        customerFromOcr=false
         editingCustomerId=c?.id; custName=c?.name.orEmpty(); custPhone=c?.phone.orEmpty()
         custCompany=c?.company.orEmpty();custTaxCode=c?.taxCode.orEmpty();custEmail=c?.email.orEmpty()
         custCompanyAddress=c?.companyAddress.orEmpty();custNote=c?.note.orEmpty();custAssignedTo=c?.assignedTo.orEmpty()
         custAddress=c?.address.orEmpty(); custLimit=(c?.creditLimit ?: 1_000_000L).toString(); custIot=c?.iotAlert ?: true
     }
     fun openNewCustomer() { if (isAdmin) { resetCustomerForm(null); open(Screen.CUSTOMER_FORM) } else toast("Chỉ quản lý được thêm khách hàng") }
+    fun openCustomerFromOcr() {
+        if(!isAdmin) { toast("Nhờ quản lý thêm khách hàng mới rồi chọn lại hồ sơ.");return }
+        val draft=ocrDraft ?: return
+        openNewCustomer();customerFromOcr=true
+        custName=draft.customerName;custPhone=draft.phone
+    }
+    fun openCustomerQr(id:String) {
+        if(customers.none { it.id==id }) return
+        selectedCustomerId=id;open(Screen.CUSTOMER_QR)
+    }
     fun openEditCustomer(c: Customer) { if (isAdmin) { resetCustomerForm(c); open(Screen.CUSTOMER_FORM) } else toast("Chỉ quản lý được sửa khách hàng") }
     suspend fun saveCustomer() {
         if (!isAdmin) { toast("Chỉ quản lý được lưu khách hàng"); return }
@@ -400,7 +416,15 @@ class DebtViewModel(private val repository: DebtRepository? = null,
             custCompany.trim(),custTaxCode.trim(),custEmail.trim(),custCompanyAddress.trim(),custNote.trim(),custAssignedTo)
         val list = if (editingCustomerId == null) listOf(c)+customers else customers.map { if (it.id==id) c else it }
         if (commit(snapshot().copy(customers=list,orders=orders.map { if (it.customerId==id) it.copy(customerName=c.name,customerPhone=c.phone) else it }),"SAVE_CUSTOMER",id)) {
-            selectedCustomerId=id; toast("Đã lưu khách hàng"); back()
+            selectedCustomerId=id
+            if(customerFromOcr) {
+                ocrCustomerId=id;ocrReviewed=false;customerFromOcr=false
+                back();toast("Đã thêm và ghép khách hàng. Tiếp tục rà soát chứng từ.")
+            } else {
+                back()
+                if(screen!=Screen.CUSTOMER_DEBT) { history.add(screen);screen=Screen.CUSTOMER_DEBT }
+                toast("Đã lưu khách hàng. VietQR đã sẵn sàng trong hồ sơ.")
+            }
         }
     }
     suspend fun deleteCustomer(id: String) {

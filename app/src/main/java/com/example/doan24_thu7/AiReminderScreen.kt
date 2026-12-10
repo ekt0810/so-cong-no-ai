@@ -70,6 +70,7 @@ private fun ReminderPanel(vm: DebtViewModel) {
     DisposableEffect(bitmap) { onDispose { bitmap?.recycle() } }
     Page {
         ScreenIntro("Nhắc nợ tinh tế","Bản nháp theo số dư, kèm mã thanh toán VietQR.",Icons.Default.Email)
+        if(vm.demoData && bitmap!=null) InfoBanner("Sổ đang dùng dữ liệu minh họa. VietQR dùng tài khoản nhận tiền thật; kiểm tra số tiền trước khi chuyển.",Amber)
         CustomerPicker(vm,c.id) { vm.selectedCustomerId=it }
         AppCard {
             Row(verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
@@ -109,6 +110,7 @@ private fun OcrPanel(vm: DebtViewModel) {
     val context=LocalContext.current
     val scope=rememberCoroutineScope()
     var cameraTarget by rememberSaveable { mutableStateOf<String?>(null) }
+    var showRaw by rememberSaveable { mutableStateOf(false) }
     var consentCloud by remember { mutableStateOf(false) }
     fun scan(uri: Uri, cloud: Boolean=false) = vm.scanOcr(context,uri,cloud)
     val picker=rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri -> if(uri!=null) scan(uri) }
@@ -125,7 +127,7 @@ private fun OcrPanel(vm: DebtViewModel) {
         dismissButton={TextButton(onClick={consentCloud=false}){Text("Hủy")}})
     Page {
         ScreenIntro("Quét hóa đơn và sổ nợ","Chữ in và viết tay tiếng Việt · dùng ngay trên thiết bị.",Icons.Default.Create)
-        InfoBanner("01 Chọn ảnh   →   02 Đối chiếu   →   03 Lưu đơn")
+        InfoBanner("01 Chọn / chụp ảnh → 02 Rà soát & ghép khách → 03 Xác nhận lưu đơn")
         Row(Modifier.horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.spacedBy(8.dp)) {
             FilterChip(selected=vm.autoOcr && vm.useOfflineDocumentOcr && !vm.useVietnameseHandwriting,
                 onClick={vm.autoOcr=true;vm.useOfflineDocumentOcr=true;vm.useVietnameseHandwriting=false},enabled=!vm.ocrBusy,label={Text("Tự động")})
@@ -144,37 +146,30 @@ private fun OcrPanel(vm: DebtViewModel) {
             Text("Chụp thẳng, đủ sáng và thấy rõ số tiền.",color=TextMuted,fontSize=12.sp)
         }
         Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
-            Button(onClick={picker.launch("image/*")},enabled=!vm.ocrBusy,modifier=Modifier.weight(1f).heightIn(min=48.dp)) { Text("Chọn ảnh") }
+            Button(onClick={runCatching { picker.launch("image/*") }.onFailure { vm.ocrError="Không mở được thư viện ảnh. Hãy thử Chụp ảnh." }},enabled=!vm.ocrBusy,modifier=Modifier.weight(1f).heightIn(min=48.dp)) { Text("Chọn ảnh") }
             OutlinedButton(onClick={runCatching {
                 val uri=AndroidAiServices.cameraUri(context);cameraTarget=uri.toString();camera.launch(uri)
             }.onFailure { vm.ocrError="Không mở được camera. Hãy chọn ảnh từ thư viện." }},enabled=!vm.ocrBusy,modifier=Modifier.weight(1f).heightIn(min=48.dp)) { Text("Chụp ảnh") }
         }
         preview?.let { Image(it.asImageBitmap(),"Ảnh chứng từ gốc để đối chiếu",Modifier.fillMaxWidth().heightIn(max=240.dp),contentScale=ContentScale.Fit) }
-        if(vm.demoData) {
-            OutlinedButton(onClick={
-                vm.autoOcr=false;vm.useVietnameseHandwriting=false;vm.useOfflineDocumentOcr=true
-                vm.selectedCustomer()?.let { scan(DemoDocuments.invoice(context,it,vm.today)) }
-            },enabled=!vm.ocrBusy) { Text("Quét hóa đơn mẫu") }
-            OutlinedButton(onClick={vm.useVietnameseHandwriting=true;scan(DemoDocuments.handwriting(context))},enabled=!vm.ocrBusy) { Text("Thử ảnh chữ viết tay") }
-            Text("Hóa đơn mẫu được tạo thành ảnh để OCR đọc thật. Ảnh chữ viết tay là mẫu công khai, không phải hóa đơn.",color=TextMuted,fontSize=12.sp)
-        }
         if(vm.ocrBusy) {
             LinearProgressIndicator(modifier=Modifier.fillMaxWidth());Text(vm.ocrStatus)
             TextButton(onClick={vm.cancelOcr()}) { Text("Dừng nhận diện") }
         }
-        val load by OcrWork.gate.load.collectAsState()
-        Text("Bộ xử lý: ${load.running} đang chạy · ${load.waiting}/2 chờ · ${load.completed} hoàn tất",color=TextMuted,fontSize=12.sp)
         vm.ocrError?.let { Text(it,color=Rose) }
-        if(vm.ocrDiagnostics.isNotBlank()) Text(vm.ocrDiagnostics,color=TextMuted,fontSize=12.sp)
         if(vm.ocrUri!=null) {
             OutlinedButton(onClick={scan(Uri.parse(vm.ocrUri))},enabled=!vm.ocrBusy,modifier=Modifier.fillMaxWidth()) { Text("Quét lại trên thiết bị") }
             if(vm.cloudEndpoint.isNotBlank() && vm.cloudToken.isNotBlank())
                 OutlinedButton(onClick={consentCloud=true},enabled=!vm.ocrBusy,modifier=Modifier.fillMaxWidth()) { Text("Thử thêm OCR máy chủ đã cấu hình") }
         }
-        OutlinedTextField(value=vm.ocrRaw,onValueChange={vm.ocrRaw=it;vm.ocrDraft=null;vm.ocrReviewed=false},label={Text("Văn bản nhận diện / nhập để kiểm tra")},minLines=5,modifier=Modifier.fillMaxWidth(),enabled=!vm.ocrBusy)
-        OutlinedButton(onClick={vm.parseOcr(vm.ocrRaw,"Văn bản đã kiểm tra / chỉnh sửa")},enabled=vm.ocrRaw.isNotBlank() && !vm.ocrBusy,modifier=Modifier.fillMaxWidth()) { Text("Phân tích văn bản") }
+        TextButton(onClick={showRaw=!showRaw}) { Text(if(showRaw) "Ẩn văn bản OCR" else "Xem / sửa văn bản OCR") }
+        if(showRaw) {
+            OutlinedTextField(value=vm.ocrRaw,onValueChange={vm.ocrRaw=it;vm.ocrDraft=null;vm.ocrReviewed=false},label={Text("Văn bản nhận diện / nhập để kiểm tra")},minLines=4,maxLines=8,modifier=Modifier.fillMaxWidth(),enabled=!vm.ocrBusy)
+            OutlinedButton(onClick={vm.parseOcr(vm.ocrRaw,"Văn bản đã kiểm tra / chỉnh sửa");showRaw=false},enabled=vm.ocrRaw.isNotBlank() && !vm.ocrBusy,modifier=Modifier.fillMaxWidth()) { Text("Phân tích văn bản") }
+            if(vm.ocrDiagnostics.isNotBlank()) Text(vm.ocrDiagnostics,color=TextMuted,fontSize=12.sp)
+        }
         vm.ocrDraft?.let { d ->
-            SectionTitle("Kết quả cần đối chiếu")
+            SectionTitle("Bước 2 · Rà soát kết quả OCR")
             AppCard {
                 Text(d.source,color=TextMuted,fontSize=12.sp)
                 Text("Tên đọc được: ${d.customerName.ifBlank { "Chưa rõ" }}")
@@ -182,13 +177,18 @@ private fun OcrPanel(vm: DebtViewModel) {
                 Text("Hạn trả: ${d.dueDate.ifBlank { "Cần nhập" }}")
                 Text("Tổng: ${d.total?.let(::vnd) ?: "Cần đối chiếu"}")
                 Text("Đã trả: ${d.prepaid?.let(::vnd) ?: "Cần nhập"}")
-                d.items.forEach { Text("${it.name} · ${it.quantity} × ${it.unitPrice} đ",fontSize=13.sp) }
+                d.items.forEach { Text("${it.name} · ${it.quantity} × ${MoneyInput.parse(it.unitPrice)?.let(::vnd) ?: it.unitPrice}",fontSize=13.sp) }
                 d.warnings.forEach { Text("• $it",color=Amber,fontSize=13.sp) }
             }
             SectionTitle("Gắn vào hồ sơ khách hàng")
             Text("Xác nhận người nhận nợ theo tên và số điện thoại.",color=TextMuted,fontSize=12.sp)
             CustomerPicker(vm,vm.ocrCustomerId,showPhone=true) { vm.ocrCustomerId=it;vm.ocrReviewed=false }
             if(vm.ocrCustomerId.isBlank()) Text("Chưa xác định duy nhất khách hàng. Cần chọn thủ công.",color=Rose)
+            vm.customers.find { it.id==vm.ocrCustomerId }?.let { matched ->
+                InfoBanner("Đã ghép: ${matched.name} · ${matched.phone}. Hãy đối chiếu với ảnh gốc.")
+            }
+            if(vm.isAdmin) OutlinedButton(onClick={vm.openCustomerFromOcr()},enabled=!vm.ocrBusy,modifier=Modifier.fillMaxWidth()) { Text("+ Thêm khách hàng từ chứng từ") }
+            else Text("Nếu chưa có hồ sơ, nhờ quản lý thêm khách hàng rồi chọn lại.",color=TextMuted,fontSize=12.sp)
             Row(verticalAlignment=Alignment.CenterVertically) {
                 Checkbox(checked=vm.ocrReviewed,onCheckedChange={vm.ocrReviewed=it})
                 Text("Tôi đã đối chiếu với chứng từ và chọn đúng khách hàng.")
@@ -210,7 +210,9 @@ private fun AiSettingsPanel(vm: DebtViewModel) {
     var query by remember { mutableStateOf("") }
     Page {
         SectionTitle("Tài khoản nhận tiền VietQR")
+        Text("Dùng chung tài khoản cửa hàng cho tất cả khách. Nội dung chuyển khoản được tạo riêng theo mã khách.",color=TextMuted,fontSize=13.sp)
         if(vm.isAdmin) {
+            OutlinedButton(onClick={vm.submit { vm.saveBank(ShopPaymentDefaults.bank.copy(shopName=settings.shopName.ifBlank { "Cửa hàng" })) }},modifier=Modifier.fillMaxWidth()) { Text("Dùng MB · 0946574655 · NGUYEN KIM TRUNG") }
             AppField("Tên cửa hàng",settings.shopName) { settings=settings.copy(shopName=it) }
             AppField("Tìm ngân hàng",query) { query=it }
             if(query.isNotBlank()) banks.filter { normalizeText(it.second).contains(normalizeText(query)) || it.first.contains(query) }.take(8).forEach { (bin,name) ->

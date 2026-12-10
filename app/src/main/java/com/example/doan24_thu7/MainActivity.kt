@@ -91,6 +91,7 @@ fun titleOf(s: Screen): String = when (s) {
     Screen.CUSTOMERS -> "Khách hàng"
     Screen.CUSTOMER_FORM -> "Hồ sơ khách hàng"
     Screen.CUSTOMER_DEBT -> "Chi tiết khách hàng"
+    Screen.CUSTOMER_QR -> "VietQR của khách hàng"
     Screen.ORDERS -> "Đơn hàng"
     Screen.ORDER_FORM -> "Đơn hàng mới"
     Screen.PAYMENT -> "Thanh toán"
@@ -174,6 +175,7 @@ fun DebtApp() {
                 Screen.CUSTOMERS -> CustomersScreen(vm)
                 Screen.CUSTOMER_FORM -> CustomerFormScreen(vm)
                 Screen.CUSTOMER_DEBT -> CustomerDebtScreen(vm)
+                Screen.CUSTOMER_QR -> CustomerQrScreen(vm)
                 Screen.ORDERS -> OrdersScreen(vm)
                 Screen.ORDER_FORM -> OrderFormScreen(vm)
                 Screen.PAYMENT -> PaymentScreen(vm)
@@ -202,6 +204,7 @@ fun CustomerFormScreen(vm: DebtViewModel) {
         AppField("Họ và tên", vm.custName) { vm.custName = it }
         AppField("Số điện thoại", vm.custPhone, keyboard = KeyboardType.Phone) { vm.custPhone = it }
         AppField("Địa chỉ", vm.custAddress) { vm.custAddress = it }
+        InfoBanner("VietQR có sẵn ngay sau khi lưu hồ sơ, dùng tài khoản cửa hàng và nội dung riêng theo khách.")
         CustomerBusinessFields(vm)
         AppField("Hạn mức nợ (đ)", vm.custLimit, keyboard = KeyboardType.Number) { vm.custLimit = it }
 
@@ -247,6 +250,12 @@ fun CustomerDebtScreen(vm: DebtViewModel) {
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             KpiCard("Tổng mua", vnd(totalBuy), "", TextMain, Modifier.weight(1f))
             KpiCard("Còn nợ", vnd(remaining), "", if (remaining > 0L) Amber else Teal, Modifier.weight(1f))
+        }
+
+        AppCard {
+            Text("VietQR thanh toán",fontWeight=FontWeight.Bold,color=Teal)
+            Text(if(remaining>0) "Quét để thanh toán ${vnd(remaining)} cho khách hàng này." else "QR đã sẵn sàng. Người trả nhập số tiền khi quét.",color=TextMuted)
+            Button(onClick={vm.openCustomerQr(c.id)},modifier=Modifier.fillMaxWidth()) { Text("Mở VietQR của khách hàng") }
         }
 
         AppCard {
