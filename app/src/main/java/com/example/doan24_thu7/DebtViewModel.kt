@@ -37,9 +37,14 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     var loginPassword by mutableStateOf("")
     var loginError by mutableStateOf<String?>(null)
     var today by mutableStateOf(clock()); private set
-    val customers = mutableStateListOf<Customer>()
-    val orders = mutableStateListOf<Order>()
-    val payments = mutableStateListOf<PaymentRecord>()
+    private val allCustomers = mutableStateListOf<Customer>()
+    private val allOrders = mutableStateListOf<Order>()
+    private val allPayments = mutableStateListOf<PaymentRecord>()
+    val customers:List<Customer> get()=allCustomers.filter { isLoggedIn && (isAdmin || it.assignedTo==currentUser?.email) }
+    val orders:List<Order> get() { val ids=customers.map { it.id }.toSet();return allOrders.filter { it.customerId in ids } }
+    val payments:List<PaymentRecord> get() { val ids=orders.map { it.id }.toSet();return allPayments.filter { it.orderId in ids } }
+    fun canAccessCustomer(id:String)=isLoggedIn && allCustomers.any { it.id==id && (isAdmin || it.assignedTo==currentUser?.email) }
+
     val products = mutableStateListOf<Product>()
     var sessionId by mutableLongStateOf(0L); private set
     var pendingDeleteCustomer by mutableStateOf<String?>(null)
@@ -61,7 +66,8 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         formItems.clear();formItems.addAll(rows);formItems.add(DraftLine(product.name,"1",product.unitPrice.toString()));orderReviewed=false
         toast("Đã thêm ${product.name}; kiểm tra số lượng trước khi lưu")
     }
-    val audit = mutableStateListOf<AuditEntry>()
+    private val allAudit = mutableStateListOf<AuditEntry>()
+    val audit:List<AuditEntry> get()=if(isAdmin) allAudit.toList() else emptyList()
     var bank by mutableStateOf(BankSettings()); private set
     var demoData by mutableStateOf(false); private set
     var storageError by mutableStateOf<String?>(null); private set
@@ -148,7 +154,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         val session=sessionGeneration
         val revision=dataRevision;val day=today;val people=aiCustomers();val index=ledger
         val actor=currentUser!!.email; val scope=aiAllCustomers
-        val settings=bank;val acknowledged=audit.filter { it.action=="AI_REVIEW" && it.actor==actor }.map { it.detail }.toSet()
+        val settings=bank;val acknowledged=allAudit.filter { it.action=="AI_REVIEW" && it.actor==actor }.map { it.detail }.toSet()
         val previous=assessmentCache.toMap()
         try {
             val (report,assessments)=withContext(Dispatchers.Default) {
@@ -170,6 +176,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if(commit(snapshot(),"AI_REVIEW",action.key)) toast("Đã đánh dấu đã xem hôm nay; khi số dư thay đổi app sẽ đánh giá lại.")
     }
     fun openAction(action:AiAction) {
+        if(action.customerId.isNotBlank() && !canAccessCustomer(action.customerId)) return
         if(action.customerId.isNotBlank()) selectedCustomerId=action.customerId
         if(action.kind==AiActionKind.BANK_SETUP) { reminderTab=2;open(Screen.AI_REMINDER) }
         else if(action.kind in listOf(AiActionKind.CHECK_HISTORY,AiActionKind.OVER_LIMIT)) open(Screen.AI_SCORING)
@@ -248,14 +255,14 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     }
     private fun install(s: DebtSnapshot) {
         val nextIndex=LedgerIndex(s.orders,s.payments)
-        val previousCustomers=customers.associateBy { it.id }
+        val previousCustomers=allCustomers.associateBy { it.id }
         val retain=s.customers.filter { c -> previousCustomers[c.id]==c && ledger.orders(c.id)==nextIndex.orders(c.id) && ledger.payments(c.id)==nextIndex.payments(c.id) }.map { it.id }.toSet()
         assessmentCache.keys.retainAll(retain)
-        customers.clear(); customers.addAll(s.customers)
-        orders.clear(); orders.addAll(s.orders.map { it.copy(daysOverdue = DebtDates.overdue(it.dueDate,today)) })
-        payments.clear(); payments.addAll(s.payments)
+        allCustomers.clear(); allCustomers.addAll(s.customers)
+        allOrders.clear(); allOrders.addAll(s.orders.map { it.copy(daysOverdue = DebtDates.overdue(it.dueDate,today)) })
+        allPayments.clear(); allPayments.addAll(s.payments)
         products.clear();products.addAll(s.products)
-        audit.clear(); audit.addAll(s.audit)
+        allAudit.clear(); allAudit.addAll(s.audit)
         bank = s.bank; demoData = s.demo
         device=device.copy(ssid=s.deviceConfig.ssid,ip=s.deviceConfig.ip,quietHours=s.deviceConfig.quietHours,
             lastSync=if(device.online) nowTime() else device.lastSync,
@@ -265,7 +272,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if (customers.none { it.id == selectedCustomerId }) selectedCustomerId = customers.firstOrNull()?.id.orEmpty()
         if (orders.none { it.id == selectedOrderId }) selectedOrderId = orders.firstOrNull()?.id.orEmpty()
     }
-    private fun snapshot() = DebtSnapshot(customers.toList(),orders.toList(),payments.toList(),bank,audit.toList(),demoData,deviceConfig(),products.toList())
+    private fun snapshot() = DebtSnapshot(allCustomers.toList(),allOrders.toList(),allPayments.toList(),bank,allAudit.toList(),demoData,deviceConfig(),products.toList())
     fun exportBackup(): String {
         check(isAdmin) { "Chỉ quản lý được xuất dữ liệu" }
         check(storageError==null) { "Sổ hiện tại chưa đọc được; không xuất bản rỗng." }
@@ -335,16 +342,17 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if (today != clock()) {
             today = clock()
             assessmentCache.clear();dataRevision++
-            for (i in orders.indices) orders[i] = orders[i].copy(daysOverdue = DebtDates.overdue(orders[i].dueDate,today))
+            for (i in allOrders.indices) allOrders[i] = allOrders[i].copy(daysOverdue = DebtDates.overdue(allOrders[i].dueDate,today))
         }
     }
     fun open(target: Screen) {
         if(saving) return
+        if (!AccessPolicy.canOpen(currentUser?.role,target)) { toast("Tài khoản không có quyền mở chức năng này.");return }
         if (!isLoggedIn && target != Screen.LOGIN) { toast("Vui lòng đăng nhập trước"); return }
         refreshDate()
         if (target != screen) { history.add(screen); screen = target }
     }
-    fun openTab(target: Screen) { if(saving) return; if (isLoggedIn) { refreshDate(); history.clear(); screen = target } }
+    fun openTab(target: Screen) { if(saving || !AccessPolicy.canOpen(currentUser?.role,target)) return; if (isLoggedIn) { refreshDate(); history.clear(); screen = target } }
     fun back() { if (history.isNotEmpty()) screen = history.removeAt(history.lastIndex) }
     fun login() {
         if(storageLoading || saving) return
@@ -352,7 +360,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if (account == null) { loginError = "Email hoặc mật khẩu không đúng."; return }
         sessionGeneration++;sessionId=sessionGeneration
         aiAllCustomers=false;intelligenceRevision=-1;intelligence=IntelligenceReport()
-        currentUser = account; loginError = null; loginPassword = ""; history.clear(); refreshDate(); screen = Screen.HOME
+        currentUser = account;dataRevision++;clearTransientForms();selectedCustomerId=customers.firstOrNull()?.id.orEmpty();selectedOrderId=orders.firstOrNull()?.id.orEmpty();assessmentCache.clear(); loginError = null; loginPassword = ""; history.clear(); refreshDate(); screen = Screen.HOME
     }
     fun logout() {
         if(saving) { toast("Chờ lưu dữ liệu hoàn tất trước khi đăng xuất.");return }
@@ -360,20 +368,21 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         lanBridge?.resetSession()
         disconnectedOutput=disconnectedOutput.copy(tasks=emptyList())
         intelligence=IntelligenceReport();intelligenceRevision=-1;intelligenceError=null
-        currentUser = null; loginEmail = ""; loginPassword = ""; loginError = null
+        currentUser = null;dataRevision++; loginEmail = ""; loginPassword = ""; loginError = null
         cloudToken = ""; ocrRaw = ""; ocrDraft = null; ocrUri = null
         history.clear(); screen = Screen.LOGIN
     }
     fun selectedCustomer() = customers.find { it.id == selectedCustomerId }
     fun orderCustomer() = customers.find { it.id == orderCustomerId }
     fun selectedOrder() = orders.find { it.id == selectedOrderId }
-    fun debtOf(id: String):Long { dataRevision;return ledger.debtByCustomer[id] ?: 0L }
+    fun debtOf(id: String):Long { dataRevision;return if(canAccessCustomer(id)) ledger.debtByCustomer[id] ?: 0L else 0L }
     fun overdueOrders() = orders.filter { it.daysOverdue >= 0 && it.remaining > 0 }
     fun upcomingOrders() = orders.filter { it.daysOverdue < 0 && it.remaining > 0 }
     fun totalOverdue() = overdueOrders().sumOf { it.remaining }
     fun totalUpcoming() = upcomingOrders().sumOf { it.remaining }
     fun buzzerOn() = deviceOutput().buzzerOn
     fun assess(c: Customer):CreditAssessment {
+        if(!canAccessCustomer(c.id)) return CreditEngine.assess(c,emptyList(),emptyList(),today)
         dataRevision
         return assessmentCache.getOrPut(c.id) { CreditEngine.assess(c,ledger.orders(c.id),ledger.payments(c.id),today) }
     }
@@ -445,6 +454,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     }
     fun openNewOrder(customerId: String? = null) {
         if (!isLoggedIn) return
+        if(customerId!=null && !canAccessCustomer(customerId)) { toast("Khách hàng không thuộc phạm vi được phân công");return }
         val c=customers.find { it.id==(customerId ?: selectedCustomerId) } ?: customers.firstOrNull()
         if (c==null) { toast("Thêm khách hàng trước khi tạo đơn"); return }
         ocrOrderText=null;selectOrderCustomer(c.id); editingOrderId=null
@@ -477,13 +487,13 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if(old!=null && old.customerId!=c.id) { toast("Không chuyển khách của đơn đã lưu; cần giữ nguyên lịch sử giao dịch.");return }
         if (old!=null && old.paid!=prepaid) { toast("Số đã trả được quản lý qua lịch sử thu tiền, không sửa tại đây"); return }
         val fingerprint=ocrOrderFingerprint
-        if (fingerprint!=null && audit.any { it.action=="OCR_ORDER" && it.detail.startsWith(fingerprint+";") }) { toast("Chứng từ này đã tạo đơn; kiểm tra danh sách để tránh trùng."); return }
+        if (fingerprint!=null && allAudit.any { it.action=="OCR_ORDER" && it.detail.startsWith(fingerprint+";") }) { toast("Chứng từ này đã tạo đơn; kiểm tra danh sách để tránh trùng."); return }
         val id=old?.id ?: "DH-"+UUID.randomUUID().toString().take(8).uppercase()
         val order=Order(id,c.id,c.name,c.phone,ordDue.trim(),items,total,prepaid,DebtDates.overdue(ordDue,today),
             if(old==null) DebtDates.display(today) else old.createdOn)
-        val ledger=payments.toMutableList()
+        val ledger=allPayments.toMutableList()
         if (old==null && prepaid>0) ledger += PaymentRecord(UUID.randomUUID().toString(),id,prepaid,DebtDates.display(today),"Trả trước",currentUser!!.email)
-        val next=if (old==null) listOf(order)+orders else orders.map { if (it.id==id) order else it }
+        val next=if (old==null) listOf(order)+allOrders else allOrders.map { if (it.id==id) order else it }
         if (commit(snapshot().copy(orders=next,payments=ledger),if(fingerprint!=null) "OCR_ORDER" else "SAVE_ORDER",if(fingerprint!=null) "$fingerprint;$id" else id)) {
             selectedOrderId=id;orderReviewed=false
             if(fingerprint!=null && ocrDraft?.rawText==ocrOrderText) { ocrDraft=null;ocrReviewed=false }
@@ -496,7 +506,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if (payments.any { it.orderId==id }) { toast("Đơn đã có thanh toán; không xóa lịch sử thu tiền."); return }
         if (commit(snapshot().copy(orders=orders.filterNot { it.id==id }),"DELETE_ORDER",id)) back()
     }
-    fun openPayment(o: Order) { selectedOrderId=o.id; selectedCustomerId=o.customerId; paymentText=o.remaining.toString(); open(Screen.PAYMENT) }
+    fun openPayment(o: Order) { if(!canAccessCustomer(o.customerId) || orders.none { it.id==o.id }) { toast("Không có quyền truy cập đơn này");return }; selectedOrderId=o.id; selectedCustomerId=o.customerId; paymentText=o.remaining.toString(); open(Screen.PAYMENT) }
     suspend fun pay(all: Boolean) {
         if (!isLoggedIn) return
         val o=selectedOrder() ?: return
@@ -510,7 +520,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if(amount<=0 || amount>o.remaining) { toast("Số tiền không hợp lệ");return }
         val updated=o.copy(paid=o.paid+amount)
         val p=PaymentRecord(UUID.randomUUID().toString(),o.id,amount,DebtDates.display(today),"Thu nợ",currentUser!!.email)
-        if(commit(snapshot().copy(orders=orders.map { if(it.id==o.id) updated else it },payments=payments+p),"PAYMENT","${o.id};$amount",expectedRevision)) {
+        if(commit(snapshot().copy(orders=allOrders.map { if(it.id==o.id) updated else it },payments=allPayments+p),"PAYMENT","${o.id};$amount",expectedRevision)) {
             paymentText=""
             if(updated.remaining==0L) { history.clear(); screen=Screen.PAYMENT_DONE }
             else toast("Đã thu ${vnd(amount)}; còn ${vnd(updated.remaining)}")
@@ -605,10 +615,10 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     private fun ocrFingerprint(text:String,customerId:String)=MessageDigest.getInstance("SHA-256")
         .digest((normalizeText(text).replace(Regex("\\s+")," ")+";"+customerId).toByteArray())
         .joinToString("") { "%02x".format(it) }
-    fun openAlert(o: Order) { selectedOrderId=o.id; selectedCustomerId=o.customerId; open(Screen.ALERT_DETAIL) }
-    fun toggleSnooze() { if(isLoggedIn) device=device.copy(buzzerSnoozed=!device.buzzerSnoozed) }
+    fun openAlert(o: Order) { if(!canAccessCustomer(o.customerId)) return; selectedOrderId=o.id; selectedCustomerId=o.customerId; open(Screen.ALERT_DETAIL) }
+    fun toggleSnooze() { if(isAdmin) device=device.copy(buzzerSnoozed=!device.buzzerSnoozed) }
     fun toggleWifi() {
-        if(!isLoggedIn) return
+        if(!isAdmin) return
         if(device.online) disconnectedOutput=deviceOutput()
         device=device.copy(online=!device.online,lastSync=if(!device.online) nowTime() else device.lastSync,
             pending=if(!device.online) emptyList() else device.pending)
@@ -638,7 +648,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         }})
     }.toString(2)
     fun sendEarlyWarning() {
-        if(!isLoggedIn) return
+        if(!isAdmin) return
         val count=JSONObject(earlyWarningPayload()).getJSONArray("customers").length()
         device=if(device.online) device.copy(lastSync=nowTime(),pending=emptyList())
             else device.copy(pending=listOf("Cập nhật công nợ và AI: $count khách cần theo dõi"))

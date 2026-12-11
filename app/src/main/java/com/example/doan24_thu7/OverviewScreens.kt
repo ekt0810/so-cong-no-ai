@@ -37,7 +37,7 @@ fun TopBar(vm:DebtViewModel) {
     TopAppBar(
         title={Column {
             Text(if(vm.screen==Screen.HOME) "Sổ Công Nợ" else titleOf(vm.screen),fontSize=19.sp,fontWeight=FontWeight.Bold)
-            if(vm.screen==Screen.HOME) Text("Quản lý rõ ràng. Kinh doanh an tâm.",fontSize=11.sp,color=TextMuted)
+            if(vm.screen==Screen.HOME) Text(if(vm.isAdmin) "Admin · Toàn bộ cửa hàng" else "Người dùng · Khách được phân công",fontSize=11.sp,color=TextMuted)
         }},
         navigationIcon={
             if(vm.canGoBack) IconButton(onClick={vm.back()}) { Icon(Icons.Default.ArrowBack,"Quay lại") }
@@ -48,7 +48,8 @@ fun TopBar(vm:DebtViewModel) {
             Box {
                 IconButton(onClick={menu=true}) { Icon(Icons.Default.AccountCircle,"Tài khoản",tint=Teal) }
                 DropdownMenu(expanded=menu,onDismissRequest={menu=false}) {
-                    DropdownMenuItem(text={Column { Text(vm.currentUser?.name.orEmpty(),fontWeight=FontWeight.Bold);Text(if(vm.isAdmin) "Quản lý" else "Nhân viên",fontSize=12.sp,color=TextMuted) }},onClick={menu=false})
+                    DropdownMenuItem(text={Column { Text(vm.currentUser?.name.orEmpty(),fontWeight=FontWeight.Bold);Text(AccessPolicy.label(vm.currentUser?.role),fontSize=12.sp,color=TextMuted) }},onClick={menu=false})
+                    DropdownMenuItem(text={Text("Tài khoản và phân quyền")},onClick={menu=false;vm.open(Screen.PERMISSIONS)})
                     HorizontalDivider(color=Line)
                     DropdownMenuItem(text={Text("Danh mục mặt hàng")},onClick={menu=false;vm.open(Screen.CATALOG)})
                     if(vm.isAdmin) DropdownMenuItem(text={Text("Nhật ký hoạt động")},onClick={menu=false;vm.open(Screen.AUDIT)})
@@ -64,7 +65,7 @@ private fun navigationGroup(screen:Screen)=when(screen) {
     Screen.ORDER_FORM,Screen.PAYMENT,Screen.PAYMENT_DONE->Screen.ORDERS
     Screen.ALERT_DETAIL->Screen.ALERTS
     Screen.AI_SCORING,Screen.AI_REMINDER->Screen.AI_TODAY
-    Screen.STATS,Screen.DEVICE,Screen.DEVICE_OFFLINE,Screen.CATALOG,Screen.AUDIT->Screen.HOME
+    Screen.STATS,Screen.DEVICE,Screen.DEVICE_OFFLINE,Screen.CATALOG,Screen.AUDIT,Screen.PERMISSIONS->Screen.HOME
     else->screen
 }
 
@@ -203,7 +204,7 @@ fun HomeScreen(vm:DebtViewModel) {
         }
         if(overdue.isEmpty()) EmptyText("Không có khoản nợ đến hạn cần xử lý.")
         overdue.sortedByDescending { it.daysOverdue }.take(3).forEach { o -> OrderRow(o) { vm.openAlert(o) } }
-        AppCard(onClick={vm.open(Screen.DEVICE)}) {
+        if(vm.isAdmin) AppCard(onClick={vm.open(Screen.DEVICE)}) {
             Row(verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)) {
                 IconTile(Icons.Default.Settings,TextMuted)
                 Column(Modifier.weight(1f)) {

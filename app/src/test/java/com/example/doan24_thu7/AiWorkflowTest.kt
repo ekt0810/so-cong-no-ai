@@ -19,7 +19,7 @@ class AiWorkflowTest {
         val store=MemoryStore(DemoData.create(today));val vm=DebtViewModel(store){today};login(vm)
         val o=vm.orders.first { it.remaining>0 };val count=vm.payments.size;vm.openPayment(o);vm.paymentText="100000";vm.pay(false)
         assertEquals(o.paid+100000,vm.selectedOrder()!!.paid);assertEquals(count+1,vm.payments.size)
-        val reopened=DebtViewModel(store){today};assertEquals(vm.orders.toList(),reopened.orders.toList());assertEquals(vm.payments.toList(),reopened.payments.toList())
+        val reopened=DebtViewModel(store){today};login(reopened);assertEquals(vm.orders.toList(),reopened.orders.toList());assertEquals(vm.payments.toList(),reopened.payments.toList())
     }
     @Test fun overpaymentIsRejectedWithoutChangingLedger() = runBlocking {
         val vm=DebtViewModel(null){today};login(vm);val o=vm.orders.first { it.remaining>0 };vm.openPayment(o)
@@ -63,7 +63,7 @@ class AiWorkflowTest {
         assertEquals("",vm.ocrCustomerId);vm.ocrReviewed=true;vm.applyReviewedOcr();assertFalse(vm.screen==Screen.ORDER_FORM)
     }
     @Test fun changingDayRecalculatesDueState() = runBlocking {
-        var day=today;val vm=DebtViewModel(null){day};val o=vm.orders.first { it.daysOverdue==0 }
+        var day=today;val vm=DebtViewModel(null){day};login(vm);val o=vm.orders.first { it.daysOverdue==0 }
         day=day.plusDays(1);vm.refreshDate();assertEquals(1,vm.orders.first { it.id==o.id }.daysOverdue)
     }
     @Test fun corruptedStorageIsNotOverwrittenByDemoData() = runBlocking {

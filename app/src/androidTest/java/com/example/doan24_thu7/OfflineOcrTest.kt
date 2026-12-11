@@ -16,7 +16,7 @@ import java.io.File
 class OfflineOcrTest {
     private val context=InstrumentationRegistry.getInstrumentation().targetContext
     @Test fun bundledModelReadsInvoicePixelsAndExtractsMoney()=runBlocking {
-        val vm=DebtViewModel()
+        val vm=DebtViewModel().also { it.loginEmail="admin1@gmail.com";it.loginPassword="190305";it.login() }
         val uri=DemoDocuments.invoice(context,vm.customers.first(),vm.today)
         val result=OfflineDocumentOcr.recognize(context,uri)
         val draft=InvoiceParser.parse(result.text)

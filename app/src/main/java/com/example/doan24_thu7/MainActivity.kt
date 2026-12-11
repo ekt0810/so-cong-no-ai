@@ -102,6 +102,7 @@ fun titleOf(s: Screen): String = when (s) {
     Screen.DEVICE_OFFLINE -> "Hàng đợi đồng bộ"
     Screen.STATS -> "Thống kê công nợ"
     Screen.CATALOG -> "Danh mục mặt hàng"
+    Screen.PERMISSIONS -> "Tài khoản và phân quyền"
     Screen.AUDIT -> "Nhật ký hoạt động"
     Screen.AI_TODAY -> "AI hôm nay"
     Screen.AI_SCORING -> "Trợ lý AI"
@@ -187,6 +188,7 @@ fun DebtApp() {
                 Screen.STATS -> StatsScreen(vm)
                 Screen.CATALOG -> CatalogScreen(vm)
                 Screen.AUDIT -> AuditScreen(vm)
+                Screen.PERMISSIONS -> PermissionsScreen(vm)
                 Screen.AI_TODAY -> AiTodayScreen(vm)
                 Screen.AI_SCORING -> AiScoringScreen(vm)
                 Screen.AI_REMINDER -> AiReminderScreen(vm)

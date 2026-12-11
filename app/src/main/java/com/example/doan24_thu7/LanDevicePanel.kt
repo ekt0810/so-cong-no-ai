@@ -27,7 +27,7 @@ fun LanSyncEffect(vm:DebtViewModel) {
         if(bridge==null) return@LaunchedEffect
         bridge.resetSession()
         lifecycle?.repeatOnLifecycle(Lifecycle.State.STARTED) {
-            while(vm.isLoggedIn && bridge.config.enabled) {
+            while(vm.isAdmin && bridge.config.enabled) {
                 bridge.synchronize(vm.latestDeviceOutput(),vm.currentUser!!.email)
                 delay(5000)
             }
@@ -36,6 +36,7 @@ fun LanSyncEffect(vm:DebtViewModel) {
 }
 @Composable
 fun LanDevicePanel(vm:DebtViewModel) {
+    if(!vm.isAdmin) { Text("Chỉ Admin được cấu hình và điều khiển thiết bị.");return }
     val bridge=vm.lanBridge ?: return
     val scope=rememberCoroutineScope()
     var host by remember(bridge.config) { mutableStateOf(bridge.config.host) }

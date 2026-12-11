@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.AiDomainTest" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-12-11T11:39:29.104Z" hostname="EKT" time="0.079">
+  <properties/>
+  <testcase name="persistenceRoundTripPreservesLedgerAndBank" classname="com.example.doan24_thu7.AiDomainTest" time="0.025"/>
+  <testcase name="parserFlagsMismatchAndImpossibleDate" classname="com.example.doan24_thu7.AiDomainTest" time="0.004"/>
+  <testcase name="parserDoesNotMistakeInvoiceDateForDueDateOrPhoneForAmount" classname="com.example.doan24_thu7.AiDomainTest" time="0.005"/>
+  <testcase name="zeroCreditLimitDoesNotDivideByZero" classname="com.example.doan24_thu7.AiDomainTest" time="0.001"/>
+  <testcase name="unknownHistoricalDatesAreNotCountedAsOnTime" classname="com.example.doan24_thu7.AiDomainTest" time="0.001"/>
+  <testcase name="qrCrcMatchesStandardCheckVector" classname="com.example.doan24_thu7.AiDomainTest" time="0.001"/>
+  <testcase name="vietnameseMoneySupportsGroupsAndUnits" classname="com.example.doan24_thu7.AiDomainTest" time="0.015"/>
+  <testcase name="qrRejectsNegativeAmount" classname="com.example.doan24_thu7.AiDomainTest" time="0.0"/>
+  <testcase name="invalidMoneyNeverSilentlyLosesCharacters" classname="com.example.doan24_thu7.AiDomainTest" time="0.0"/>
+  <testcase name="lateHistoryHasHigherRiskThanTimelyHistory" classname="com.example.doan24_thu7.AiDomainTest" time="0.001"/>
+  <testcase name="strictDatesRejectImpossibleAndTrailingText" classname="com.example.doan24_thu7.AiDomainTest" time="0.0"/>
+  <testcase name="remindersUseRemainingBalanceAndDueDates" classname="com.example.doan24_thu7.AiDomainTest" time="0.004"/>
+  <testcase name="parserTotalNeverInventsAnItem" classname="com.example.doan24_thu7.AiDomainTest" time="0.001"/>
+  <testcase name="currentlyOverdueDebtIncreasesRiskAndAvailableNeverNegative" classname="com.example.doan24_thu7.AiDomainTest" time="0.001"/>
+  <testcase name="emptyOcrNeverProducesSampleOrder" classname="com.example.doan24_thu7.AiDomainTest" time="0.0"/>
+  <testcase name="futurePaymentsAreExcludedFromEvidence" classname="com.example.doan24_thu7.AiDomainTest" time="0.0"/>
+  <testcase name="qrRejectsUnconfiguredAccount" classname="com.example.doan24_thu7.AiDomainTest" time="0.0"/>
+  <testcase name="corruptedBalanceIsRejected" classname="com.example.doan24_thu7.AiDomainTest" time="0.001"/>
+  <testcase name="parserExtractsLabeledInvoiceWithoutInventingMissingFields" classname="com.example.doan24_thu7.AiDomainTest" time="0.009"/>
+  <testcase name="quickLinkIsHttpsAndEncodesRecipient" classname="com.example.doan24_thu7.AiDomainTest" time="0.004"/>
+  <testcase name="longOverdueSuspendsSuggestedAdditionalCredit" classname="com.example.doan24_thu7.AiDomainTest" time="0.001"/>
+  <testcase name="paidCustomerGetsNoPaymentQr" classname="com.example.doan24_thu7.AiDomainTest" time="0.0"/>
+  <testcase name="finalPartialPaymentDeterminesSettlementDate" classname="com.example.doan24_thu7.AiDomainTest" time="0.0"/>
+  <testcase name="qrContainsBankAccountAmountAndValidCrc" classname="com.example.doan24_thu7.AiDomainTest" time="0.002"/>
+  <testcase name="newCustomerIsUnknownAndLimited" classname="com.example.doan24_thu7.AiDomainTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

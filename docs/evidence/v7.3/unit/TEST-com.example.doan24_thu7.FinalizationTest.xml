@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.FinalizationTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-11T11:39:29.886Z" hostname="EKT" time="0.103">
+  <properties/>
+  <testcase name="importIsAtomicOnConflictsAndPreservesExistingIdsAndOrderPrices" classname="com.example.doan24_thu7.FinalizationTest" time="0.011"/>
+  <testcase name="schemaFourRetainsVoidMetadataAndVersionThreeLoadsWithoutIt" classname="com.example.doan24_thu7.FinalizationTest" time="0.016"/>
+  <testcase name="failedWriteDoesNotCancelReceiptOrChangeDebt" classname="com.example.doan24_thu7.FinalizationTest" time="0.007"/>
+  <testcase name="staffCannotVoidOrImportCatalog" classname="com.example.doan24_thu7.FinalizationTest" time="0.002"/>
+  <testcase name="explicitRecoveryCanRestoreLockedLedgerAndClearError" classname="com.example.doan24_thu7.FinalizationTest" time="0.008"/>
+  <testcase name="cancellationKeepsOriginalReceiptAndReopensDebtExactlyOnce" classname="com.example.doan24_thu7.FinalizationTest" time="0.004"/>
+  <testcase name="csvSupportsSemicolonAndInactiveFlags" classname="com.example.doan24_thu7.FinalizationTest" time="0.001"/>
+  <testcase name="cancelledReceiptsDoNotInflateCreditHistoryOrCashReports" classname="com.example.doan24_thu7.FinalizationTest" time="0.004"/>
+  <testcase name="inconsistentVoidMetadataAndPaidTotalsAreRejected" classname="com.example.doan24_thu7.FinalizationTest" time="0.001"/>
+  <testcase name="receiptAndCustomerStatementRespectScopeAndCancellation" classname="com.example.doan24_thu7.FinalizationTest" time="0.008"/>
+  <testcase name="csvRejectsAmbiguousBrokenDuplicateAndOversizeInputs" classname="com.example.doan24_thu7.FinalizationTest" time="0.007"/>
+  <testcase name="csvParsesBomQuotedCommaNewlineAndEscapedQuote" classname="com.example.doan24_thu7.FinalizationTest" time="0.001"/>
+  <testcase name="voidingSettlementReactivatesDebtAlertAndChangesQrAmount" classname="com.example.doan24_thu7.FinalizationTest" time="0.003"/>
+  <testcase name="cancellationRejectsStaleRevisionAndShortReason" classname="com.example.doan24_thu7.FinalizationTest" time="0.005"/>
+  <testcase name="importRejectsStalePreviewWithoutPartialChanges" classname="com.example.doan24_thu7.FinalizationTest" time="0.004"/>
+  <testcase name="recoveryRequiresAdminAndExplicitRecoveryRepository" classname="com.example.doan24_thu7.FinalizationTest" time="0.011"/>
+  <testcase name="restoringPreviousSnapshotRejectsStaleRevision" classname="com.example.doan24_thu7.FinalizationTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

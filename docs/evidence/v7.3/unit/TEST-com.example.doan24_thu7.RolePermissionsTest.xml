@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.RolePermissionsTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-11T11:39:28.782Z" hostname="EKT" time="0.315">
+  <properties/>
+  <testcase name="anonymousCannotReadLedgerOrOpenPrivateScreens" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.133"/>
+  <testcase name="staffOnlySeesAssignedCustomersOrdersAndReceipts" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.007"/>
+  <testcase name="staffOrderCannotDropHiddenRowsFromSnapshot" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.078"/>
+  <testcase name="staffDuplicateOcrIsRejectedUsingPrivateAudit" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.042"/>
+  <testcase name="staffPaymentPreservesOtherCustomersAndEntireLedger" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.011"/>
+  <testcase name="adminOnlyScreensAndDeviceMutationsAreDeniedToStaff" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.002"/>
+  <testcase name="roleIsLoadedFromAccountAndSessionSwitchClearsSelection" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.002"/>
+  <testcase name="staffAcknowledgementPersistsWithoutExposingAudit" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.026"/>
+  <testcase name="noAssignmentMeansEmptyScopeWithoutAccessToUnassignedRows" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.001"/>
+  <testcase name="craftedPaymentIdOutsideScopeDoesNotChangeAnyData" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

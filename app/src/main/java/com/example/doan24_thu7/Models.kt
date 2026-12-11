@@ -7,7 +7,7 @@ enum class Screen {
     ORDERS, ORDER_FORM, PAYMENT, PAYMENT_DONE,
     ALERTS, ALERT_DETAIL,
     DEVICE, DEVICE_OFFLINE,
-    STATS, AI_SCORING, AI_REMINDER, AI_TODAY, CATALOG, AUDIT
+    STATS, AI_SCORING, AI_REMINDER, AI_TODAY, CATALOG, AUDIT, PERMISSIONS
 }
 
 data class Account(val email: String, val password: String, val name: String, val role: Role)

@@ -1,4 +1,6 @@
-# Giải thích code Sổ Công Nợ AI 7.2
+# Giải thích code Sổ Công Nợ AI 7.3
+
+**Cập nhật phân quyền 7.3:** [AccessPolicy.kt](../app/src/main/java/com/example/doan24_thu7/AccessPolicy.kt) chặn màn dành riêng cho Admin; [PermissionsScreen.kt](../app/src/main/java/com/example/doan24_thu7/PermissionsScreen.kt) giải thích vai trò trong app. `DebtViewModel` giữ riêng toàn bộ sổ trong các danh sách `allCustomers/allOrders/allPayments/allAudit`, còn các thuộc tính công khai lọc theo tài khoản đăng nhập. Các thao tác vẫn kiểm tra quyền tại hàm nghiệp vụ. `snapshot()` luôn lấy đủ sổ; khi Người dùng lưu đơn hoặc thu tiền, cập nhật trên danh sách đầy đủ để không xóa nhầm khách ngoài phạm vi. Đổi phiên xóa bản nháp/cache và tăng `dataRevision` để giao diện không giữ kết quả của Admin. [Ma trận quyền và giới hạn](NANG_CAP_V7_3.md).
 
 **Cập nhật OCR 7.2:** xem [luồng mới](NANG_CAP_V7_2.md). `applyOcrResult()` chạy tác vụ `applyReviewedOcr()`: chặn dòng chưa xử lý, kiểm tra tổng, ghép SĐT hoặc xác nhận tạo khách rồi chỉ điền bản nháp. `editOcr()` hủy xác nhận cũ khi sửa. `OcrDraft` bổ sung thông tin liên hệ, dòng chưa tách, dòng nguồn và xác nhận từng dòng; không tự tạo hàng từ tổng. Các phần nghiệp vụ kế thừa bên dưới vẫn áp dụng.
 

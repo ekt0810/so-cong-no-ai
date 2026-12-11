@@ -51,6 +51,7 @@ class CrossFeatureTest {
     @Test fun changingAccountCannotReusePreviousUsersConfirmedDraft()=runBlocking {
         val vm=vm();draft(vm);val count=vm.orders.size
         vm.logout();login(vm,false);vm.open(Screen.ORDER_FORM);vm.saveOrder()
+        vm.logout();login(vm,true)
         assertEquals(count,vm.orders.size);assertFalse(vm.orderReviewed)
     }
     @Test fun successfulSaveConsumesReviewAndCannotBeRepeated()=runBlocking {
@@ -89,6 +90,7 @@ class CrossFeatureTest {
         assertFalse(vm.saveBank(BankSettings("970436","000000000","DEMO")))
         val c=vm.customers.first();assertFalse(vm.applyLimit(c.id,vm.assess(c).suggestedLimit))
         val device=vm.device;vm.devSsid="forbidden";vm.saveDevice();assertEquals(device,vm.device)
+        vm.logout();login(vm,true)
         assertEquals(before.customers,vm.customers.toList());assertEquals(before.orders.map { it.id },vm.orders.map { it.id })
         assertEquals(before.payments,vm.payments.toList())
     }

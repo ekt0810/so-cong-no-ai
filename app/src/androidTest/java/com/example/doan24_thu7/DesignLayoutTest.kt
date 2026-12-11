@@ -40,7 +40,7 @@ class DesignLayoutTest {
             .outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG,100,it) }
         rule.onNodeWithText("Quét OCR").performScrollTo().performClick()
         rule.runOnIdle { assertEquals(Screen.AI_REMINDER,vm.screen);assertEquals(1,vm.reminderTab) }
-        rule.onNodeWithText("Thiết bị ESP32").performScrollTo().performClick()
-        rule.runOnIdle { assertEquals(Screen.DEVICE,vm.screen) }
+        rule.onNodeWithText("Thiết bị ESP32").assertDoesNotExist()
+        rule.runOnIdle { vm.open(Screen.DEVICE);assertEquals(Screen.AI_REMINDER,vm.screen) }
     }
 }

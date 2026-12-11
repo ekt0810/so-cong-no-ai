@@ -34,6 +34,8 @@ fun AiSummaryCard(vm:DebtViewModel) {
 fun AiTodayScreen(vm:DebtViewModel) {
     val load by OcrWork.gate.load.collectAsState()
     val report=vm.intelligence
+    // Read readiness with the report during composition, not later inside the lazy builder.
+    val ready=vm.intelligenceReady
     LazyColumn(Modifier.fillMaxSize(),verticalArrangement=Arrangement.spacedBy(16.dp),contentPadding=PaddingValues(top=20.dp,bottom=28.dp)) {
         item("intro") { ScreenIntro("Hôm nay nên xử lý gì?","Trợ lý tự cập nhật sau giao dịch và khi sang ngày mới trong lúc mở app.",Icons.Default.Star) }
         item("personal") {
@@ -55,7 +57,7 @@ fun AiTodayScreen(vm:DebtViewModel) {
             }
         }
         item("summary") {
-            if(vm.intelligenceReady) {
+            if(ready) {
                 Column(verticalArrangement=Arrangement.spacedBy(10.dp)) {
                     Row(horizontalArrangement=Arrangement.spacedBy(12.dp)) {
                         KpiCard("Đang quá hạn",vnd(report.overdueAmount),"Ưu tiên đối chiếu",Rose,Modifier.weight(1f))
@@ -67,7 +69,7 @@ fun AiTodayScreen(vm:DebtViewModel) {
                 AppCard { LinearProgressIndicator(Modifier.fillMaxWidth());Text(vm.intelligenceError ?: "Đang phân tích dữ liệu mới…") }
             }
         }
-        if(vm.intelligenceReady) {
+        if(ready) {
             item("heading") { SectionTitle("Đề xuất ưu tiên · ${report.actions.size}") }
             if(report.actions.isEmpty()) item("empty") { EmptyText("Không có việc mới cần ưu tiên. AI sẽ đánh giá lại khi dữ liệu thay đổi.") }
             items(report.actions,key={it.key},contentType={"action"}) { action ->

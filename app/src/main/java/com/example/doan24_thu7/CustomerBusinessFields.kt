@@ -16,7 +16,7 @@ fun CustomerBusinessFields(vm:DebtViewModel) {
     AppField("Email liên hệ",vm.custEmail,keyboard=KeyboardType.Email) { vm.custEmail=it.take(2000) }
     AppField("Địa chỉ công ty",vm.custCompanyAddress) { vm.custCompanyAddress=it.take(2000) }
     AppField("Ghi chú khách hàng",vm.custNote) { vm.custNote=it.take(2000) }
-    Text("Phân công xử lý gợi ý AI",color=TextMuted)
+    Text("Phân công quyền truy cập khách hàng",color=TextMuted)
     // Wrap in rows rather than a wide menu so all account names remain accessible at large font sizes.
     (listOf("" to "Chưa phân công")+vm.accounts.map { it.email to it.name }).forEach { (email,name) ->
         Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {

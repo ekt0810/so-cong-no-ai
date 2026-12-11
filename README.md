@@ -1,10 +1,10 @@
-# Sổ Công Nợ AI — Đồ án 24, phiên bản 7.2
+# Sổ Công Nợ AI — Đồ án 24, phiên bản 7.3
 
-**Bản hiện tại 7.2-OCR-Review** nâng OCR và màn rà soát từ nền 7.1: sửa từng trường/dòng, giữ dòng chưa tách, không tạo hàng từ tổng và ghép/tạo khách có xác nhận trước khi điền đơn. [Đọc thay đổi và giới hạn 7.2](docs/NANG_CAP_V7_2.md).
+**Bản hiện tại 7.3-Roles** bổ sung phạm vi Admin/Người dùng trên nền OCR 7.2: Người dùng chỉ thấy khách được phân công, tạo đơn và thu tiền trong phạm vi đó; Admin quản lý toàn cửa hàng. Mở menu → **Tài khoản và phân quyền** để xem quyền. [Hướng dẫn 7.3](docs/NANG_CAP_V7_3.md) · [Kiểm chứng](docs/KIEM_THU_V7_3.md).
 
 ## Tải app và giải thích code
 
-- **[Tải APK 7.2 trong Releases](https://github.com/ekt0810/so-cong-no-ai/releases/tag/v7.2.0)**: chọn `SoCongNo-7.2-arm64.apk` cho điện thoại Android ARM64.
+- **[Tải APK 7.3 trong Releases](https://github.com/ekt0810/so-cong-no-ai/releases/tag/v7.3.0)**: chọn `SoCongNo-7.3-arm64.apk` cho điện thoại Android ARM64.
 - **[Giải thích code bằng tiếng Việt](docs/GIAI_THICH_CODE.md)**: sơ đồ, nhiệm vụ từng file, OCR, lưu đơn, VietQR, danh mục, hủy khoản thu, phục hồi sổ, báo cáo, thông báo và ESP32.
 - **[Nâng cấp 7.1 và cách dùng](docs/NANG_CAP_V7_1.md)** · **[Kiểm chứng 7.1](docs/KIEM_THU_V7_1.md)** · **[Mục lục tài liệu](docs/README.md)**.
 
@@ -96,7 +96,7 @@ Tổng tiền: 350.000
 Hạn trả: 20/11/2026
 ```
 
-Nếu không tách được mặt hàng nhưng đọc được tổng tiền, app tạo **một dòng tạm** mang nhãn cần kiểm tra. Không đọc được trường nào thì giữ trống/cảnh báo, không tự điền dữ liệu mẫu. Hạn trả thiếu năm không được đoán. Chọn khách bằng số điện thoại; tên chỉ được dùng khi không đọc được SĐT và chỉ có một hồ sơ khớp. Chứng từ được xác nhận vẫn phải qua bước lưu đơn. Có chặn chứng từ trùng theo dấu vân tay văn bản đã chuẩn hóa và mã khách; ảnh khác/OCR khác có thể cần người dùng phát hiện trùng thủ công.
+Nếu không tách được mặt hàng, app giữ dòng nguồn để rà soát; **không tạo hàng từ tổng tiền**. Không đọc được trường nào thì giữ trống/cảnh báo, không tự điền dữ liệu mẫu. Hạn trả thiếu năm không được đoán. Ghép khách theo SĐT trong phạm vi tài khoản; thiếu hoặc xung đột thì người dùng phải chọn/xác nhận. Tạo hồ sơ mới cần Admin và xác nhận riêng. Chứng từ được xác nhận vẫn phải qua bước lưu đơn. Có chặn chứng từ trùng theo dấu vân tay văn bản đã chuẩn hóa và mã khách; ảnh khác/OCR khác có thể cần người dùng phát hiện trùng thủ công.
 
 ## Dữ liệu và phân quyền
 
