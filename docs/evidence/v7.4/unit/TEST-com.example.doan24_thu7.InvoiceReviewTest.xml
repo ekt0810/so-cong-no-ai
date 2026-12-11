@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.InvoiceReviewTest" tests="20" skipped="0" failures="0" errors="0" timestamp="2026-12-11T14:29:23.604Z" hostname="EKT" time="0.068">
+  <properties/>
+  <testcase name="newCustomerRequiresConfirmationThenOnlyCustomerIsSaved" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.008"/>
+  <testcase name="profileNameCorrectionRequiresActionAndKeepsOriginalOcrEvidence" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.003"/>
+  <testcase name="editingReviewInvalidatesBothConfirmations" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.004"/>
+  <testcase name="nameConflictWithMatchingPhoneRequiresExplicitSelection" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.004"/>
+  <testcase name="totalOnlyNeverCreatesAnInventedItem" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.0"/>
+  <testcase name="convertingUnclearLineDoesNotInventQuantityOrDuplicateOnSecondClick" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.002"/>
+  <testcase name="alternativeReadingIsAccessibleWithoutBecomingBlockingDuplicateRows" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.005"/>
+  <testcase name="identicalUnparsedRowsRemainSeparateReviewTasks" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.001"/>
+  <testcase name="blankSpacingDoesNotBecomeAnUnresolvedItem" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.001"/>
+  <testcase name="unknownContentBetweenHeaderLabelsStillRequiresReview" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.001"/>
+  <testcase name="tableLayoutsKeepEveryValidItem" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.011"/>
+  <testcase name="failedTableRowsAreRetainedEvenWhenTheirNameLooksLikeALabel" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.001"/>
+  <testcase name="unresolvedRowsBlockCustomerAndOrderCreation" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.004"/>
+  <testcase name="screenshotStoreAndDamagedHeaderAreContextNotBlockingRows" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.002"/>
+  <testcase name="missingOrConflictingPhoneCannotCreateAProfile" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.006"/>
+  <testcase name="unclearQuantityFromScreenshotIsRetainedWithoutGuessing" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.002"/>
+  <testcase name="malformedRowsAndWrappedNamesAreNeverDiscarded" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.004"/>
+  <testcase name="buyerContactDoesNotUseShopPhone" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.001"/>
+  <testcase name="bulkReviewIsExplicitAndCannotConfirmAnEditedSnapshot" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.005"/>
+  <testcase name="blankCellsCannotShiftPriceIntoQuantity" classname="com.example.doan24_thu7.InvoiceReviewTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

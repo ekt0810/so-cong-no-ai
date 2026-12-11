@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.RolePermissionsTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-11T14:29:23.700Z" hostname="EKT" time="0.033">
+  <properties/>
+  <testcase name="usernameAccountRejectsWrongPassword" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.001"/>
+  <testcase name="anonymousCannotReadLedgerOrOpenPrivateScreens" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.001"/>
+  <testcase name="staffOnlySeesAssignedCustomersOrdersAndReceipts" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.002"/>
+  <testcase name="staffOrderCannotDropHiddenRowsFromSnapshot" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.004"/>
+  <testcase name="staffDuplicateOcrIsRejectedUsingPrivateAudit" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.007"/>
+  <testcase name="staffPaymentPreservesOtherCustomersAndEntireLedger" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.003"/>
+  <testcase name="adminOnlyScreensAndDeviceMutationsAreDeniedToStaff" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.001"/>
+  <testcase name="roleIsLoadedFromAccountAndSessionSwitchClearsSelection" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.001"/>
+  <testcase name="usernameAccountsAcceptPasswordOneAndKeepStaffScope" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.001"/>
+  <testcase name="staffAcknowledgementPersistsWithoutExposingAudit" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.004"/>
+  <testcase name="adminCanAssignExistingCustomerToNewUsernameAndPersist" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.004"/>
+  <testcase name="noAssignmentMeansEmptyScopeWithoutAccessToUnassignedRows" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.001"/>
+  <testcase name="craftedPaymentIdOutsideScopeDoesNotChangeAnyData" classname="com.example.doan24_thu7.RolePermissionsTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

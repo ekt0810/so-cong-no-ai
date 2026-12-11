@@ -1,4 +1,4 @@
-# Bản đồ từng file nguồn 7.3.1
+# Bản đồ từng file nguồn 7.4
 
 Đã đối chiếu **129 file mã** được Git theo dõi: Kotlin/Kotlin Gradle, Python và C++. Mỗi file có mục dưới đây; resource, assets, wrapper và cấu hình khác được giải thích ở cuối. File sinh trong `build/`, cache `.gradle/`, `.artifacts/` và trọng số nhị phân không phải mã cần đọc từng dòng.
 
@@ -10,7 +10,7 @@
 | File | Nhiệm vụ và chỗ cần hiểu |
 |---|---|
 | [AccessPolicy.kt](../app/src/main/java/com/example/doan24_thu7/AccessPolicy.kt) | `canOpen` chặn nhóm màn riêng của Admin; `label` đổi enum vai trò thành chữ hiển thị. Đây là kiểm tra mở màn, các hàm ghi vẫn phải tự kiểm tra quyền. |
-| [AiReminderScreen.kt](../app/src/main/java/com/example/doan24_thu7/AiReminderScreen.kt) | Ba phần nhắc nợ, OCR và cài đặt: chọn/chụp ảnh, rà soát trường/dòng, xử lý dòng chưa tách, ghép khách, soạn/chia sẻ tin và cấu hình ngân hàng/cloud. Các launcher/hộp xác nhận gắn với phiên hiện tại. |
+| [AiReminderScreen.kt](../app/src/main/java/com/example/doan24_thu7/AiReminderScreen.kt) | Ba phần nhắc nợ, OCR và cài đặt: chọn/chụp ảnh, rà soát trường/dòng, xử lý dòng chưa tách, ghép khách, soạn/chia sẻ tin và cấu hình ngân hàng/cloud. `OcrLinesDialog` gom dòng chưa rõ; `OcrCustomerDialog` tìm/chọn hồ sơ; công ty/MST/email được gập. Các launcher/hộp xác nhận gắn với phiên hiện tại. |
 | [AiScoringScreen.kt](../app/src/main/java/com/example/doan24_thu7/AiScoringScreen.kt) | Chọn khách và hiện điểm, mức rủi ro, bằng chứng và hạn mức đề xuất. Admin phải xác nhận áp dụng; màn hình không tự duyệt nợ. |
 | [AiTodayScreen.kt](../app/src/main/java/com/example/doan24_thu7/AiTodayScreen.kt) | `AiSummaryCard` đưa vào trợ lý; danh sách việc có lý do, mức ưu tiên và dấu đã xem. Report/readiness được đọc cùng composition để danh sách không đổi số phần tử trong lúc đo layout. |
 | [AnalyticsPanels.kt](../app/src/main/java/com/example/doan24_thu7/AnalyticsPanels.kt) | Tổng hợp hoạt động, tuổi nợ, dòng tiền, khoảng ngày nhanh và `TableExportButtons`. Callback xuất dùng đích Android cùng kiểm tra phiên; CSV/PDF gọi exporter, không viết lại phép tính nghiệp vụ ở nút bấm. |
@@ -44,14 +44,14 @@
 
 | File | Nhiệm vụ và chỗ cần hiểu |
 |---|---|
-| [ai/AiModels.kt](../app/src/main/java/com/example/doan24_thu7/ai/AiModels.kt) | Tiện ích chuẩn hóa tên/SĐT, tiền/ngày; model thu tiền, audit, OCR, tín nhiệm và ngân hàng. `OcrDraft` tách dữ liệu đã đọc, bằng chứng từng hàng và các dòng chưa xử lý để không gộp nháp với đơn. |
+| [ai/AiModels.kt](../app/src/main/java/com/example/doan24_thu7/ai/AiModels.kt) | Tiện ích chuẩn hóa tên/SĐT, tiền/ngày; model thu tiền, audit, OCR, tín nhiệm và ngân hàng. `OcrDraft` tách dữ liệu đã đọc, bằng chứng từng hàng, dòng chưa xử lý và `comparisonText` để giữ bản OCR thứ hai riêng với dữ liệu hàng. |
 | [ai/AiWorkGate.kt](../app/src/main/java/com/example/doan24_thu7/ai/AiWorkGate.kt) | Cổng hữu hạn cho native OCR, có trạng thái đang chạy/chờ/hoàn tất/lỗi/hủy và từ chối khi bận. `OcrWork` chia sẻ cùng cổng giữa các bộ OCR để tránh chạy nặng đồng thời không kiểm soát. |
 | [ai/AndroidAiServices.kt](../app/src/main/java/com/example/doan24_thu7/ai/AndroidAiServices.kt) | Tạo URI camera, giải mã ảnh/EXIF, gọi ML Kit, gọi gateway cloud, vẽ QR và chia sẻ qua Android. Cloud kiểm tra HTTPS/token, giới hạn dữ liệu và không tự chuyển hướng kèm thông tin nhạy cảm. |
 | [ai/CreditEngine.kt](../app/src/main/java/com/example/doan24_thu7/ai/CreditEngine.kt) | Từ lịch sử đơn/thu hợp lệ trích năm đặc trưng rồi suy luận logistic. Trả điểm/lý do và chính sách hạn mức; loại phiếu hủy/ngày tương lai, đánh dấu thiếu bằng chứng. |
 | [ai/CreditModel.kt](../app/src/main/java/com/example/doan24_thu7/ai/CreditModel.kt) | Các hằng số intercept và weights do script huấn luyện xuất. Đây là trọng số tín nhiệm demo thực sự được Kotlin dùng, không phải mạng OCR và không tự huấn luyện trên điện thoại. |
 | [ai/DemoDocuments.kt](../app/src/main/java/com/example/doan24_thu7/ai/DemoDocuments.kt) | Dựng ảnh hóa đơn/viết tay biết trước để kiểm thử OCR. Không còn là nút OCR mẫu trên giao diện chính và không dùng kết quả giả thay ảnh người dùng. |
 | [ai/IntelligenceEngine.kt](../app/src/main/java/com/example/doan24_thu7/ai/IntelligenceEngine.kt) | `LedgerIndex` chỉ mục đơn/thu theo khách; `IntelligenceEngine` tạo báo cáo và việc ưu tiên theo hạn/rủi ro/hạn mức. `tone` chọn giọng nhắc, không tự gửi tin hoặc phê duyệt thay người dùng. |
-| [ai/InvoiceParser.kt](../app/src/main/java/com/example/doan24_thu7/ai/InvoiceParser.kt) | Phân tích nhãn người mua, SĐT, hạn trả, tổng/đã trả và cột hàng. Giữ dòng chưa hiểu/bằng chứng, phát hiện lệch thành tiền, không tự tạo hàng từ tổng hoặc đoán ô trống. |
+| [ai/InvoiceParser.kt](../app/src/main/java/com/example/doan24_thu7/ai/InvoiceParser.kt) | Phân tích nhãn người mua, SĐT, hạn trả, tổng/đã trả và cột hàng. Giữ dòng chưa hiểu/bằng chứng, `isDocumentLine` phân biệt nhãn cửa hàng/tiêu đề cột, phát hiện lệch thành tiền, không tự tạo hàng từ tổng hoặc đoán ô trống. |
 | [ai/ItemAssistant.kt](../app/src/main/java/com/example/doan24_thu7/ai/ItemAssistant.kt) | `extract` phân tích mô tả hàng, giải SKU/alias và giá theo quy tắc; `suggest` đề xuất từ dữ liệu cho phép. `ItemExtraction` giữ cảnh báo/nguồn để người dùng kiểm tra trước khi thêm. |
 | [ai/OcrLayout.kt](../app/src/main/java/com/example/doan24_thu7/ai/OcrLayout.kt) | `OcrCell` giữ vị trí và chữ; `text` nhóm các ô gần cùng hàng rồi nối theo trục ngang. Đây là bước bảo toàn bố cục trước parser, không hiểu nghiệp vụ hóa đơn. |
 | [ai/OfflineDocumentOcr.kt](../app/src/main/java/com/example/doan24_thu7/ai/OfflineDocumentOcr.kt) | Bọc PP-OCRv6 dưới cổng OCR, khởi tạo OpenCV/model, nhóm vùng theo hàng và trả chữ cùng thống kê độ tin cậy/thời gian. Luôn giải phóng model/bitmap theo nhánh hoàn tất/hủy/lỗi. |
@@ -125,7 +125,7 @@
 | [app/src/androidTest/java/com/example/doan24_thu7/ExampleInstrumentedTest.kt](../app/src/androidTest/java/com/example/doan24_thu7/ExampleInstrumentedTest.kt) | Xác nhận package/app context của template trên Android. Không coi là kiểm thử đầy đủ chức năng. |
 | [app/src/androidTest/java/com/example/doan24_thu7/FinalizationDeviceTest.kt](../app/src/androidTest/java/com/example/doan24_thu7/FinalizationDeviceTest.kt) | Picker CSV thật, xác nhận nhập/hủy phiếu, PDF phiếu thu, giữ checkpoint/nguồn hỏng và Admin phục hồi qua UI. |
 | [app/src/androidTest/java/com/example/doan24_thu7/InvoiceImageTest.kt](../app/src/androidTest/java/com/example/doan24_thu7/InvoiceImageTest.kt) | Dựng sáu ảnh hóa đơn có đáp án, gọi OCR thực rồi so hàng/tổng; ảnh mờ phải giữ dòng chưa chắc thay vì ép số sai thành dữ liệu hợp lệ. |
-| [app/src/androidTest/java/com/example/doan24_thu7/InvoiceReviewUiTest.kt](../app/src/androidTest/java/com/example/doan24_thu7/InvoiceReviewUiTest.kt) | Chuyển dòng chưa tách thành hàng, sửa qua UI, điền bản nháp và chỉ xác nhận màn đơn cuối mới tạo công nợ. |
+| [app/src/androidTest/java/com/example/doan24_thu7/InvoiceReviewUiTest.kt](../app/src/androidTest/java/com/example/doan24_thu7/InvoiceReviewUiTest.kt) | Chuyển dòng chưa tách thành hàng, xác nhận gộp, sửa tên theo hồ sơ và bỏ thẻ dư khỏi màn chính; chỉ xác nhận màn đơn cuối mới tạo công nợ. |
 | [app/src/androidTest/java/com/example/doan24_thu7/MainFlowTest.kt](../app/src/androidTest/java/com/example/doan24_thu7/MainFlowTest.kt) | Đăng nhập Activity thật, vào AI, recreate Activity rồi tiếp tục màn hiện tại, đi qua OCR/cài ngân hàng. Chứng minh xoay màn không mất ViewModel trong luồng này. |
 | [app/src/androidTest/java/com/example/doan24_thu7/OcrQrFlowTest.kt](../app/src/androidTest/java/com/example/doan24_thu7/OcrQrFlowTest.kt) | Nâng sổ có dữ liệu cũ, camera thật/cancel, QR đọc được/lưu PNG, số tiền tùy chỉnh không ghi thu và thêm khách OCR rồi xác nhận đơn. |
 | [app/src/androidTest/java/com/example/doan24_thu7/OfflineOcrTest.kt](../app/src/androidTest/java/com/example/doan24_thu7/OfflineOcrTest.kt) | Đọc hóa đơn và ảnh chữ viết tay bằng model đóng gói, đo văn bản, nhiều dòng và ảnh trắng. Cần thiết bị/giả lập vì sử dụng bitmap/native models. |
@@ -199,7 +199,7 @@
 | [platformio.ini](../firmware/platformio.ini), [secrets.h.example](../firmware/include/secrets.h.example) | Chọn bo/thư viện và mẫu thông tin Wi-Fi/khóa thiết bị. File secrets.h thật và .pio là riêng máy/bỏ qua Git. |
 | [.gitignore](../.gitignore), [.gitattributes](../.gitattributes) | Bỏ cache/build/bí mật và quy định xử lý tệp/xuống dòng. Không nhầm artifact cục bộ bị bỏ qua với source đã push. |
 | [THIRD_PARTY_NOTICES](../THIRD_PARTY_NOTICES.md), [OCR LICENSE](../ocr-engine/LICENSE), [VietOCR LICENSE](../app/src/main/assets/models/vietocr/LICENSE) | Nguồn và giấy phép phần tích hợp/model; giữ khi chia sẻ source, không nhận toàn bộ thư viện/model là tự viết. |
-| [docs](README.md), [ml README](../ml/README.md), [gateway README](../ocr-server/README.md), [firmware README](../firmware/README.md) | Hướng dẫn từng phần; tài liệu v4/v5/v6/v7 và evidence là lịch sử bàn giao. Đọc bản giải thích 7.3.1 hiện tại trước để tránh áp dụng hành vi đã thay. |
+| [docs](README.md), [ml README](../ml/README.md), [gateway README](../ocr-server/README.md), [firmware README](../firmware/README.md) | Hướng dẫn từng phần; tài liệu v4/v5/v6/v7 và evidence là lịch sử bàn giao. Đọc bản giải thích 7.4 hiện tại trước để tránh áp dụng hành vi đã thay. |
 | [docs/evidence](evidence/) | XML/log/chứng thư và một số ảnh bằng chứng. Đây là kết quả các lần chạy đã ghi nhận, không phải test tự chạy khi mở thư mục. |
 
 ## Tra cứu thay đổi nhanh

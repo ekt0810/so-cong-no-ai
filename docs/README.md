@@ -2,9 +2,10 @@
 
 | Nội dung | Mở tài liệu |
 |---|---|
-| Giải thích code và chuẩn bị bảo vệ | [Giải thích toàn bộ code 7.3.1](GIAI_THICH_CODE.md) |
+| Giải thích code và chuẩn bị bảo vệ | [Giải thích toàn bộ code 7.4](GIAI_THICH_CODE.md) |
 | Nhiệm vụ của từng file Android/OCR/Python/firmware/test | [Bản đồ từng file nguồn](GIAI_THICH_TUNG_FILE.md) |
 | Cách mở project, lần theo luồng, sửa và chạy kiểm thử | [Hướng dẫn học source](HUONG_DAN_HOC_SOURCE.md) |
+| Sửa bước điền OCR, gọn giao diện và tên khách | [Nâng cấp 7.4](NANG_CAP_V7_4.md) · [Kiểm chứng 7.4](KIEM_THU_V7_4.md) |
 | Tài khoản user1/user2/user3, mật khẩu 1 | [Bản 7.3.1](NANG_CAP_V7_3_1.md) |
 | Phân quyền Admin/Người dùng và phân công khách | [Hướng dẫn 7.3](NANG_CAP_V7_3.md) · [Kiểm chứng 7.3](KIEM_THU_V7_3.md) |
 | OCR nhiều mẫu, sửa từng dòng và xác nhận khách | [Nâng cấp 7.2](NANG_CAP_V7_2.md) |
@@ -17,4 +18,4 @@
 | Gateway OCR tùy chọn | [OCR server](../ocr-server/README.md) |
 | Nguồn mô hình và giấy phép | [Bên thứ ba](../THIRD_PARTY_NOTICES.md) |
 
-Dùng 7.3.1 làm bản hiện tại. Các tài liệu/commit 4.4 giữ giá trị lịch sử của một nhánh xuất phát từ 4.3, không thay thế chức năng 7.0.
+Dùng 7.4 làm bản hiện tại. Các tài liệu/commit 4.4 giữ giá trị lịch sử của một nhánh xuất phát từ 4.3, không thay thế chức năng 7.0.

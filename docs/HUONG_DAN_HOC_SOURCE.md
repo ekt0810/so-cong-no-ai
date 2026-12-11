@@ -1,4 +1,4 @@
-# Học, sửa và chạy toàn bộ source 7.3.1
+# Học, sửa và chạy toàn bộ source 7.4
 
 [Giải thích kiến trúc/nghiệp vụ](GIAI_THICH_CODE.md) · [Nhiệm vụ từng file](GIAI_THICH_TUNG_FILE.md)
 
@@ -53,7 +53,7 @@ Nhập một hàng 2 × 85.000, trả trước 20.000; tích xác nhận và lư
 
 Đọc OcrPanel → `scanOcr` → SmartOcr → bộ nhận diện → OcrLayout/InvoiceParser → `applyReviewedOcr` → OrderFormScreen → `saveOrder`.
 
-Dùng ảnh có hai hàng biết trước và so số dòng với ảnh gốc. Sửa tên/SĐT/hạn trả/tổng/đã trả và hàng. Nếu có dòng chưa tách, chuyển thành hàng hoặc xác nhận đã xử lý đúng mục. Bấm **Điền vào đơn để kiểm tra** rồi quan sát `orders.size`: chưa tăng. Xác nhận lưu ở màn đơn mới tăng. Nếu vừa tạo hồ sơ khách OCR, hồ sơ có thể đã lưu riêng dù chưa tạo đơn.
+Dùng ảnh có hai hàng biết trước và so số dòng với ảnh gốc. Sửa tên/SĐT/hạn trả/tổng/đã trả và hàng. Nếu có dòng chưa tách, mở **Đối chiếu dòng chưa rõ**, chuyển thành hàng và sửa hoặc xác nhận rõ đã đối chiếu trong hộp thoại. Tích xác nhận chung khi còn dòng sẽ mở hộp này, không chỉ báo lỗi ở cuối màn. Bấm **Điền vào đơn để kiểm tra** rồi quan sát `orders.size`: chưa tăng. Xác nhận lưu ở màn đơn mới tăng. Nếu vừa tạo hồ sơ khách OCR, hồ sơ có thể đã lưu riêng dù chưa tạo đơn.
 
 Không dùng duy nhất `warnings.isEmpty()` làm bằng chứng OCR đúng; cả ảnh và các vùng hoàn toàn không được phát hiện vẫn cần đối chiếu. Không lấy tổng hóa đơn dựng một hàng để làm ca kiểm thử giả thành công.
 
@@ -116,7 +116,7 @@ adb shell am instrument -w com.example.doan24_thu7.test/androidx.test.runner.And
 
 Cần `adb` trong PATH, hoặc dùng `platform-tools/adb.exe` trong SDK của máy. Nếu có nhiều thiết bị, thêm `-s SERIAL` vào từng lệnh. Các lệnh cài lại APK debug là ví dụ kiểm thử; không gỡ app đang giữ sổ thật chỉ để xử lý lỗi chữ ký. Chứng thư debug có thể khác giữa hai máy build; dùng đúng bản ký tương thích và sao lưu trong app khi cần.
 
-Bản 7.3.1 đã chạy toàn bộ **152 unit** và **7 bài Android chọn lọc**. Source hiện có thêm bài UI tài khoản so với bộ 64 bài đã chạy đầy đủ ở bản 7.3. Không ghi thành đã chạy toàn bộ Android hiện tại khi chỉ chạy một danh sách lớp.
+Kết quả hiện tại xem [kiểm chứng 7.4](KIEM_THU_V7_4.md). Lịch sử: 7.3.1 chạy 152 unit + 7 bài Android chọn lọc, 7.3 chạy 149 unit + 64 Android. Không cộng số bài của các lần chạy lại thành tổng bài khác nhau.
 
 ## 6. Python, gateway và firmware
 

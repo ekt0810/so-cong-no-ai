@@ -123,7 +123,8 @@ data class OcrDraft(
     val email: String = "",
     val unresolvedLines: List<String> = emptyList(),
     val acknowledgedLines: Set<String> = emptySet(),
-    val itemEvidence:List<String> = emptyList()
+    val itemEvidence:List<String> = emptyList(),
+    val comparisonText:String = ""
 )
 
 enum class ReminderTone(val label: String) {

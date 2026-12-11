@@ -1,10 +1,10 @@
-# Sổ Công Nợ AI — Đồ án 24, phiên bản 7.3.1
+# Sổ Công Nợ AI — Đồ án 24, phiên bản 7.4
 
-**Bản hiện tại 7.3.1-Users** bổ sung phạm vi Admin/Người dùng trên nền OCR 7.2: Người dùng chỉ thấy khách được phân công, tạo đơn và thu tiền trong phạm vi đó; Admin quản lý toàn cửa hàng. Mở menu → **Tài khoản và phân quyền** để xem quyền. Thêm `user1`, `user2`, `user3`, mật khẩu `1`. [Cách đăng nhập và phân công](docs/NANG_CAP_V7_3_1.md) · [Ma trận quyền 7.3](docs/NANG_CAP_V7_3.md).
+**Bản hiện tại 7.4-OCR-Fix** sửa màn rà soát theo phản hồi ảnh: bỏ thẻ dòng chưa tách dài khỏi màn chính, phân biệt tiêu đề/thông tin cửa hàng, giữ bản OCR đối chiếu riêng và xác nhận các dòng còn lại trong một bước rõ ràng. Thu gọn thông tin bổ sung, có nút dùng tên hồ sơ khi SĐT khớp. Giữ tài khoản user1/user2/user3 (mật khẩu 1), phân quyền và xác nhận lưu đơn ở màn tiếp theo. [Cách dùng 7.4](docs/NANG_CAP_V7_4.md).
 
 ## Tải app và giải thích code
 
-- **[Tải APK 7.3.1 trong Releases](https://github.com/ekt0810/so-cong-no-ai/releases/tag/v7.3.1)**: chọn `SoCongNo-7.3.1-arm64.apk` cho điện thoại Android ARM64.
+- **[Tải APK 7.4 trong Releases](https://github.com/ekt0810/so-cong-no-ai/releases/tag/v7.4.0)**: chọn `SoCongNo-7.4-arm64.apk` cho điện thoại Android ARM64.
 - **[Giải thích toàn bộ source bằng tiếng Việt](docs/GIAI_THICH_CODE.md)**: kiến trúc và luồng nghiệp vụ hiện tại; **[bản đồ 129 file mã](docs/GIAI_THICH_TUNG_FILE.md)** gồm Android, thư viện OCR, Python, firmware và kiểm thử; **[hướng dẫn học/sửa/chạy](docs/HUONG_DAN_HOC_SOURCE.md)** có bài tập và lệnh thực hành.
 - **[Nâng cấp 7.1 và cách dùng](docs/NANG_CAP_V7_1.md)** · **[Kiểm chứng 7.1](docs/KIEM_THU_V7_1.md)** · **[Mục lục tài liệu](docs/README.md)**.
 

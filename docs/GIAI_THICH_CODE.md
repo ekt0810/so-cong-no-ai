@@ -1,6 +1,6 @@
-# Giải thích toàn bộ source Sổ Công Nợ AI 7.3.1
+# Giải thích toàn bộ source Sổ Công Nợ AI 7.4
 
-Tài liệu mô tả source **7.3.1-Users**, version code **12**, JSON schema **4**. Nội dung được đối chiếu với code hiện tại, thay cho việc nối các ghi chú nâng cấp cũ. Tiền trong app là số nguyên VND. App là đồ án chạy cục bộ, dùng tài khoản demo; không có backend quản lý đơn hoặc xác thực người dùng.
+Tài liệu mô tả source **7.4-OCR-Fix**, version code **13**, JSON schema **4**. Nội dung được đối chiếu với code hiện tại, thay cho việc nối các ghi chú nâng cấp cũ. Tiền trong app là số nguyên VND. App là đồ án chạy cục bộ, dùng tài khoản demo; không có backend quản lý đơn hoặc xác thực người dùng.
 
 ## Mục lục và cách học
 
@@ -183,7 +183,7 @@ flowchart TD
 | `AUTO` | Đọc ML Kit, kiểm tra mức đầy đủ; nếu cần và đủ bộ nhớ thì đối chiếu PP-OCRv6 |
 | `CLOUD` | Gateway HTTPS đã cấu hình; nếu lỗi có nhánh dự phòng chữ in trên máy và cảnh báo |
 
-[SmartOcr.kt](../app/src/main/java/com/example/doan24_thu7/ai/SmartOcr.kt) tính điểm mức đầy đủ dựa vào trường nhận được, không phải độ đúng đã xác minh. Khi đọc hai bộ, kết quả còn lại được giữ trong `alternativeText`; ViewModel đưa dòng khác biệt vào phần đối chiếu. Cache là băm nội dung ảnh + chế độ, chỉ trong phiên; không cache cloud. Mã có giới hạn kích thước, thời gian, bộ nhớ và số tác vụ; không nhận vô hạn ảnh nặng.
+[SmartOcr.kt](../app/src/main/java/com/example/doan24_thu7/ai/SmartOcr.kt) tính điểm mức đầy đủ dựa vào trường nhận được, không phải độ đúng đã xác minh. Khi đọc hai bộ, kết quả còn lại được giữ trong `alternativeText`; ViewModel giữ toàn bộ bản đọc thứ hai trong `OcrDraft.comparisonText`, hiện khi mở **Kết quả OCR đối chiếu**. Không biến mọi khác biệt chính tả giữa hai bộ thành một dòng hàng bị chặn. Cache là băm nội dung ảnh + chế độ, chỉ trong phiên; không cache cloud. Mã có giới hạn kích thước, thời gian, bộ nhớ và số tác vụ; không nhận vô hạn ảnh nặng.
 
 `AiWorkGate` giới hạn một tác vụ native và hai tác vụ chờ. Hủy tác vụ phải đợi phần native giải phóng tài nguyên trước khi trả chỗ. `ocrGeneration`/phiên ngăn kết quả từ ảnh hoặc tài khoản trước ghi lại lên bản nháp mới.
 
@@ -191,7 +191,7 @@ flowchart TD
 
 `OcrLayout` và phần nhóm hàng của `OfflineDocumentOcr` sắp vùng chữ theo tọa độ, ghép các ô cùng hàng bằng `|`. [InvoiceParser.kt](../app/src/main/java/com/example/doan24_thu7/ai/InvoiceParser.kt) đọc nhãn có/không dấu, ưu tiên phần người mua, kiểm tra SĐT, hạn trả đủ năm, tổng/đã trả; nhận bảng có tên cột hoặc các dòng đủ tên/số lượng/giá.
 
-Có tiêu đề cột thì parser lấy số lượng và đơn giá theo tên cột, kể cả khi đổi thứ tự. Ô trống không được dồn sang cột bên cạnh. STT và đơn vị chỉ được bỏ khi nhận ra rõ ràng. Dòng sai định dạng hoặc tên xuống hàng chưa tách được được giữ trong `unresolvedLines`; các dòng giống nhau ở vị trí khác vẫn có số dòng nguồn để rà soát. `itemEvidence` giữ dòng gốc cho hàng đã nhận.
+Có tiêu đề cột thì parser lấy số lượng và đơn giá theo tên cột, kể cả khi đổi thứ tự. Ô trống không được dồn sang cột bên cạnh. STT và đơn vị chỉ được bỏ khi nhận ra rõ ràng. Dòng sai định dạng hoặc tên xuống hàng chưa tách được được giữ trong `unresolvedLines`; các dòng giống nhau ở vị trí khác vẫn có số dòng nguồn để rà soát. `itemEvidence` giữ dòng gốc cho hàng đã nhận. `isDocumentLine()` loại nhãn cửa hàng có dấu hai chấm và tiêu đề cột đã biết khỏi các tác vụ chặn; toàn bộ chữ vẫn còn trong rawText. Dòng số lượng chưa rõ như `J4 5 6` tiếp tục nằm trong unresolvedLines, không đoán thành 4 hay 456.
 
 Parser **không tạo mặt hàng từ tổng tiền**, không tự tìm giá danh mục để lấp ô OCR thiếu. Nếu có tổng, tổng các hàng phải khớp ở bước điền đơn. Tất cả dòng chưa tách phải được chuyển thành hàng/sửa hoặc được người dùng xác nhận đã xử lý. Một vùng chữ không được OCR phát hiện vẫn có thể thiếu hoàn toàn, vì vậy người dùng phải đối chiếu cả ảnh và số dòng.
 
@@ -200,6 +200,10 @@ Parser **không tạo mặt hàng từ tổng tiền**, không tự tìm giá da
 `parseOcr()` và `applyReviewedOcr()` ghép theo SĐT chuẩn hóa trong phạm vi tài khoản. Source hiện tại **không tự ghép chỉ theo tên khi thiếu SĐT**. Cùng SĐT nhưng khác tên cần chọn xác nhận đúng hồ sơ. Thiếu/xung đột thì chọn hồ sơ hoặc sửa thông tin; chưa có khách cần Admin và xác nhận tạo mới.
 
 `applyOcrResult()` gọi `submit { applyReviewedOcr() }`. Nếu người dùng xác nhận tạo khách, hồ sơ khách được lưu riêng trước; bước này vẫn chưa tạo đơn/công nợ. Sau đó app điền `formItems`, hạn trả, đã trả và fingerprint vào form đơn. `ocrReviewed` và `orderReviewed` là hai xác nhận khác nhau; sửa kết quả OCR hủy trạng thái xác nhận trước đó.
+
+Từ 7.4, `OcrLinesDialog` thay các thẻ dài bằng phần đối chiếu riêng. Nếu còn dòng chưa rõ, tích xác nhận chung sẽ mở hộp này; người dùng bổ sung hàng/sửa hoặc xác nhận rõ các dòng đã có trong hàng/không phải hàng. `confirmOcrReview(expected)` kiểm tra bản nháp chưa đổi rồi ghi acknowledgedLines và ocrReviewed cùng lúc. `applyReviewedOcr()` vẫn chặn nếu gọi trực tiếp với dòng chưa xử lý. `convertOcrLine` đưa nguyên dòng sang hàng với số lượng/giá trống để sửa, không tự đoán và không thêm lặp khi bấm lại.
+
+Thông tin khách, chứng từ và hàng được chia nhóm; công ty/MST/email gập mặc định. `OcrCustomerDialog` tìm/chọn hồ sơ trong phạm vi tài khoản. Khi SĐT khớp nhưng tên bị OCR mất chữ/dấu, nút **Dùng tên trong hồ sơ** gọi `useOcrCustomerName`, là lựa chọn rõ của người dùng; rawText giữ nguyên, không ghi đè hồ sơ đã lưu.
 
 `saveOrder()` mới kiểm tra toàn bộ form rồi ghi đơn, trả trước và audit. Fingerprint SHA-256 của văn bản chuẩn hóa + ID khách chặn cùng chứng từ tạo nợ lại. Nếu OCR đọc khác văn bản ở lần sau thì fingerprint có thể khác; không thay việc đối chiếu lịch sử.
 
@@ -294,7 +298,7 @@ Các chỉ số dữ liệu tổng hợp không chứng minh độ chính xác v
 |---|---|
 | 7.3 | 149 unit + toàn bộ 64 Android, lint không Error/Fatal |
 | 7.3.1 | 152 unit + 7 Android chọn lọc liên quan tài khoản/điều hướng/phân quyền |
-| Lần cập nhật tài liệu này | Kiểm tra bao phủ file, liên kết và nội dung; không coi việc viết tài liệu là chạy lại kiểm thử app |
+| 7.4 | 159 unit + toàn bộ 67 Android đạt; lint không Error/Fatal. [Bằng chứng và ca tái hiện](KIEM_THU_V7_4.md) |
 
 [Bản đồ kiểm thử](GIAI_THICH_TUNG_FILE.md#kiem-thu) giải thích từng lớp. [Kiểm chứng 7.3.1](KIEM_THU_V7_3_1.md) và [7.3](KIEM_THU_V7_3.md) chứa log/XML. Ví dụ `ExampleUnitTest` chỉ là test template phép cộng; không dùng nó để chứng minh nghiệp vụ.
 

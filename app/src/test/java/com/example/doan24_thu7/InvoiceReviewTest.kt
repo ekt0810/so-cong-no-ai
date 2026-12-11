@@ -72,4 +72,51 @@ class InvoiceReviewTest {
         val vm=vm();vm.parseOcr(identity+"Xi măng | 2 | 85000"+tail);vm.ocrReviewed=true;vm.ocrConfirmNew=true
         vm.editOcr(vm.ocrDraft!!.copy(phone=""));assertFalse(vm.ocrReviewed);assertFalse(vm.ocrConfirmNew)
     }
+    @Test fun screenshotStoreAndDamagedHeaderAreContextNotBlockingRows() {
+        val text="CA HÀNG: MINH AN\nMặt hàng | Ddn giá | Thành tin\nNước mắm Nam Ngư | 4 | 52000 | 208000\nTổng tiền: 208000"
+        val d=InvoiceParser.parse(text)
+        assertEquals(1,d.items.size);assertTrue(d.unresolvedLines.isEmpty())
+        assertTrue(d.rawText.contains("CA HÀNG"));assertEquals("4",d.items.single().quantity)
+    }
+    @Test fun unclearQuantityFromScreenshotIsRetainedWithoutGuessing() {
+        val row="NƯớc mắm Nam Ngu | J4 5 6 | 52.000 d | 208.000 d"
+        val d=InvoiceParser.parse("CA HÀNG: MINH AN\nMặt hàng | Ddn giá | Thành tin\n$row")
+        assertTrue(d.items.isEmpty());assertEquals(1,d.unresolvedLines.size);assertTrue(d.unresolvedLines.single().contains(row))
+    }
+    @Test fun alternativeReadingIsAccessibleWithoutBecomingBlockingDuplicateRows()=runBlocking {
+        val vm=vm();val c=vm.customers.first();val text="Khách hàng: ${c.name}\nSĐT: ${c.phone}\nHàng | 2 | 85000"+tail
+        val alternative="CA HÀNG: MINH AN\nMặt hàng | Ddn giá | Thành tin\nHàng | 2 | 85.000 | 170.000"
+        vm.parseOcr(text,"Hai bộ OCR",alternative)
+        val d=vm.ocrDraft!!;assertEquals(alternative,d.comparisonText);assertTrue(d.unresolvedLines.isEmpty())
+        val before=vm.orders.size;assertTrue(vm.confirmOcrReview(d));vm.applyReviewedOcr()
+        assertEquals(Screen.ORDER_FORM,vm.screen);assertEquals(before,vm.orders.size)
+    }
+    @Test fun bulkReviewIsExplicitAndCannotConfirmAnEditedSnapshot()=runBlocking {
+        val vm=vm();val c=vm.customers.first();vm.parseOcr("Khách hàng: ${c.name}\nSĐT: ${c.phone}\nHàng | 2 | 85000\nGhi chú cần đối chiếu"+tail)
+        val original=vm.ocrDraft!!;assertFalse(vm.ocrReviewed);val before=vm.orders.size
+        vm.ocrReviewed=true;vm.applyReviewedOcr();assertNotEquals(Screen.ORDER_FORM,vm.screen)
+        vm.editOcr(original.copy(address="Địa chỉ đã sửa"));assertFalse(vm.confirmOcrReview(original))
+        assertTrue(vm.confirmOcrReview(vm.ocrDraft!!));vm.applyReviewedOcr();assertEquals(Screen.ORDER_FORM,vm.screen)
+        assertEquals(before,vm.orders.size)
+    }
+    @Test fun convertingUnclearLineDoesNotInventQuantityOrDuplicateOnSecondClick() {
+        val vm=vm();vm.parseOcr("Nước mắm | J4 5 6 | 52000 | 208000")
+        val raw=vm.ocrDraft!!.unresolvedLines.single();vm.convertOcrLine(raw);vm.convertOcrLine(raw)
+        assertEquals(1,vm.ocrDraft!!.items.size);assertEquals("",vm.ocrDraft!!.items.single().quantity)
+        assertEquals("",vm.ocrDraft!!.items.single().unitPrice);assertFalse(vm.ocrReviewed)
+    }
+    @Test fun profileNameCorrectionRequiresActionAndKeepsOriginalOcrEvidence() {
+        val vm=vm();val c=vm.customers.first { it.phone=="0918776554" }
+        val text="Khách hàng: Dng Quc Bo\nSĐT: ${c.phone}\nHàng | 2 | 85000"+tail
+        vm.parseOcr(text);assertEquals("Dng Quc Bo",vm.ocrDraft!!.customerName);assertEquals("",vm.ocrCustomerId)
+        vm.useOcrCustomerName(c.id);assertEquals(c.name,vm.ocrDraft!!.customerName);assertEquals(c.id,vm.ocrCustomerId)
+        assertEquals(text,vm.ocrDraft!!.rawText);assertFalse(vm.ocrReviewed)
+    }
+
+    @Test fun unknownContentBetweenHeaderLabelsStillRequiresReview() {
+        val row="Mặt hàng | Tên sản phẩm còn thiếu giá | Thành tiền"
+        val d=InvoiceParser.parse(row)
+        assertTrue(d.items.isEmpty());assertTrue(d.unresolvedLines.any { it.contains(row) })
+    }
+
 }

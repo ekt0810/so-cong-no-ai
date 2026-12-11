@@ -86,12 +86,27 @@ object InvoiceParser {
         if (total != null && total != sum) warnings += "Tổng chứng từ không bằng tổng các mặt hàng; đối chiếu ảnh gốc."
         if (prepaid != null && total != null && prepaid > total) warnings += "Tiền đã trả lớn hơn tổng chứng từ."
         if (raw.isBlank()) warnings += "Không nhận diện được văn bản; thử ảnh rõ nét hơn."
-        val metadata=Regex("^(hoa don|chi dung de thu|ten khach hang|ho va ten nguoi mua hang|khach hang|ten khach|ho ten|nguoi mua|khach[: ]|sdt|dien thoai|phone|han tra|han thanh toan|hen tra|den han|ngay |tong tien|tong cong|tong:|thanh tien[: ]|da tra|tra truoc|da thanh toan|dia chi|address|cong ty|don vi mua|ma so thue|mst|email)")
-        val unresolved=lines.mapIndexedNotNull { index,line -> if(line !in consumed && !(header!=null && cells(line)==header) && (line.contains('|') || line.contains(';') || !metadata.containsMatchIn(normalizeText(line)))) "[Dòng ${index+1}] $line" else null }
+        val unresolved=lines.mapIndexedNotNull { index,line ->
+            if(line !in consumed && !(header!=null && cells(line)==header) && !isDocumentLine(line)) "[Dòng ${index+1}] $line" else null
+        }
         if(unresolved.isNotEmpty()) warnings += "${unresolved.size} dòng chưa được tách: cần xử lý từng dòng, không tự bỏ qua."
         return OcrDraft(raw, name, phone, due, items, total, prepaid, warnings.distinct(), source,
             address=labeled("dia chi khach hang", "dia chi", "address").orEmpty(),
             company=labeled("cong ty", "don vi mua hang", "don vi mua").orEmpty(),
             taxCode=labeled("ma so thue", "mst").orEmpty(),email=labeled("email").orEmpty(),unresolvedLines=unresolved,itemEvidence=evidence)
     }
+    /** Only known labels/headers are context. An unclear numeric row remains a review task. */
+    private fun isDocumentLine(line:String):Boolean {
+        val normalized=normalizeText(line)
+        val cells=normalized.split(Regex("\\s*[|;]\\s*|\\t+|\\s{2,}")).map(String::trim)
+        val heading=Regex("stt|ma hang|ten hang|mat hang|ten san pham|hang hoa|sl|so luong|don gia|ddn gia|gia ban|thanh tien|thanh tin|dvt|don vi")
+        if(normalized.none(Char::isDigit) && cells.size>=2 && cells.count { heading.matches(it) }>=2 && cells.all { it.isBlank() || heading.matches(it) }) return true
+        if(Regex("^(cua hang|ca hang|sieu thi|shop)\\s*[:：]").containsMatchIn(normalized)) return true
+        val labels="hoa don|chi dung de thu|ten khach hang|ho va ten nguoi mua hang|khach hang|ten khach|ho ten|nguoi mua|khach|sdt|dien thoai|phone|han tra|han thanh toan|hen tra|den han|ngay|tong tien|tong cong|tong|thanh tien|da tra|tra truoc|da thanh toan|dia chi|address|cong ty|don vi mua|ma so thue|mst|email"
+        val known=Regex("^($labels)(?:[:：]|\\s|$)").containsMatchIn(normalized)
+        if(!known) return false
+        if('|' !in line && ';' !in line) return true
+        return Regex("^($labels)\\s*[:：]").containsMatchIn(normalized)
+    }
+
 }

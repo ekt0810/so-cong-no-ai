@@ -200,13 +200,10 @@ class DebtViewModel(private val repository: DebtRepository? = null,
                     if(generation==ocrGeneration) ocrStatus=status
                 }
                 if(generation==ocrGeneration && isLoggedIn) {
-                    parseOcr(result.text,result.source)
+                    parseOcr(result.text,result.source,result.alternativeText)
                     ocrDraft=ocrDraft?.let { d ->
-                        val primary=d.rawText.lines().map { normalizeText(it).trim() }.toSet()
-                        val extra=result.alternativeText.lines().mapIndexedNotNull { i,line ->
-                            if(line.isNotBlank() && normalizeText(line).trim() !in primary) "[OCR đối chiếu ${i+1}] $line" else null
-                        }
-                        d.copy(warnings=d.warnings+result.warnings+if(extra.isNotEmpty()) listOf("Có ${extra.size} dòng khác giữa hai bộ OCR. Kiểm tra để tránh bỏ sót/trùng mặt hàng.") else emptyList(),unresolvedLines=d.unresolvedLines+extra)
+                        // Keep the complete second reading without turning each spelling difference into a blocking item.
+                        d.copy(warnings=d.warnings+result.warnings)
                     }
                     ocrDiagnostics=result.diagnostic+if(result.cached) " · dùng lại kết quả ảnh trùng trong phiên" else ""
                     if(result.text.isBlank()) ocrError="Không thấy chữ rõ. Chụp lại đủ sáng hoặc chọn chế độ Viết tay tiếng Việt."
@@ -562,9 +559,9 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if(ok) toast("Đã lưu thông tin VietQR")
         return ok
     }
-    fun parseOcr(text: String, source: String = "OCR trên thiết bị") {
+    fun parseOcr(text: String, source: String = "OCR trên thiết bị", comparisonText:String = "") {
         val limited=text.take(200_000)
-        ocrRaw=limited; ocrDraft=InvoiceParser.parse(limited,source); ocrReviewed=false; ocrError=null;ocrConfirmNew=false
+        ocrRaw=limited; ocrDraft=InvoiceParser.parse(limited,source).copy(comparisonText=comparisonText.take(200_000)); ocrReviewed=false; ocrError=null;ocrConfirmNew=false
         val d=ocrDraft!!
         val phone=normalizePhone(d.phone)
         val matches=customers.filter { phone.isNotBlank() && normalizePhone(it.phone)==phone }
@@ -572,11 +569,28 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     }
     var ocrConfirmNew by mutableStateOf(false)
     fun editOcr(value:OcrDraft) { if(value.customerName!=ocrDraft?.customerName || value.phone!=ocrDraft?.phone) ocrCustomerId="";ocrDraft=value;ocrReviewed=false;ocrConfirmNew=false }
+    fun confirmOcrReview(expected:OcrDraft):Boolean {
+        if(!isLoggedIn || ocrDraft!=expected) { toast("Kết quả đã đổi; mở lại phần đối chiếu.");return false }
+        ocrDraft=expected.copy(acknowledgedLines=expected.unresolvedLines.toSet())
+        ocrReviewed=true;ocrConfirmNew=false
+        return true
+    }
+    fun useOcrCustomerName(id:String) {
+        val c=customers.find { it.id==id } ?: return
+        val d=ocrDraft ?: return
+        editOcr(d.copy(customerName=c.name));ocrCustomerId=c.id
+    }
+    fun convertOcrLine(raw:String) {
+        val d=ocrDraft ?: return
+        if(raw !in d.unresolvedLines || raw in d.acknowledgedLines) return
+        editOcr(d.copy(items=d.items+DraftLine(raw.substringAfter("] ",raw),"",""),
+            itemEvidence=d.itemEvidence+raw,acknowledgedLines=d.acknowledgedLines+raw))
+    }
     fun applyOcrResult() { submit { applyReviewedOcr() } }
     suspend fun applyReviewedOcr() {
         val d=ocrDraft ?: return
         if(!ocrReviewed) { toast("Cần đối chiếu kết quả OCR với ảnh gốc");return }
-        if(d.unresolvedLines.any { it !in d.acknowledgedLines }) { toast("Cần xử lý hoặc xác nhận từng dòng chưa tách được.");return }
+        if(d.unresolvedLines.any { it !in d.acknowledgedLines }) { toast("Mở phần đối chiếu và xác nhận các dòng còn lại trước khi điền đơn.");return }
         if(d.items.isEmpty() || d.items.any { it.name.isBlank() || it.quantity.toIntOrNull()?.let { q -> q>0 }!=true || MoneyInput.parse(it.unitPrice)?.let { p -> p>0 }!=true }) {
             toast("Kiểm tra đủ tên hàng, số lượng và đơn giá; không tự dùng tổng tiền thay mặt hàng.");return
         }

@@ -129,7 +129,7 @@ fun LoginScreen(vm:DebtViewModel) {
         Button(onClick={focus.clearFocus();vm.login()},modifier=Modifier.fillMaxWidth().height(54.dp)) {
             Text("Đăng nhập",fontSize=16.sp);Spacer(Modifier.width(12.dp));Icon(Icons.Default.ArrowForward,null,Modifier.size(18.dp))
         }
-        Text("Quản lý Công nợ · Phiên bản 7.3.1",color=TextMuted,fontSize=11.sp,textAlign=TextAlign.Center,modifier=Modifier.fillMaxWidth().padding(top=8.dp))
+        Text("Quản lý Công nợ · Phiên bản 7.4",color=TextMuted,fontSize=11.sp,textAlign=TextAlign.Center,modifier=Modifier.fillMaxWidth().padding(top=8.dp))
     }
 }
 
