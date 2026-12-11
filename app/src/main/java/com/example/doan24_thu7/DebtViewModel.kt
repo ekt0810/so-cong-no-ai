@@ -24,7 +24,10 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         Account("admin1@gmail.com","190305","Quản lý 1",Role.ADMIN),
         Account("admin2@gmail.com","190305","Quản lý 2",Role.ADMIN),
         Account("nv1@gmail.com","190305","Nhân viên 1",Role.STAFF),
-        Account("nv2@gmail.com","190305","Nhân viên 2",Role.STAFF))
+        Account("nv2@gmail.com","190305","Nhân viên 2",Role.STAFF),
+        Account("user1","1","Người dùng 1",Role.STAFF),
+        Account("user2","1","Người dùng 2",Role.STAFF),
+        Account("user3","1","Người dùng 3",Role.STAFF))
     var screen by mutableStateOf(Screen.LOGIN); private set
     private val history = mutableStateListOf<Screen>()
     val canGoBack get() = history.isNotEmpty()
@@ -357,7 +360,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
     fun login() {
         if(storageLoading || saving) return
         val account = accounts.find { it.email == loginEmail.trim().lowercase() && it.password == loginPassword }
-        if (account == null) { loginError = "Email hoặc mật khẩu không đúng."; return }
+        if (account == null) { loginError = "Tài khoản hoặc mật khẩu không đúng."; return }
         sessionGeneration++;sessionId=sessionGeneration
         aiAllCustomers=false;intelligenceRevision=-1;intelligence=IntelligenceReport()
         currentUser = account;dataRevision++;clearTransientForms();selectedCustomerId=customers.firstOrNull()?.id.orEmpty();selectedOrderId=orders.firstOrNull()?.id.orEmpty();assessmentCache.clear(); loginError = null; loginPassword = ""; history.clear(); refreshDate(); screen = Screen.HOME
@@ -456,7 +459,7 @@ class DebtViewModel(private val repository: DebtRepository? = null,
         if (!isLoggedIn) return
         if(customerId!=null && !canAccessCustomer(customerId)) { toast("Khách hàng không thuộc phạm vi được phân công");return }
         val c=customers.find { it.id==(customerId ?: selectedCustomerId) } ?: customers.firstOrNull()
-        if (c==null) { toast("Thêm khách hàng trước khi tạo đơn"); return }
+        if (c==null) { toast(if(isAdmin) "Thêm khách hàng trước khi tạo đơn" else "Chưa có khách được phân công. Nhờ Admin phân công trước khi tạo đơn."); return }
         ocrOrderText=null;selectOrderCustomer(c.id); editingOrderId=null
         formItems.clear(); formItems.add(DraftLine()); ordPrepaid="0"; ordDue=DebtDates.display(today.plusDays(10))
         ocrOrderFingerprint=null; ocrExpectedTotal=null; orderReviewed=false; open(Screen.ORDER_FORM)

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.AutoIntelligenceTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-11T12:15:44.383Z" hostname="EKT" time="0.803">
+  <properties/>
+  <testcase name="settledCustomersNeverReceiveReminderActions" classname="com.example.doan24_thu7.AutoIntelligenceTest" time="0.109"/>
+  <testcase name="fiveThousandCustomersUseIndexedLedgerAndBoundedActions" classname="com.example.doan24_thu7.AutoIntelligenceTest" time="0.325"/>
+  <testcase name="countryPrefixMatchesSameCustomerWithoutGuessingUnknownPhone" classname="com.example.doan24_thu7.AutoIntelligenceTest" time="0.005"/>
+  <testcase name="automaticActionsFollowPaymentAndAcknowledgement" classname="com.example.doan24_thu7.AutoIntelligenceTest" time="0.028"/>
+  <testcase name="indexedAssessmentIsEquivalentToFullLedger" classname="com.example.doan24_thu7.AutoIntelligenceTest" time="0.001"/>
+  <testcase name="boundedGateRejectsBurstAndRetainsCapacityDuringCleanup" classname="com.example.doan24_thu7.AutoIntelligenceTest" time="0.142"/>
+  <testcase name="thinHistoryDoesNotHideSevereObservedOverdue" classname="com.example.doan24_thu7.AutoIntelligenceTest" time="0.014"/>
+  <testcase name="concurrentPaymentsCannotOverwriteCommittedLedger" classname="com.example.doan24_thu7.AutoIntelligenceTest" time="0.05"/>
+  <testcase name="changingDayInvalidatesScoresAndDailyAcknowledgements" classname="com.example.doan24_thu7.AutoIntelligenceTest" time="0.015"/>
+  <testcase name="queueTimeoutAndFailureDoNotLeakSlots" classname="com.example.doan24_thu7.AutoIntelligenceTest" time="0.111"/>
+  <system-out><![CDATA[BENCHMARK 5000 customers / 20000 orders: 140 ms on test host
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

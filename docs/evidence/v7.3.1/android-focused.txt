@@ -1,0 +1,8 @@
+
+com.example.doan24_thu7.RolePermissionsUiTest:....
+com.example.doan24_thu7.MainFlowTest:.
+com.example.doan24_thu7.DesignNavigationTest:..
+
+Time: 24.295
+
+OK (7 tests)

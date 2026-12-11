@@ -77,4 +77,26 @@ class RolePermissionsTest {
         assertEquals(before+1,vm.orders.size);assertTrue(vm.message!!.contains("đã tạo đơn"))
     }
 
+    @Test fun usernameAccountsAcceptPasswordOneAndKeepStaffScope() {
+        val vm=DebtViewModel()
+        for(name in listOf("user1","user2","user3")) {
+            vm.loginEmail=" ${name.uppercase()} ";vm.loginPassword="1";vm.login()
+            assertEquals(name,vm.currentUser!!.email);assertEquals(Role.STAFF,vm.currentUser!!.role)
+            assertFalse(vm.isAdmin);assertTrue(vm.customers.isEmpty());vm.open(Screen.AUDIT);assertNotEquals(Screen.AUDIT,vm.screen)
+            vm.logout()
+        }
+    }
+    @Test fun usernameAccountRejectsWrongPassword() {
+        val vm=DebtViewModel();vm.loginEmail="user1";vm.loginPassword="190305";vm.login()
+        assertFalse(vm.isLoggedIn);assertNotNull(vm.loginError)
+    }
+    @Test fun adminCanAssignExistingCustomerToNewUsernameAndPersist()=runBlocking {
+        val store=Store();val vm=DebtViewModel(store);sign(vm,"admin1@gmail.com");val c=vm.customers.first()
+        vm.openEditCustomer(c);vm.custAssignedTo="user3";vm.saveCustomer()
+        assertEquals("user3",store.data.customers.first { it.id==c.id }.assignedTo)
+        val reopened=DebtViewModel(store);reopened.loginEmail="user3";reopened.loginPassword="1";reopened.login()
+        assertEquals(listOf(c.id),reopened.customers.map { it.id })
+        assertTrue(reopened.orders.all { it.customerId==c.id })
+    }
+
 }

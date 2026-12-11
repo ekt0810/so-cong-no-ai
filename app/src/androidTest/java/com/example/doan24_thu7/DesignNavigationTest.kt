@@ -22,9 +22,9 @@ class DesignNavigationTest {
             .outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG,100,it) }
     }
     private fun login() {
-        rule.waitUntil(15_000) { rule.onAllNodesWithText("Email").fetchSemanticsNodes().isNotEmpty() }
+        rule.waitUntil(15_000) { rule.onAllNodesWithText("Tài khoản hoặc email").fetchSemanticsNodes().isNotEmpty() }
         shot("login")
-        rule.onNodeWithText("Email").performTextInput("admin1@gmail.com")
+        rule.onNodeWithText("Tài khoản hoặc email").performTextInput("admin1@gmail.com")
         rule.onNodeWithText("Mật khẩu").performTextInput("190305")
         rule.onNodeWithText("Đăng nhập",useUnmergedTree=true).performScrollTo().performClick()
         rule.onNodeWithText("TỔNG CÒN PHẢI THU").assertIsDisplayed()
@@ -64,6 +64,6 @@ class DesignNavigationTest {
         rule.onNodeWithText("TỔNG CÒN PHẢI THU").assertIsDisplayed()
         rule.onNodeWithContentDescription("Tài khoản").performClick()
         rule.onNodeWithText("Đăng xuất").performClick()
-        rule.onNodeWithText("Email").assertExists()
+        rule.onNodeWithText("Tài khoản hoặc email").assertExists()
     }
 }

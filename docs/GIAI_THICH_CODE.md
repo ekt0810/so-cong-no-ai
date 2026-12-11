@@ -1,4 +1,6 @@
-# Giải thích code Sổ Công Nợ AI 7.3
+# Giải thích code Sổ Công Nợ AI 7.3.1
+
+**Tài khoản 7.3.1:** `DebtViewModel.accounts` thêm `user1`, `user2`, `user3` với mật khẩu `1`, vai trò `Role.STAFF`. Tên đăng nhập được lưu ở trường `Account.email` để tương thích schema hiện tại; trường này chấp nhận cả tên ngắn và email. `Customer.assignedTo` lưu cùng tên đăng nhập nên Admin phân công được cho tài khoản mới mà không đổi schema. Giao diện đăng nhập dùng bàn phím văn bản và nhãn “Tài khoản hoặc email”. [Cách dùng](NANG_CAP_V7_3_1.md).
 
 **Cập nhật phân quyền 7.3:** [AccessPolicy.kt](../app/src/main/java/com/example/doan24_thu7/AccessPolicy.kt) chặn màn dành riêng cho Admin; [PermissionsScreen.kt](../app/src/main/java/com/example/doan24_thu7/PermissionsScreen.kt) giải thích vai trò trong app. `DebtViewModel` giữ riêng toàn bộ sổ trong các danh sách `allCustomers/allOrders/allPayments/allAudit`, còn các thuộc tính công khai lọc theo tài khoản đăng nhập. Các thao tác vẫn kiểm tra quyền tại hàm nghiệp vụ. `snapshot()` luôn lấy đủ sổ; khi Người dùng lưu đơn hoặc thu tiền, cập nhật trên danh sách đầy đủ để không xóa nhầm khách ngoài phạm vi. Đổi phiên xóa bản nháp/cache và tăng `dataRevision` để giao diện không giữ kết quả của Admin. [Ma trận quyền và giới hạn](NANG_CAP_V7_3.md).
 

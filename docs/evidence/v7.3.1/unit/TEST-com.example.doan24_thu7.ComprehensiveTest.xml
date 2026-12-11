@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.doan24_thu7.ComprehensiveTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-12-11T12:15:45.318Z" hostname="EKT" time="0.163">
+  <properties/>
+  <testcase name="ambiguousAliasesNeverChooseAnArbitraryPrice" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.002"/>
+  <testcase name="lanRejectsPublicHostsHostnamesUrlsAndInvalidPortsAtBoundary" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.002"/>
+  <testcase name="explicitPriceOverridesCatalogButStillNeedsUiReview" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.0"/>
+  <testcase name="dailyReminderSelectsAssignedScopeAndSuppressesSettledOrders" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.001"/>
+  <testcase name="reminderScheduleAlwaysTargetsNextNineAm" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.006"/>
+  <testcase name="ageBucketsPartitionAllOutstandingExactlyOnce" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.001"/>
+  <testcase name="corruptedLedgerCannotBeWrittenAtomically" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.0"/>
+  <testcase name="productRoundTripAndVersionTwoCompatibility" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.006"/>
+  <testcase name="paymentConfirmationRejectsStaleRevisionAndDoesNotChangeAnotherOrder" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.027"/>
+  <testcase name="catalogPreservesHistoricalOrderPriceAndRejectsDuplicateSku" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.023"/>
+  <testcase name="cashReportUsesPaymentDateAndExactCustomerScope" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.005"/>
+  <testcase name="aiResolvesSkuAliasAndUnitAndDisclosesCatalogPrice" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.004"/>
+  <testcase name="inactiveProductsCannotBeUsedForOrdersOrAiPriceInference" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.025"/>
+  <testcase name="staffCannotEditCatalog" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.017"/>
+  <testcase name="invalidProductAndSkuRejectedByBackup" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.001"/>
+  <testcase name="fractionalAndOverflowJsonNumbersAreRejectedWithoutTruncation" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.01"/>
+  <testcase name="lanFullSnapshotIsBoundedAndClearsStateAfterSettlement" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.002"/>
+  <testcase name="addingCatalogItemUsesCurrentPriceAndResetsOrderReview" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.026"/>
+  <testcase name="csvQuotesNewlinesAndProtectsFormulaLikeCustomerNames" classname="com.example.doan24_thu7.ComprehensiveTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

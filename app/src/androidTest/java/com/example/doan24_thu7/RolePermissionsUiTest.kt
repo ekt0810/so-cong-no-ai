@@ -37,4 +37,18 @@ class RolePermissionsUiTest {
         rule.onNodeWithText("Tài khoản đồ án").performScrollTo().assertExists()
         rule.onNodeWithText("nv1@gmail.com").performScrollTo().assertExists()
     }
+    @Test fun usernameLoginFieldAcceptsAllThreeNewAccounts() {
+        val vm=DebtViewModel()
+        rule.setContent { LedgerTheme { Surface(Modifier.fillMaxSize(),color=CanvasBg) {
+            if(vm.isLoggedIn) PermissionsScreen(vm) else LoginScreen(vm)
+        } } }
+        for(name in listOf("user1","user2","user3")) {
+            rule.onNodeWithText("Tài khoản hoặc email").performTextReplacement(name)
+            rule.onNodeWithText("Mật khẩu").performTextReplacement("1")
+            rule.onNodeWithText("Đăng nhập",useUnmergedTree=true).performScrollTo().performClick()
+            rule.onNodeWithText("Vai trò: Người dùng").assertExists()
+            rule.runOnIdle { assertEquals(name,vm.currentUser!!.email);assertFalse(vm.isAdmin);vm.logout() }
+        }
+    }
+
 }

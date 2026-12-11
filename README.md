@@ -1,10 +1,10 @@
-# Sổ Công Nợ AI — Đồ án 24, phiên bản 7.3
+# Sổ Công Nợ AI — Đồ án 24, phiên bản 7.3.1
 
-**Bản hiện tại 7.3-Roles** bổ sung phạm vi Admin/Người dùng trên nền OCR 7.2: Người dùng chỉ thấy khách được phân công, tạo đơn và thu tiền trong phạm vi đó; Admin quản lý toàn cửa hàng. Mở menu → **Tài khoản và phân quyền** để xem quyền. [Hướng dẫn 7.3](docs/NANG_CAP_V7_3.md) · [Kiểm chứng](docs/KIEM_THU_V7_3.md).
+**Bản hiện tại 7.3.1-Users** bổ sung phạm vi Admin/Người dùng trên nền OCR 7.2: Người dùng chỉ thấy khách được phân công, tạo đơn và thu tiền trong phạm vi đó; Admin quản lý toàn cửa hàng. Mở menu → **Tài khoản và phân quyền** để xem quyền. Thêm `user1`, `user2`, `user3`, mật khẩu `1`. [Cách đăng nhập và phân công](docs/NANG_CAP_V7_3_1.md) · [Ma trận quyền 7.3](docs/NANG_CAP_V7_3.md).
 
 ## Tải app và giải thích code
 
-- **[Tải APK 7.3 trong Releases](https://github.com/ekt0810/so-cong-no-ai/releases/tag/v7.3.0)**: chọn `SoCongNo-7.3-arm64.apk` cho điện thoại Android ARM64.
+- **[Tải APK 7.3.1 trong Releases](https://github.com/ekt0810/so-cong-no-ai/releases/tag/v7.3.1)**: chọn `SoCongNo-7.3.1-arm64.apk` cho điện thoại Android ARM64.
 - **[Giải thích code bằng tiếng Việt](docs/GIAI_THICH_CODE.md)**: sơ đồ, nhiệm vụ từng file, OCR, lưu đơn, VietQR, danh mục, hủy khoản thu, phục hồi sổ, báo cáo, thông báo và ESP32.
 - **[Nâng cấp 7.1 và cách dùng](docs/NANG_CAP_V7_1.md)** · **[Kiểm chứng 7.1](docs/KIEM_THU_V7_1.md)** · **[Mục lục tài liệu](docs/README.md)**.
 
@@ -44,9 +44,10 @@ Bản mở rộng Android từ `CodeApp24.zip`, đối chiếu ảnh đề bài 
 | Vai trò | Tài khoản | Mật khẩu |
 |---|---|---|
 | Quản lý | admin1@gmail.com hoặc admin2@gmail.com | 190305 |
-| Nhân viên | nv1@gmail.com hoặc nv2@gmail.com | 190305 |
+| Người dùng | user1, user2 hoặc user3 | 1 |
+| Nhân viên cũ | nv1@gmail.com hoặc nv2@gmail.com | 190305 |
 
-Đây là bốn tài khoản cố định theo tài liệu đồ án, không phải hệ thống xác thực cho sản phẩm thương mại. Dữ liệu khởi tạo là minh họa, có nhãn trong giao diện. Tên khách giữ theo dự án gốc; lịch sử giao dịch thêm vào là giả định và không đại diện cho người thật.
+Đây là các tài khoản demo cố định (bổ sung ba tên đăng nhập ở bản 7.3.1), không phải hệ thống xác thực cho sản phẩm thương mại. Dữ liệu khởi tạo là minh họa, có nhãn trong giao diện. Tên khách giữ theo dự án gốc; lịch sử giao dịch thêm vào là giả định và không đại diện cho người thật.
 
 ## Năm chức năng được triển khai
 

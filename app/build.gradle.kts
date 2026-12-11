@@ -13,8 +13,8 @@ android {
         applicationId = "com.example.doan24_thu7"
         minSdk = 26
         targetSdk = 37
-        versionCode = 11
-        versionName = "7.3-Roles"
+        versionCode = 12
+        versionName = "7.3.1-Users"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

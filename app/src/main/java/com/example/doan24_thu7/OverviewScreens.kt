@@ -116,7 +116,7 @@ fun LoginScreen(vm:DebtViewModel) {
         Text("Chào mừng trở lại",style=MaterialTheme.typography.titleLarge,modifier=Modifier.padding(top=4.dp))
         Text("Đăng nhập để tiếp tục quản lý cửa hàng.",color=TextMuted)
         vm.storageError?.let { InfoBanner(it,Rose) }
-        AppField("Email",vm.loginEmail,keyboard=KeyboardType.Email) { vm.loginEmail=it;vm.loginError=null }
+        AppField("Tài khoản hoặc email",vm.loginEmail,keyboard=KeyboardType.Text) { vm.loginEmail=it;vm.loginError=null }
         OutlinedTextField(value=vm.loginPassword,onValueChange={vm.loginPassword=it;vm.loginError=null},
             label={Text("Mật khẩu")},singleLine=true,shape=RoundedCornerShape(14.dp),
             visualTransformation=if(showPw) VisualTransformation.None else PasswordVisualTransformation(),
@@ -129,7 +129,7 @@ fun LoginScreen(vm:DebtViewModel) {
         Button(onClick={focus.clearFocus();vm.login()},modifier=Modifier.fillMaxWidth().height(54.dp)) {
             Text("Đăng nhập",fontSize=16.sp);Spacer(Modifier.width(12.dp));Icon(Icons.Default.ArrowForward,null,Modifier.size(18.dp))
         }
-        Text("Quản lý Công nợ · Phiên bản 7.1 OCR & VietQR",color=TextMuted,fontSize=11.sp,textAlign=TextAlign.Center,modifier=Modifier.fillMaxWidth().padding(top=8.dp))
+        Text("Quản lý Công nợ · Phiên bản 7.3.1",color=TextMuted,fontSize=11.sp,textAlign=TextAlign.Center,modifier=Modifier.fillMaxWidth().padding(top=8.dp))
     }
 }
 
