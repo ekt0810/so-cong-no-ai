@@ -5,7 +5,7 @@
 ## Tải app và giải thích code
 
 - **[Tải APK 7.3.1 trong Releases](https://github.com/ekt0810/so-cong-no-ai/releases/tag/v7.3.1)**: chọn `SoCongNo-7.3.1-arm64.apk` cho điện thoại Android ARM64.
-- **[Giải thích code bằng tiếng Việt](docs/GIAI_THICH_CODE.md)**: sơ đồ, nhiệm vụ từng file, OCR, lưu đơn, VietQR, danh mục, hủy khoản thu, phục hồi sổ, báo cáo, thông báo và ESP32.
+- **[Giải thích toàn bộ source bằng tiếng Việt](docs/GIAI_THICH_CODE.md)**: kiến trúc và luồng nghiệp vụ hiện tại; **[bản đồ 129 file mã](docs/GIAI_THICH_TUNG_FILE.md)** gồm Android, thư viện OCR, Python, firmware và kiểm thử; **[hướng dẫn học/sửa/chạy](docs/HUONG_DAN_HOC_SOURCE.md)** có bài tập và lệnh thực hành.
 - **[Nâng cấp 7.1 và cách dùng](docs/NANG_CAP_V7_1.md)** · **[Kiểm chứng 7.1](docs/KIEM_THU_V7_1.md)** · **[Mục lục tài liệu](docs/README.md)**.
 
 **7.1-OCR-VietQR kế thừa trực tiếp bản 7.0 ngày 05/12/2026**, giữ schema 4, danh mục CSV, hủy khoản thu, đối chiếu khách, phục hồi sổ, báo cáo, thông báo nền và ESP32 LAN. Bổ sung OCR chọn/chụp ảnh thật, thêm khách từ chứng từ và QR thanh toán có sẵn cho khách cũ/mới. Version code tăng từ 8 lên 9.

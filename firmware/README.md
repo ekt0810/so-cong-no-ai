@@ -1,6 +1,6 @@
 # ESP32 nhắc công nợ — v6
 
-Firmware dành cho ESP32 DevKit, OLED SSD1306 128×64 I²C, LED và còi chủ động. Android gửi toàn bộ trạng thái qua Wi-Fi LAN mỗi 5 giây khi app ở phía trước và đã đăng nhập. Mỗi gói có mã yêu cầu; app chỉ báo đã đồng bộ khi ACK khớp mã và trạng thái đầu ra.
+Firmware dành cho ESP32 DevKit, OLED SSD1306 128×64 I²C, LED và còi chủ động. Android gửi toàn bộ trạng thái qua Wi-Fi LAN mỗi 5 giây khi app ở phía trước, Admin đã đăng nhập và đồng bộ LAN được bật. Mỗi gói có mã yêu cầu; app chỉ báo đã đồng bộ khi ACK khớp mã và trạng thái đầu ra.
 
 ## Đấu nối
 

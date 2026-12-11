@@ -2,7 +2,7 @@
 
 Yêu cầu Python **3.11+**. Bản v3 có hàng chờ hữu hạn, timeout upload/chờ/provider, circuit breaker, `Retry-After` và `/v1/status` cần xác thực. Xem [thiết kế và kiểm thử quá tải](../docs/XU_LY_QUA_TAI.md).
 
-Gateway nhận ảnh JPEG/PNG từ ứng dụng và gọi Google Cloud Vision `DOCUMENT_TEXT_DETECTION` với gợi ý ngôn ngữ `vi`, `en`. Chỉ dùng khi người dùng chọn chức năng máy chủ và đồng ý gửi từng ảnh. OCR chữ in trên thiết bị không cần gateway này.
+Gateway nhận ảnh JPEG/PNG từ ứng dụng và gọi Google Cloud Vision `DOCUMENT_TEXT_DETECTION` với gợi ý ngôn ngữ `vi`, `en`. Chỉ dùng khi người dùng chọn chức năng máy chủ và đồng ý gửi từng ảnh. Các chế độ OCR chữ in/hóa đơn và viết tay tiếng Việt đóng gói trên thiết bị đều không bắt buộc gateway này. Gateway chỉ nhận diện và trả chữ để rà soát; không lưu khách, đơn hoặc công nợ.
 
 ## Cấu hình
 

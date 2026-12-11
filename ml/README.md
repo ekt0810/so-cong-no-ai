@@ -62,10 +62,11 @@ Với dữ liệu sinh tự động, bắt buộc chọn `synthetic`.
 5. Hạn mức phải là hạn mức tại lúc tạo đơn. Không lấy hạn mức hiện tại điền ngược
    cho toàn bộ lịch sử.
 
-File sao lưu trong app hiện chưa lưu ngày tạo đơn/hạn mức lịch sử, nên **không
-chuyển trực tiếp bản sao lưu thành tập huấn luyện lịch sử** bằng cách đoán ngày.
-Nhóm cần xuất hai CSV từ nguồn lịch sử có những trường trên hoặc bổ sung ghi nhận
-ngày tạo và phiên bản hạn mức trong hệ thống dùng thật.
+Schema hiện tại có `Order.createdOn` cho ngày tạo đơn, nhưng chưa lưu hạn mức
+lịch sử tại lúc cấp nợ; dữ liệu cũ có thể thiếu bằng chứng ngày giao dịch. Vì vậy
+**không chuyển trực tiếp mọi bản sao lưu thành tập huấn luyện lịch sử** bằng cách
+đoán ngày hoặc điền hạn mức hiện tại ngược vào quá khứ. Cần xuất hai CSV từ nguồn
+lịch sử có đầy đủ trường và kiểm tra nguồn dữ liệu trước khi chạy.
 
 ### Đọc kết quả và tích hợp
 
