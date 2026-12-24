@@ -63,7 +63,16 @@ fun LanDevicePanel(vm:DebtViewModel) {
         }
         Text(bridge.status,color=if(bridge.ack!=null) Teal else Amber)
         if(bridge.lastAckAt.isNotBlank()) Text("ACK gần nhất: ${bridge.lastAckAt}",fontSize=12.sp,color=TextMuted)
-        bridge.ack?.let { Text("Thiết bị xác nhận: LED ${if(it.led) "bật" else "tắt"} · còi ${if(it.buzzer) "bật" else "tắt"}",fontSize=13.sp) }
+        bridge.ack?.let { ack ->
+            val label=when(ack.alertLevel) {
+                0 -> "Không có cảnh báo"
+                1 -> "Sắp đến hạn · chớp chậm"
+                2 -> "Hôm nay · chớp nhanh"
+                3 -> "Quá hạn · chớp nhanh"
+                else -> "Giao thức cũ · LED "+if(ack.led) "bật" else "tắt"
+            }
+            Text("Thiết bị xác nhận: "+label+if(ack.buzzer) " · cho phép còi" else " · tắt còi",fontSize=13.sp)
+        }
         Text("Khi app đang mở, gửi trạng thái mới nhất mỗi 5 giây. Firmware tự tắt còi khi quá 120 giây không nhận cập nhật.",fontSize=12.sp,color=TextMuted)
     }
 }

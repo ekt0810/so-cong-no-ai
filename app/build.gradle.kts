@@ -13,13 +13,22 @@ android {
         applicationId = "com.example.doan24_thu7"
         minSdk = 26
         targetSdk = 37
-        versionCode = 13
-        versionName = "7.4-OCR-Fix"
+        versionCode = 14
+        versionName = "8.0-Assistant"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // Optional isolated demo for devices that already run a differently signed APK.
+    val previewInstall = providers.gradleProperty("previewInstall").orNull == "true"
+    defaultConfig.manifestPlaceholders["appLabel"] = "@string/app_name"
     buildTypes {
+        debug {
+            if (previewInstall) {
+                applicationIdSuffix = ".preview"
+                manifestPlaceholders["appLabel"] = "Sổ Công Nợ AI 8.0"
+            }
+        }
         release {
             optimization {
                 enable = false

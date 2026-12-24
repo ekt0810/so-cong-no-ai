@@ -9,7 +9,7 @@ import java.net.URL
 import java.util.UUID
 
 data class LanConfig(val enabled:Boolean=false,val host:String="192.168.1.145",val port:Int=80)
-data class DeviceAck(val requestId:String,val led:Boolean,val buzzer:Boolean,val uptime:Long)
+data class DeviceAck(val requestId:String,val led:Boolean,val buzzer:Boolean,val uptime:Long,val alertLevel:Int?=null)
 object Esp32Protocol {
     fun validHost(host:String):Boolean {
         if(!host.matches(Regex("\\d{1,3}(\\.\\d{1,3}){3}"))) return false
@@ -19,7 +19,10 @@ object Esp32Protocol {
     fun payload(output:DeviceOutput,actor:String,requestId:String=UUID.randomUUID().toString()):String = JSONObject().apply {
         put("schemaVersion",1);put("requestId",requestId);put("led",output.ledOn);put("buzzer",output.buzzerOn);put("ttlSeconds",120)
         put("actor",actor.take(100))
+        put("alertLevel",output.alertLevel)
+        put("upcomingAmount",output.upcomingAmount)
         put("debts",JSONArray().apply { output.debts.take(10).forEach { d -> put(JSONObject().apply {
+            put("dueToday",d.dueToday)
             put("name",normalizeText(d.name).take(40));put("amount",d.amount);put("customerId",d.customerId)
         }) } })
         put("tasks",JSONArray().apply { output.tasks.take(10).forEach { task -> put(JSONObject().apply {
@@ -45,7 +48,10 @@ object Esp32Protocol {
             require(result.getString("requestId")==requestId && result.getInt("schemaVersion")==1) { "ACK không khớp lần gửi; chưa xác nhận đồng bộ." }
             val sent=JSONObject(payload)
             require(result.getBoolean("led")==sent.getBoolean("led") && result.getBoolean("buzzer")==sent.getBoolean("buzzer")) { "Trạng thái thiết bị chưa khớp yêu cầu." }
-            return DeviceAck(requestId,result.getBoolean("led"),result.getBoolean("buzzer"),result.optLong("uptimeMs",0))
+            val level=if(result.has("alertLevel")) result.getInt("alertLevel") else null
+            require(level==null || level==sent.getInt("alertLevel")) { "ACK sai mức cảnh báo." }
+            return DeviceAck(requestId,result.getBoolean("led"),result.getBoolean("buzzer"),
+                result.optLong("uptimeMs",0),level)
         } finally { connection.disconnect() }
     }
     private fun java.io.InputStream.readBytesLimited(max:Int):ByteArray {

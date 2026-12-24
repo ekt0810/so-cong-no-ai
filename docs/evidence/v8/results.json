@@ -1,0 +1,117 @@
+{
+  "version": "8.0-Assistant",
+  "versionCode": 14,
+  "unitTests": {
+    "AiDomainTest": {
+      "tests": 25,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "AiWorkflowTest": {
+      "tests": 10,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "AlertLevelTest": {
+      "tests": 4,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "AutoIntelligenceTest": {
+      "tests": 10,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "BackupTest": {
+      "tests": 5,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "ComprehensiveTest": {
+      "tests": 19,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "CrossFeatureTest": {
+      "tests": 15,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "ExampleUnitTest": {
+      "tests": 1,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "FinalizationTest": {
+      "tests": 17,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "InvoiceChecksTest": {
+      "tests": 5,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "InvoiceReviewTest": {
+      "tests": 20,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "LedgerAssistantTest": {
+      "tests": 12,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "OcrVietQrTest": {
+      "tests": 7,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "RolePermissionsTest": {
+      "tests": 13,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    },
+    "UpgradeTest": {
+      "tests": 17,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0
+    }
+  },
+  "machineLearning": {
+    "historyTestsPassed": 9,
+    "numpy": "2.3.5",
+    "sameEvaluationAsRepository": true
+  },
+  "firmware": {
+    "board": "esp32dev",
+    "ramBytes": 45600,
+    "flashBytes": 789969,
+    "logicTest": "alert_pattern_test.cpp, Zig C++11 wasm32-freestanding, exit 0"
+  },
+  "webDemo": {
+    "checksPassed": 28,
+    "mobileWidth": 375
+  },
+  "physicalHardwareTested": false,
+  "instrumentedTestsRunOnAndroid": false,
+  "lint": {
+    "Warning": 48,
+    "Hint": 1
+  }
+}

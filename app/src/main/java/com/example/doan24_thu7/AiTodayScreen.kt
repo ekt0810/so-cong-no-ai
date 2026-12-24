@@ -56,12 +56,13 @@ fun AiTodayScreen(vm:DebtViewModel) {
                 FilledTonalButton(onClick={vm.reminderTab=1;vm.open(Screen.AI_REMINDER)},modifier=Modifier.weight(1f),contentPadding=PaddingValues(horizontal=8.dp,vertical=12.dp)) { Text("Quét OCR",fontSize=12.sp) }
             }
         }
+        if(ready) item("assistant") { LedgerAssistantPanel(vm,report) }
         item("summary") {
             if(ready) {
                 Column(verticalArrangement=Arrangement.spacedBy(10.dp)) {
                     Row(horizontalArrangement=Arrangement.spacedBy(12.dp)) {
                         KpiCard("Đang quá hạn",vnd(report.overdueAmount),"Ưu tiên đối chiếu",Rose,Modifier.weight(1f))
-                        KpiCard("Đến hạn trong 7 ngày",vnd(report.dueNext7Days),"Theo lịch hạn trả",Teal,Modifier.weight(1f))
+                        KpiCard("Đến hạn trong 7 ngày",vnd(report.dueNext7Days),"Gồm cả hôm nay",Teal,Modifier.weight(1f))
                     }
                     Text("${report.customerCount} khách đã phân tích · ${report.analyzedOn}",color=TextMuted,fontSize=11.sp)
                 }

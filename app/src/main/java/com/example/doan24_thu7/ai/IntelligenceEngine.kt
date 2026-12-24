@@ -21,7 +21,8 @@ data class AiAction(val key: String, val customerId: String, val title: String, 
 data class IntelligenceReport(
     val actions: List<AiAction> = emptyList(), val customerCount: Int = 0,
     val overdueAmount: Long = 0, val dueNext7Days: Long = 0,
-    val insufficientHistory: Int = 0, val analyzedOn: String = "", val elapsedMs: Long = 0
+    val insufficientHistory: Int = 0, val analyzedOn: String = "", val elapsedMs: Long = 0,
+    val answers: Map<Question, LedgerAnswer> = emptyMap()
 )
 
 object IntelligenceEngine {
@@ -70,8 +71,12 @@ object IntelligenceEngine {
                 "Có khoản cần theo dõi nhưng chưa đủ thông tin nhận tiền. Quản lý cấu hình để bản nháp có mã QR.",
                 AiActionKind.BANK_SETUP,40,0,ReminderTone.FRIENDLY)
         }
+        val answers = Question.entries.associateWith { kind ->
+            currentCoroutineContext().ensureActive()
+            LedgerAssistant.summarize(kind, customers, index, today, assessments)
+        }
         return IntelligenceReport(actions.sortedWith(compareByDescending<AiAction> { it.priority }
             .thenByDescending { it.amount }.thenBy { it.customerId }),customers.size,overdue,due7,thin,
-            DebtDates.display(today),(System.nanoTime()-started)/1_000_000)
+            DebtDates.display(today),(System.nanoTime()-started)/1_000_000,answers)
     }
 }

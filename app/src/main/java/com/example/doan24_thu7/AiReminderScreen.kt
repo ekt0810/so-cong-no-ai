@@ -240,6 +240,8 @@ private fun OcrPanel(vm: DebtViewModel) {
             val sum=if(amounts.all { it!=null }) amounts.filterNotNull().sum() else null
             Text(if(sum==null) "Cần nhập đủ số lượng và đơn giá từng dòng" else "Tổng các dòng: ${vnd(sum)}",fontWeight=FontWeight.Bold)
             if(sum!=null && d.total!=null && d.total!=sum) InfoBanner("Tổng mặt hàng chưa khớp tổng chứng từ. Kiểm tra lại các dòng và số tiền.",Amber)
+            val check=remember(d) { InvoiceChecks.review(d) }
+            check.forEach { Text(it,color=Amber,fontSize=13.sp) }
             if(d.unresolvedLines.isNotEmpty()) {
                 OutlinedButton(onClick={showLines=true},modifier=Modifier.fillMaxWidth()) { Text("Đối chiếu dòng chưa rõ · $pending còn lại") }
                 Text(if(pending>0) "Các dòng chưa rõ được gom tại đây. Bạn có thể bổ sung hàng hoặc xác nhận đã đối chiếu trong một lần." else "Đã đối chiếu tất cả dòng chưa rõ.",color=if(pending>0) Amber else Teal,fontSize=12.sp)

@@ -14,7 +14,15 @@ data class DeviceConfig(val ssid:String="CuaHang_VLXD_2G", val ip:String="192.16
 }
 data class OledDebt(val customerId:String,val name:String,val amount:Long,val dueToday:Boolean)
 data class DeviceOutput(val debts:List<OledDebt> = emptyList(), val tasks:List<AiAction> = emptyList(),
-    val ledOn:Boolean=false,val buzzerOn:Boolean=false,val quiet:Boolean=false)
+    val ledOn:Boolean=false,val buzzerOn:Boolean=false,val quiet:Boolean=false,val upcomingAmount:Long=0L) {
+    // The legacy flags still describe due/overdue orders. v8 adds a separate early signal.
+    val alertLevel:Int get() = when {
+        debts.any { !it.dueToday } -> 3
+        debts.isNotEmpty() || ledOn -> 2
+        upcomingAmount > 0 -> 1
+        else -> 0
+    }
+}
 
 object DeviceEngine {
     fun quietRange(text:String):Pair<LocalTime,LocalTime>? {
@@ -33,6 +41,11 @@ object DeviceEngine {
                 OledDebt(id,enabled.getValue(id).name,rows.sumOf { it.remaining },rows.all { DebtDates.overdue(it.dueDate,today)==0 })
             }.sortedWith(compareBy<OledDebt> { it.dueToday }.thenByDescending { it.amount }.thenBy { it.customerId })
         val quiet=isQuiet(quietHours,time)
-        return DeviceOutput(debts,actions.take(10),debts.isNotEmpty(),debts.isNotEmpty() && !snoozed && !quiet,quiet)
+        val upcoming = orders.asSequence().filter {
+            it.remaining > 0 && it.customerId in enabled &&
+                DebtDates.overdue(it.dueDate,today) in -3..-1
+        }.sumOf { it.remaining }
+        return DeviceOutput(debts,actions.take(10),debts.isNotEmpty(),
+            debts.isNotEmpty() && !snoozed && !quiet,quiet,upcoming)
     }
 }
