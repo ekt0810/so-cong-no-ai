@@ -1,3 +1,7 @@
+# Bản 8.0-Assistant
+
+[Hướng dẫn sử dụng](NANG_CAP_V8.md) và [kết quả kiểm thử](KIEM_THU_V8.md).
+
 # Tài liệu Sổ Công Nợ AI
 
 | Nội dung | Mở tài liệu |

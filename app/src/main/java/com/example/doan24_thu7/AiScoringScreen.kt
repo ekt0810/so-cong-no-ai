@@ -67,6 +67,14 @@ fun AiScoringScreen(vm: DebtViewModel) {
                     Text(reason,fontSize=13.sp,lineHeight=20.sp,modifier=Modifier.weight(1f))
                 }
             } }
+            DisclosureCard("Giải thích điểm AI","Xem tác động của 5 đặc trưng") {
+                Text("Mỗi số bên dưới là giá trị đặc trưng nhân với trọng số. Giá trị lớn hơn làm tăng điểm đầu vào z của mô hình, không phải phần trăm trễ hạn.",fontSize=12.sp,color=TextMuted)
+                LedgerAssistant.factors(a).forEach { (label,term) ->
+                    Text(label+"   "+String.format(java.util.Locale.ROOT,"%+.3f",term))
+                }
+                Text("Hệ số chặn "+String.format(java.util.Locale.ROOT,"%.3f",CreditModel.INTERCEPT)+". Xác suất được tính từ tổng z qua hàm logistic.",fontSize=12.sp,color=TextMuted)
+                if(a.level==RiskLevel.UNKNOWN) Text("Chưa đủ ba đơn có ngày tất toán. Cần xem lịch sử trước khi quyết định.",color=Amber)
+            }
             SectionTitle("Hạn mức đề xuất")
             AppCard {
                 Text(vnd(a.suggestedLimit),fontSize=26.sp,fontWeight=FontWeight.Bold,color=Teal)

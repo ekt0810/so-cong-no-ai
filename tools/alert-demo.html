@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Sổ Công Nợ AI · Mô phỏng tại quầy</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4f3;color:#153632;font:16px/1.5 system-ui,Segoe UI,sans-serif}main{max-width:1090px;margin:auto;padding:32px 24px}
+header,.row,.controls,.io,.actions{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}header{color:#16675e;border-bottom:1px solid #b6ccc6;padding-bottom:14px;font-size:14px;font-weight:700;letter-spacing:.04em}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.2;margin:27px 0 6px;letter-spacing:-.035em}p{margin:0 0 18px;color:#45655f}h2{font-size:20px;margin:0 0 16px}small{display:block;font-size:14px;color:#506f6a}button,select,input{font:inherit;accent-color:#006857}button,select{border-radius:9px;background:#fff;border:1px solid #b1c9c4;padding:8px 12px;cursor:pointer;color:#164540}button:hover{background:#e6f4ef}button.on,button.main{background:#006857;color:white;border-color:#006857}button:disabled{opacity:.47;cursor:default}
+section,article{padding:22px;background:#fff;border:1px solid #ccdcd8;border-radius:15px;margin-top:16px}section{box-shadow:0 4px 13px #1a3a3510}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.row strong{font-size:27px;font-variant-numeric:tabular-nums}.controls{justify-content:flex-start;gap:10px 23px;padding-top:15px;border-top:1px solid #d4e2df;margin-top:15px}.controls label{display:flex;gap:6px;align-items:center}input[type=checkbox]{width:18px;height:18px}.screen{font:600 18px/1.52 Consolas,monospace;background:#102d2c;color:#b9ffe6;min-height:124px;padding:18px;border-radius:8px;white-space:pre-line}.io{margin:14px 0;font-weight:600;justify-content:flex-start;gap:9px}.lamp{display:inline-block;width:18px;height:18px;border-radius:50%;background:#bac8c5}.steady,.slow,.fast{background:#f58b22;box-shadow:0 0 9px #f58b2266}.slow{animation:flash 1s steps(1,end) infinite}.fast{animation:flash .5s steps(1,end) infinite}@keyframes flash{50%,100%{background:#bac8c5;box-shadow:none}}
+.actions{justify-content:flex-start;margin:12px 0 4px}.hint{font-size:14px;margin:12px 0 0}article:last-child{border-top:4px solid #007d66;padding-top:19px}footer{font-size:14px;color:#41635d;margin-top:18px}
+@media(max-width:760px){main{padding:16px 12px}.grid{grid-template-columns:1fr;gap:0}.row{align-items:flex-start;flex-direction:column;gap:4px}section,article{padding:16px}.screen{font-size:16px}.actions button{flex-grow:1}}
+@media(prefers-reduced-motion:reduce){.lamp{animation:none}}
+</style>
+<main>
+<header><span>NHÓM 3 &nbsp; / &nbsp; SỔ CÔNG NỢ AI</span><span>Mô phỏng ngoại tuyến</span></header>
+<h1>Khi nào quầy cần báo nợ?</h1>
+<p>Thử một đơn bán chịu 200.000 đồng. Khách đã trả trước 20.000 đồng. Mỗi lần thu làm thay đổi số dư ở cả hai phương án.</p>
+<section>
+<div class="row"><div><small>Đơn minh họa</small><strong>DH-001</strong></div><div><small>Đã thu</small><strong id="paid"></strong></div><div><small>Còn phải thu</small><strong id="debt"></strong></div><div><small><label for="day">Hạn thanh toán</label></small>
+<select id="day"><option value="5">Còn 5 ngày</option><option value="3">Còn 3 ngày</option><option value="1">Còn 1 ngày</option><option value="0">Hôm nay</option><option value="-1" selected>Quá hạn 1 ngày</option><option value="-30">Quá hạn 30 ngày</option></select></div></div>
+<div class="actions"><button id="part">Thu 30.000 đ</button><button class="main" id="all">Thu hết</button><button id="undo">Hủy lần thu cuối</button><button id="sync">Gửi lại cùng trạng thái</button><button id="reset">Đặt lại</button></div>
+<div class="controls"><label><input type="checkbox" id="enabled" checked>Bật IoT cho khách</label><label><input type="checkbox" id="quiet">Giờ yên lặng</label><label><input type="checkbox" id="mute">Tạm tắt còi</label><label><input type="checkbox" id="stale">Mất cập nhật ≥ 120 giây</label></div>
+</section>
+<div class="grid" aria-live="polite">
+<article><h2>Quy tắc của bản 7.4</h2><div class="screen" id="old"></div><div class="io"><span id="oldLamp" class="lamp"></span><span id="oldLed"></span></div><b id="oldTone"></b><p class="hint">Chỉ xét trang nợ, giản lược phần chữ trên OLED. Các việc AI có thể xuất hiện ở trang khác.</p></article>
+<article><h2>Quy tắc của bản 8.0</h2><div class="screen" id="next"></div><div class="io"><span id="newLamp" class="lamp"></span><span id="newLed"></span></div><b id="newTone"></b><p class="hint">Báo khi chuyển sang mức hôm nay hoặc quá hạn. Gửi lại cùng trạng thái để kiểm tra việc chống báo lặp.</p></article>
+</div>
+<footer>Đây là mô hình một đơn trên trình duyệt. Còi được biểu diễn bằng chữ. Dữ liệu chỉ tồn tại trong phiên mở trang. Mô hình không kết nối thiết bị, ứng dụng Android hay ngân hàng.</footer>
+</main>
+<script>
+'use strict';
+function classify(balance, days) {
+  if (balance === 0) return 'paid';
+  if (days < 0) return 'late';
+  if (days === 0) return 'today';
+  return days <= 3 ? 'soon' : 'later';
+}
+function project(s, previous) {
+  const state = classify(s.balance, s.days);
+  const active = s.enabled && !s.stale;
+  const due = active && (state === 'today' || state === 'late');
+  const audible = !s.quiet && !s.mute;
+  const changed = active && state !== previous;
+  const beeps = changed && audible
+    ? (state === 'late' ? 2 : state === 'today' ? 1 : 0)
+    : 0;
+  const lamp = !active ? 'off'
+    : due ? 'fast' : state === 'soon' ? 'slow' : 'off';
+  return {state, due, buzzer: due && audible, lamp, beeps,
+          memory: active ? state : null};
+}
+const el = id => document.getElementById(id);
+const money = n => n.toLocaleString('vi-VN')+' đ';
+const labels = {paid:'Đã thanh toán',late:'Quá hạn',today:'Đến hạn hôm nay',soon:'Sắp đến hạn',later:'Chưa đến hạn'};
+const lamps = {off:'Đèn tắt',steady:'Đèn sáng liên tục',slow:'Chớp chậm, 1 lần/giây',fast:'Chớp nhanh, 2 lần/giây',};
+let ledger = [20000], previous = null;
+function render(){
+ const paid=ledger.reduce((a,b)=>a+b,0), balance=200000-paid;
+ const s={balance,days:+el('day').value,enabled:el('enabled').checked,quiet:el('quiet').checked,mute:el('mute').checked,stale:el('stale').checked};
+ const out=project(s,previous); previous=out.memory;
+ el('paid').textContent=money(paid);el('debt').textContent=money(balance);
+ el('part').disabled=balance<30000;el('all').disabled=balance===0;el('undo').disabled=ledger.length===1;
+ const disabled=s.stale?'Chờ ứng dụng đồng bộ':!s.enabled?'Khách đã tắt IoT':'';
+ const details='DH-001\n'+money(balance);
+ el('old').textContent=disabled || (out.due?'Khoản cần thu\n'+details:'Không có nợ đến hạn');
+ el('next').textContent=disabled || (out.state==='paid' || out.state==='later' ? 'Không có nợ đến hạn' : labels[out.state]+(s.days && balance?' · '+Math.abs(s.days)+' ngày':'')+'\n'+details);
+ for(const [prefix,mode] of [['old',out.due?'steady':'off'],['new',out.lamp]]){
+   el(prefix+'Lamp').className='lamp '+mode;el(prefix+'Led').textContent=lamps[mode];
+ }
+ el('oldTone').textContent=out.buzzer?'Còi bật liên tục':'Còi tắt';
+ el('newTone').textContent=out.beeps?'Tín hiệu dự kiến gồm '+out.beeps+' tiếng ngắn':'Không yêu cầu phát tiếng';
+}
+el('part').onclick=()=>{ledger.push(30000);render()};
+el('all').onclick=()=>{ledger.push(200000-ledger.reduce((a,b)=>a+b,0));render()};
+el('undo').onclick=()=>{if(ledger.length>1)ledger.pop();render()};
+el('sync').onclick=render;
+el('reset').onclick=()=>{ledger=[20000];previous=null;el('day').value='-1';for(const k of ['quiet','mute','stale'])el(k).checked=false;el('enabled').checked=true;render()};
+for(const k of ['day','quiet','mute','stale','enabled'])el(k).onchange=render;
+render();
+</script>
+</html>

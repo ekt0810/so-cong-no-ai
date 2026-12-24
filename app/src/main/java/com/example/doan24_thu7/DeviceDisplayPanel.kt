@@ -31,13 +31,24 @@ fun DeviceDisplayPanel(vm:DebtViewModel) {
             Text(if(vm.device.online) "WI-FI OK  •  ${selected+1}/$pageCount" else "WI-FI OFFLINE",color=Color(0xFF8BE8BB),fontFamily=FontFamily.Monospace,fontSize=12.sp)
             val debt=output.debts.getOrNull(selected)
             val task=output.tasks.getOrNull(selected-output.debts.size)
-            Text(when { debt!=null -> debt.name; task!=null -> "AI: ${task.title}"; else -> "Không có nợ đến hạn" },color=Color.White,fontWeight=FontWeight.Bold)
-            Text(when { debt!=null -> "${vnd(debt.amount)} · ${if(debt.dueToday) "Đến hạn hôm nay" else "Quá hạn"}"; task!=null -> task.reason; else -> "Đèn và còi đang tắt" },color=Color(0xFFB9F3D5),fontSize=13.sp)
+            Text(when { debt!=null -> debt.name; task!=null -> "AI: ${task.title}"; output.alertLevel==1 -> "Sắp đến hạn"; else -> "Không có nợ đến hạn" },color=Color.White,fontWeight=FontWeight.Bold)
+            Text(when { debt!=null -> "${vnd(debt.amount)} · ${if(debt.dueToday) "Đến hạn hôm nay" else "Quá hạn"}"; task!=null -> task.reason; output.alertLevel==1 -> vnd(output.upcomingAmount); else -> "Đèn và còi đang tắt" },color=Color(0xFFB9F3D5),fontSize=13.sp)
         }
         Row(horizontalArrangement=Arrangement.spacedBy(10.dp)) {
-            StatusPill(if(output.ledOn) "LED bật" else "LED tắt",if(output.ledOn) Rose else Teal)
+            StatusPill(when(output.alertLevel) {
+                1 -> "LED chậm"
+                2,3 -> "LED bật"
+                else -> "LED tắt"
+            },if(output.alertLevel>0) Rose else Teal)
             StatusPill(if(output.buzzerOn) "Còi bật" else "Còi tắt",if(output.buzzerOn) Amber else Teal)
         }
+        if(output.upcomingAmount>0L) Text("Còn 1–3 ngày: "+vnd(output.upcomingAmount),color=Amber)
+        Text(when(output.alertLevel) {
+            3 -> "Quá hạn · LED 2 lần/giây" + if(output.buzzerOn) " · 2 tiếng khi chuyển mức" else ""
+            2 -> "Hôm nay · LED 2 lần/giây" + if(output.buzzerOn) " · 1 tiếng khi chuyển mức" else ""
+            1 -> "Sắp đến hạn · LED 1 lần/giây, không còi"
+            else -> "Chưa có khoản cần cảnh báo"
+        },fontSize=12.sp,color=TextMuted)
         if(output.quiet) Text("Trong giờ yên lặng: tắt còi, giữ cảnh báo LED.",color=TextMuted,fontSize=12.sp)
         Text("Công nợ toàn cửa hàng · việc AI của ${vm.currentUser?.name.orEmpty()}. Mỗi trang tự chuyển sau 5 giây.",color=TextMuted,fontSize=12.sp)
         if(pageCount>1) OutlinedButton(onClick={page=(selected+1)%pageCount},modifier=Modifier.fillMaxWidth()) { Text("Trang OLED tiếp theo") }

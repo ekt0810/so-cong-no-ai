@@ -1,6 +1,17 @@
-# Sổ Công Nợ AI — Đồ án 24, phiên bản 7.4
+# Sổ Công Nợ AI - Đồ án 24, phiên bản 8.0-Assistant
 
-**Bản hiện tại 7.4-OCR-Fix** sửa màn rà soát theo phản hồi ảnh: bỏ thẻ dòng chưa tách dài khỏi màn chính, phân biệt tiêu đề/thông tin cửa hàng, giữ bản OCR đối chiếu riêng và xác nhận các dòng còn lại trong một bước rõ ràng. Thu gọn thông tin bổ sung, có nút dùng tên hồ sơ khi SĐT khớp. Giữ tài khoản user1/user2/user3 (mật khẩu 1), phân quyền và xác nhận lưu đơn ở màn tiếp theo. [Cách dùng 7.4](docs/NANG_CAP_V7_4.md).
+Bản 8.0 bổ sung tra cứu công nợ bằng tiếng Việt trên máy, giải thích đóng góp của từng đặc trưng tín nhiệm, kiểm tra chênh lệch và dòng nghi trùng khi nhập hóa đơn, cùng cảnh báo theo hạn trên ESP32. Sổ vẫn dùng JSON phiên bản 4.
+
+- [Hướng dẫn tính năng và ví dụ câu hỏi](docs/NANG_CAP_V8.md)
+- [Phạm vi kiểm thử và giới hạn](docs/KIEM_THU_V8.md)
+- [Kết nối ESP32 và cách hiểu tín hiệu](firmware/README.md)
+- [Mô phỏng một đơn tại quầy](tools/alert-demo.html) có thể tải về và mở ngoại tuyến bằng trình duyệt.
+
+Để giữ ứng dụng cũ khi ký bằng khóa khác, chạy `./gradlew -PpreviewInstall=true :app:assembleDebug` và cài APK đúng kiến trúc trong `app/build/outputs/apk/debug`. Gói thử có mã ứng dụng kết thúc bằng `.preview` và sổ riêng. Trên Windows thay `./gradlew` bằng `.\gradlew.bat`. Các liên kết tải bản 7.4 bên dưới là bản nền.
+
+## Lịch sử và hướng dẫn bản nền 7.4
+
+**Bản 7.4-OCR-Fix** sửa màn rà soát theo phản hồi ảnh: bỏ thẻ dòng chưa tách dài khỏi màn chính, phân biệt tiêu đề/thông tin cửa hàng, giữ bản OCR đối chiếu riêng và xác nhận các dòng còn lại trong một bước rõ ràng. Thu gọn thông tin bổ sung, có nút dùng tên hồ sơ khi SĐT khớp. Giữ tài khoản user1/user2/user3 (mật khẩu 1), phân quyền và xác nhận lưu đơn ở màn tiếp theo. [Cách dùng 7.4](docs/NANG_CAP_V7_4.md).
 
 ## Tải app và giải thích code
 
